@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01 20:26 CET",
+ "generated": "2026-12-01 20:45 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,15 +28,12 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://symposium-trackbacks-gas-deaf.trycloudflare.com",
+ "liveUrl": "https://creates-thumbnail-est-happy.trycloudflare.com",
  "liveCandidates": [
-  "https://symposium-trackbacks-gas-deaf.trycloudflare.com"
+  "https://creates-thumbnail-est-happy.trycloudflare.com"
  ],
  "liveSource": "sync-manifest",
- "pagesOk": 57,
+ "pagesOk": 59,
  "pagesTotal": 59,
- "broken": [
-  "https://danieldydo-cyber.github.io/d7-dj/radio-gen.html",
-  "https://danieldydo-cyber.github.io/d7-dj/udostepnij.html"
- ]
+ "broken": []
 }

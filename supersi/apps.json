@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01 20:26 CET",
+ "generated": "2026-12-01 20:45 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -265,7 +265,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/radio-gen.html",
    "title": "7D · D7 Radio + Techno Generator",
    "cat": "Studio i generatory",
-   "http": 503
+   "http": 200
   },
   {
    "file": "remixlive.html",
@@ -328,7 +328,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/udostepnij.html",
    "title": "Udostępnij D7 DJ · gotowe teksty reklamowe aplikacji DJ DaX",
    "cat": "Sklep i wsparcie",
-   "http": 503
+   "http": 200
   },
   {
    "file": "v51.html",
