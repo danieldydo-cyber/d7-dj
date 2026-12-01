@@ -1,38 +1,12 @@
 {
- "generated": "2026-12-01 21:03 CET",
- "bots": {
-  "count": 22,
-  "online": [
-   "supergrok",
-   "d",
-   "superbotd",
-   "autofix",
-   "dragon",
-   "77",
-   "dargonmoon",
-   "supercharger",
-   "superd",
-   "megabot",
-   "superg",
-   "mrdfluid",
-   "botpamiec",
-   "botd",
-   "supergrok-web",
-   "djmix",
-   "radiokali",
-   "visualizer",
-   "builderweb",
-   "builderapk",
-   "builderpromo",
-   "paysupport"
-  ]
- },
+ "generated": "2026-12-01 21:29 CET",
+ "bots": null,
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://defensive-general-seeks-sleep.trycloudflare.com",
+ "liveUrl": null,
  "liveCandidates": [
-  "https://defensive-general-seeks-sleep.trycloudflare.com"
+  "https://hull-shirts-protected-plans.trycloudflare.com"
  ],
- "liveSource": "sync-manifest",
+ "liveSource": "none",
  "pagesOk": 59,
  "pagesTotal": 59,
  "broken": []
