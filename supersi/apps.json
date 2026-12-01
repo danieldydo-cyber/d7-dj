@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01 10:23 CET",
+ "generated": "2026-12-01 13:23 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -209,7 +209,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/pay.html",
    "title": "Wsparcie DJ DaX · D7 DJ · BLIK / przelew",
    "cat": "Sklep i wsparcie",
-   "http": 200
+   "http": 503
   },
   {
    "file": "prezent.html",

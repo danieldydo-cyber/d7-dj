@@ -1,13 +1,41 @@
 {
- "generated": "2026-12-01 13:07 CET",
- "bots": null,
+ "generated": "2026-12-01 13:23 CET",
+ "bots": {
+  "count": 22,
+  "online": [
+   "supergrok",
+   "d",
+   "superbotd",
+   "autofix",
+   "dragon",
+   "77",
+   "dargonmoon",
+   "supercharger",
+   "superd",
+   "megabot",
+   "superg",
+   "mrdfluid",
+   "botpamiec",
+   "botd",
+   "supergrok-web",
+   "djmix",
+   "radiokali",
+   "visualizer",
+   "builderweb",
+   "builderapk",
+   "builderpromo",
+   "paysupport"
+  ]
+ },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": null,
+ "liveUrl": "https://demonstrate-regular-parameter-exports.trycloudflare.com",
  "liveCandidates": [
-  "https://mothers-frederick-distance-jewelry.trycloudflare.com"
+  "https://demonstrate-regular-parameter-exports.trycloudflare.com"
  ],
- "liveSource": "none",
- "pagesOk": 59,
+ "liveSource": "sync-manifest",
+ "pagesOk": 58,
  "pagesTotal": 59,
- "broken": []
+ "broken": [
+  "https://danieldydo-cyber.github.io/d7-dj/pay.html"
+ ]
 }
