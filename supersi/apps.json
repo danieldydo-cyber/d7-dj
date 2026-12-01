@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01 19:32 CET",
+ "generated": "2026-12-01 19:56 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -293,7 +293,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/store.html",
    "title": "D7 Sklep / Store · DJ DaX",
    "cat": "Sklep i wsparcie",
-   "http": 503
+   "http": 200
   },
   {
    "file": "super.html",
