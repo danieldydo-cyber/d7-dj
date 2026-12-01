@@ -160,7 +160,7 @@ footer{color:var(--mu);font-size:11px;text-align:center;margin-top:20px}
 <details class="mod m3" open><summary>💾 SAMPLE DECK + NAGRYWANIE</summary><div class="body">
  <div class="slots" id="slots"></div>
  <div class="row" style="margin-top:8px"><input type="url" id="urlIn" placeholder="URL pliku audio lub link Google Drive" style="flex:1 1 260px"><select id="urlSlot"></select><button class="btn sm" id="urlLoad">WCZYTAJ URL</button></div>
- <div class="note">Google Drive: wklej link <b>drive.google.com/file/d/…</b>. Po <b>POŁĄCZ DRIVE</b> (sekcja Presety) plik pobiera się przez Drive API. Bez połączenia Drive często blokuje pobieranie (CORS). Wtedy pobierz plik i wgraj przez 📁.</div>
+ <div class="note">Google Drive: wklej link <b>drive.google.com/file/d/…</b>. Po <b>POŁĄCZ DRIVE</b> (sekcja Presety) plik pobiera się przez Drive API. Bez połączenia link gra jako <b>stream</b> (słychać go od razu); do slotu/FX potrzebne Drive API albo wgranie pliku 📁. Plik na Drive musi być „Każdy z linkiem”.</div>
  <div id="smpSeq"></div>
  <div class="row"><button class="btn rec" id="micBtn">🎙 NAGRAJ MIKROFON</button><span class="sub">Nagrania mix/mic lądują niżej: odsłuch, WAV/WebM, wrzut na pad.</span></div>
  <div class="recs" id="recs"></div>
@@ -185,7 +185,7 @@ footer{color:var(--mu);font-size:11px;text-align:center;margin-top:20px}
  Silnik: Web Audio <b>latencyHint: playback</b>, scheduler w Web Workerze z wyprzedzeniem 150 ms (równy rytm nawet przy ciężkiej grafice), wizualizer 30 fps.<br>
  Wszystko w jednym pliku HTML: działa offline, bez instalacji. Kod autorski D7 / DJ DaX.</div></div></details>
 
-<footer>PRO MAX G-GHOST SYNTH v3 · DJ DaX (Daniel Dydo) · D7 Super SI · Kraków · v2 → v3 Space Nova Ghost Engine</footer>
+<footer>PRO MAX G-GHOST SYNTH v3.0.2 (sound fix) · DJ DaX (Daniel Dydo) · D7 Super SI · Kraków · v2 → v3 Space Nova Ghost Engine</footer>
 </div>
 <div class="toast" id="toast"></div>
 <script>
@@ -247,6 +247,8 @@ function initAudio(){
  if(A)return;
  const AC=window.AudioContext||window.webkitAudioContext;
  try{A=new AC({latencyHint:'playback'})}catch(e){A=new AC()}
+ try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){} // iOS 17+: grać mimo trybu cichego
+ A.onstatechange=()=>{if(window.GGsnd)GGsnd.show();if(A.state!=='running'&&A.state!=='closed'&&!document.hidden)setTimeout(()=>A.resume().catch(()=>{}),250)};
  E.pre=A.createGain();E.master=A.createGain();E.master.gain.value=S.master;
  E.comp=A.createDynamicsCompressor();E.comp.threshold.value=-12;E.comp.knee.value=6;E.comp.ratio.value=8;E.comp.attack.value=.003;E.comp.release.value=.2;
  E.clip=A.createWaveShaper();E.clip.curve=clipCurve();E.clip.oversample='2x';
@@ -381,10 +383,19 @@ function tapSlot(i){initAudio();const sl=slots[i];if(!sl.buf)return toast('Slot 
 function padFlash(i){const p=document.getElementById('sp'+i);if(p){p.classList.add('act');setTimeout(()=>p.classList.remove('act'),110)}}
 async function loadBuf(i,ab,name){initAudio();try{const b=await A.decodeAudioData(ab.slice?ab.slice(0):ab);slots[i].buf=b;slots[i].name=name+' ('+b.duration.toFixed(1)+'s)';renderSlots();toast('✅ Slot '+(i+1)+': '+name)}catch(e){toast('❌ Nie można zdekodować audio: '+name,3500)}}
 function driveId(u){const m=u.match(/\/d\/([\w-]{20,})/)||u.match(/[?&]id=([\w-]{20,})/);return m?m[1]:null}
-async function loadUrl(){const u=$('#urlIn').value.trim(),i=+$('#urlSlot').value;if(!u)return toast('Wklej URL');const id=driveId(u);
- try{let r;if(id&&DRV.tok()){r=await fetch('https://www.googleapis.com/drive/v3/files/'+id+'?alt=media',{headers:{Authorization:'Bearer '+DRV.tok()}})}else if(id){r=await fetch('https://drive.google.com/uc?export=download&id='+id)}else r=await fetch(u);
-  if(!r.ok)throw new Error('HTTP '+r.status);await loadBuf(i,await r.arrayBuffer(),(id?'Drive ':'')+decodeURIComponent(u.split('/').pop().split('?')[0]).slice(0,30))}
- catch(e){toast('❌ Pobieranie zablokowane ('+e.message+'). Połącz Drive lub pobierz plik i wgraj 📁',4500)}}
+function linkSrc(u){const id=driveId(u);if(id&&/google\./.test(u))return{id,url:'https://drive.usercontent.google.com/download?id='+id+'&export=download&confirm=t'};if(/dropbox\.com\//.test(u)){let d=u.replace(/([?&])dl=[01]/,'$1raw=1');if(!/raw=1/.test(d))d+=(d.includes('?')?'&':'?')+'raw=1';return{url:d}}return{url:u}}
+let STREAM=null;
+function stopStream(){if(STREAM){try{STREAM.pause();STREAM.removeAttribute('src');STREAM.load()}catch(e){}STREAM=null}}
+// fallback when a host blocks CORS (Google Drive without Drive API, many CDNs): stream the link through <audio> so it is audible instead of failing silently
+function streamLink(url,name,why){initAudio();if(A.state!=='running')A.resume();stopStream();const el=new Audio();el.preload='auto';el.src=url;STREAM=el;let done=false;
+ el.oncanplay=()=>{if(done)return;done=true;const p=el.play();if(p&&p.catch)p.catch(e=>toast('❌ Stream zablokowany: '+e.message,4500));toast('▶ '+name+' gra jako STREAM (host blokuje pobieranie do slotu: '+why+'). Do slotu/FX: POŁĄCZ DRIVE albo wgraj plik 📁. PANIC = stop.',6500)};
+ el.onerror=()=>{if(done)return;done=true;STREAM=null;toast('❌ Link nie gra ('+why+'). Plik musi być publiczny (Drive: Udostępnij → „Każdy z linkiem”) i być plikiem audio.',6500)};
+ setTimeout(()=>{if(!done){done=true;toast('⌛ Link nie odpowiada — sprawdź udostępnianie / połączenie',4500)}},15000)}
+async function loadUrl(){const u=$('#urlIn').value.trim(),i=+$('#urlSlot').value;if(!u)return toast('Wklej URL');if(!/^https?:\/\//i.test(u))return toast('Wklej pełny link https://…');initAudio();if(A.state!=='running')A.resume();
+ const L=linkSrc(u),name=(L.id?'Drive ':'')+(decodeURIComponent(u.split('/').pop().split('?')[0])||'link').slice(0,30);toast('⏳ Wczytuję link…');
+ try{let r;if(L.id&&DRV.tok())r=await fetch('https://www.googleapis.com/drive/v3/files/'+L.id+'?alt=media',{headers:{Authorization:'Bearer '+DRV.tok()}});else r=await fetch(L.url,{mode:'cors'});
+  if(!r.ok)throw new Error('HTTP '+r.status);await loadBuf(i,await r.arrayBuffer(),name)}
+ catch(e){streamLink(L.url,name,e.message==='Failed to fetch'?'CORS':e.message)}}
 
 // ---------- RECORDER (mix + mic) ----------
 const REC={mix:null,mic:null,n:0};
@@ -493,7 +504,7 @@ function bindAll(){bindCtl(document);
  $$('[data-mute]').forEach(b=>b.onclick=()=>{const c=b.dataset.mute;S.ch[c].m=S.ch[c].m?0:1;applyParam('ch.'+c+'.m');refreshUI()});
  $$('[data-vm]').forEach(b=>b.onclick=()=>{VM=b.dataset.vm;$$('[data-vm]').forEach(x=>x.classList.toggle('on',x===b))});$('[data-vm="combo"]').classList.add('on');
  $$('#kb [data-r]').forEach(k=>ptr(k,()=>noteOn(+k.dataset.n),()=>noteOff(+k.dataset.n)));
- $('#powerBtn').onclick=power;$('#playBtn').onclick=()=>transport();$('#tapBtn').onclick=tap;$('#recBtn').onclick=toggleMixRec;$('#micBtn').onclick=toggleMic;$('#panicBtn').onclick=()=>{initAudio();panic()};
+ $('#powerBtn').onclick=power;$('#playBtn').onclick=()=>transport();$('#tapBtn').onclick=tap;$('#recBtn').onclick=toggleMixRec;$('#micBtn').onclick=toggleMic;$('#panicBtn').addEventListener('click',stopStream);$('#panicBtn').onclick=()=>{initAudio();panic()};
  $('#octDn').onclick=()=>{oct=Math.max(-2,oct-1);relabelKb()};$('#octUp').onclick=()=>{oct=Math.min(2,oct+1);relabelKb()};
  $('#cosmosBtn').onclick=()=>{initAudio();E.cos?cosmosStop():cosmosStart()};$('#sonarBtn').onclick=()=>sonar();
  $('#dubThrow').onclick=()=>{initAudio();const t=A.currentTime,g=E.ch.ghost.d.gain,p=E.fbL.gain,q=E.fbR.gain;[E.ch.ghost.d,E.ch.arp.d,E.ch.beat.d,E.ch.smp.d].forEach(c=>{c.gain.cancelScheduledValues(t);c.gain.setTargetAtTime(.9,t,.01);c.gain.setTargetAtTime(0,t+60/S.bpm,.05)});[p,q].forEach(x=>{x.cancelScheduledValues(t);x.setTargetAtTime(.82,t,.02);x.setTargetAtTime(S.fx.dFb,t+240/S.bpm,.3)});setTimeout(()=>CH.forEach(c=>applyParam('ch.'+c+'.v')),240000/S.bpm+600);toast('🔁 DUB THROW!')};
@@ -567,7 +578,16 @@ function vis(ts){requestAnimationFrame(vis);if(ts-lastF<33)return;lastF=ts;
  g.fillStyle='rgba(255,255,255,.55)';g.font=(11*dpr)+'px Courier New';g.textAlign='left';g.fillText((T.on?'▶ ':'■ ')+S.bpm+' BPM · '+NN[S.root]+' '+S.scale+' · bar '+(T.bar+1),8*dpr,16*dpr)}
 // ---------- BOOT ----------
 buildUI();DRV.badge();requestAnimationFrame(vis);
-window.GG={get S(){return S},E,T,slots,transport,initAudio,setVal,setTg,ghostOn,ghostOff,noteOn,noteOff,sonar,cosmosStart,cosmosStop,loadPreset,FACTORY,DEF,merge,clone,tapSlot,loadBuf,toggleMixRec,midiInit,panic,stats:()=>({peakHold:E.peakHold,clips:E.clips,worklet:!!E.wk,state:A&&A.state,t:A&&A.currentTime})};
+// ---------- SOUND UNLOCK / STATUS (never silent) ----------
+(function(){const pill=document.createElement('button');pill.id='sndPill';pill.hidden=true;pill.textContent='🔇 Dźwięk wstrzymany — dotknij, aby włączyć';pill.style.cssText='position:fixed;left:50%;top:12px;transform:translateX(-50%);z-index:9999;background:linear-gradient(90deg,#ff3b5c,#ff8a00);color:#fff;border:0;border-radius:30px;padding:12px 20px;font:600 15px system-ui;box-shadow:0 0 30px rgba(255,59,92,.7);max-width:92vw';document.body.appendChild(pill);
+ let since=0;function show(){const bad=!!A&&A.state!=='running'&&A.state!=='closed';if(bad&&!since)since=Date.now();if(!bad)since=0;pill.hidden=!(bad&&Date.now()-since>900)}
+ function unlock(){if(!A)return;try{const b=A.createBuffer(1,1,A.sampleRate),s=A.createBufferSource();s.buffer=b;s.connect(A.destination);s.start(0)}catch(e){}if(A.state!=='running')return A.resume().then(show).catch(e=>{toast('⚠️ Audio: '+e.message,3500);show()})}
+ pill.onclick=()=>{initAudio();unlock();setTimeout(()=>{show();toast(A.state==='running'?'🔊 Dźwięk włączony':'⚠️ Przeglądarka nadal blokuje dźwięk — sprawdź głośność / tryb cichy i dotknij ponownie',3500)},400)};
+ ['pointerdown','touchstart','touchend','mousedown','click','keydown'].forEach(ev=>document.addEventListener(ev,()=>{if(A&&A.state!=='running')unlock()},{capture:true,passive:true}));
+ ['visibilitychange','focus','pageshow'].forEach(ev=>(ev==='visibilitychange'?document:window).addEventListener(ev,()=>{if(A&&!document.hidden&&A.state!=='running')A.resume().catch(()=>{})}));
+ setInterval(()=>{if(!A)return;if(!document.hidden&&A.state==='suspended')A.resume().catch(()=>{});show()},1000);
+ window.GGsnd={unlock,show,pill};})();
+window.GG={linkSrc,streamLink,stopStream,get stream(){return STREAM},loadUrl,get S(){return S},E,T,slots,transport,initAudio,setVal,setTg,ghostOn,ghostOff,noteOn,noteOff,sonar,cosmosStart,cosmosStop,loadPreset,FACTORY,DEF,merge,clone,tapSlot,loadBuf,toggleMixRec,midiInit,panic,stats:()=>({peakHold:E.peakHold,clips:E.clips,worklet:!!E.wk,state:A&&A.state,t:A&&A.currentTime})};
 document.getElementById('midiBtn').onclick=midiInit;
 </script>
 </body>

@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27 05:48 CET",
+ "generated": "2026-12-01 10:20 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -132,7 +132,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/hiphopx.html",
    "title": "7D",
    "cat": "Studio i generatory",
-   "http": 200
+   "http": 503
   },
   {
    "file": "index.html",
