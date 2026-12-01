@@ -1,13 +1,15 @@
 {
- "generated": "2026-12-01 19:17 CET",
+ "generated": "2026-12-01 19:32 CET",
  "bots": null,
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
  "liveUrl": null,
  "liveCandidates": [
-  "https://experiencing-toolbox-describing-experience.trycloudflare.com"
+  "https://scotia-about-officer-brighton.trycloudflare.com"
  ],
  "liveSource": "none",
- "pagesOk": 59,
+ "pagesOk": 58,
  "pagesTotal": 59,
- "broken": []
+ "broken": [
+  "https://danieldydo-cyber.github.io/d7-dj/store.html"
+ ]
 }
