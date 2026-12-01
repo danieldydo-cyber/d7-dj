@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26 10:20 CET",
+ "generated": "2026-12-01 10:23 CET",
  "folderId": "15cMJ-94HUV-ZAJmOOFJjVLU0LDgl9sMP",
  "folderUrl": "https://drive.google.com/drive/folders/15cMJ-94HUV-ZAJmOOFJjVLU0LDgl9sMP",
  "name": "D7 Super SI Network",
@@ -150,8 +150,8 @@
      "name": "Cosmos-Bandit-D7-README.md",
      "kind": "markdown",
      "url": "https://docs.google.com/document/d/1XOpgxocfR7TuIGIfEv4sGMHX4jpEl1hu/edit?usp=drivesdk&ouid=116372661464593201153&rtpof=true&sd=true",
-     "modified": "2026-11-26 09:04 UTC",
-     "size": 6077,
+     "modified": "2026-11-26 11:03 UTC",
+     "size": 4775,
      "parent": "Autonomous Dragon 🐉 · 77 Brains + Multitask Agents"
     },
     {
@@ -187,6 +187,14 @@
      "parent": "Autonomous Dragon 🐉 · 77 Brains + Multitask Agents"
     },
     {
+     "name": "holo7-cosmos-bandit-D7-v2.3.0.zip",
+     "kind": "zip",
+     "url": "https://drive.google.com/file/d/1WQxr4UeTvVIvY8oZRd-fKvrpnMrEfsEx/view?usp=drivesdk",
+     "modified": "2026-11-26 11:02 UTC",
+     "size": 77961,
+     "parent": "Autonomous Dragon 🐉 · 77 Brains + Multitask Agents"
+    },
+    {
      "name": "holo7-cosmos-bandit-D7.zip",
      "kind": "zip",
      "url": "https://drive.google.com/file/d/1A3844L58yGTiwa4LYv7V701DwuOKdU7f/view?usp=drivesdk",
@@ -206,8 +214,8 @@
      "name": "INDEX.md",
      "kind": "markdown",
      "url": "https://docs.google.com/document/d/1wp-KX5yeC0WRPt-f3zHEA6kBYRjvhAOI/edit?usp=drivesdk&ouid=116372661464593201153&rtpof=true&sd=true",
-     "modified": "2026-11-26 09:04 UTC",
-     "size": 17318,
+     "modified": "2026-11-26 11:03 UTC",
+     "size": 19893,
      "parent": "Autonomous Dragon 🐉 · 77 Brains + Multitask Agents"
     },
     {
@@ -366,7 +374,7 @@
    "name": "D7-SuperSI-status.md",
    "kind": "markdown",
    "url": "https://docs.google.com/document/d/1WcOkoZV5-4wUnfgiz6MvgBCMoP1jXCys/edit?usp=drivesdk&ouid=116372661464593201153&rtpof=true&sd=true",
-   "modified": "2026-11-25 23:36 UTC",
+   "modified": "2026-11-26 09:23 UTC",
    "size": 504,
    "parent": null
   },
@@ -387,5 +395,5 @@
    "parent": null
   }
  ],
- "cachedAt": "2026-11-26 10:20 CET"
+ "cachedAt": "2026-12-01 10:21 CET"
 }

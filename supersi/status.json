@@ -1,15 +1,39 @@
 {
- "generated": "2026-12-01 10:20 CET",
- "bots": null,
+ "generated": "2026-12-01 10:23 CET",
+ "bots": {
+  "count": 22,
+  "online": [
+   "supergrok",
+   "d",
+   "superbotd",
+   "autofix",
+   "dragon",
+   "77",
+   "dargonmoon",
+   "supercharger",
+   "superd",
+   "megabot",
+   "superg",
+   "mrdfluid",
+   "botpamiec",
+   "botd",
+   "supergrok-web",
+   "djmix",
+   "radiokali",
+   "visualizer",
+   "builderweb",
+   "builderapk",
+   "builderpromo",
+   "paysupport"
+  ]
+ },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": null,
+ "liveUrl": "https://representations-bedroom-enlarge-image.trycloudflare.com",
  "liveCandidates": [
-  "https://highlighted-shoe-romantic-cause.trycloudflare.com"
+  "https://representations-bedroom-enlarge-image.trycloudflare.com"
  ],
- "liveSource": "none",
- "pagesOk": 58,
+ "liveSource": "sync-manifest",
+ "pagesOk": 59,
  "pagesTotal": 59,
- "broken": [
-  "https://danieldydo-cyber.github.io/d7-dj/hiphopx.html"
- ]
+ "broken": []
 }
