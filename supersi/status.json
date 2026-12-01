@@ -1,13 +1,42 @@
 {
- "generated": "2026-12-01 20:11 CET",
- "bots": null,
+ "generated": "2026-12-01 20:26 CET",
+ "bots": {
+  "count": 22,
+  "online": [
+   "supergrok",
+   "d",
+   "superbotd",
+   "autofix",
+   "dragon",
+   "77",
+   "dargonmoon",
+   "supercharger",
+   "superd",
+   "megabot",
+   "superg",
+   "mrdfluid",
+   "botpamiec",
+   "botd",
+   "supergrok-web",
+   "djmix",
+   "radiokali",
+   "visualizer",
+   "builderweb",
+   "builderapk",
+   "builderpromo",
+   "paysupport"
+  ]
+ },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": null,
+ "liveUrl": "https://symposium-trackbacks-gas-deaf.trycloudflare.com",
  "liveCandidates": [
-  "https://drama-minds-sic-alabama.trycloudflare.com"
+  "https://symposium-trackbacks-gas-deaf.trycloudflare.com"
  ],
- "liveSource": "none",
- "pagesOk": 59,
+ "liveSource": "sync-manifest",
+ "pagesOk": 57,
  "pagesTotal": 59,
- "broken": []
+ "broken": [
+  "https://danieldydo-cyber.github.io/d7-dj/radio-gen.html",
+  "https://danieldydo-cyber.github.io/d7-dj/udostepnij.html"
+ ]
 }
