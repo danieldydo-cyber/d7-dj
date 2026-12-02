@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02 08:42 CET",
+ "generated": "2026-12-02 09:07 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -34,7 +34,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/botfactory.html",
    "title": "Fabryka 777 botów · wirtualne persony AI · D7 DJ",
    "cat": "Boty i SI",
-   "http": 0
+   "http": 200
   },
   {
    "file": "bots.html",
@@ -146,7 +146,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/ios.html",
    "title": "📱 iPhone · 7D",
    "cat": "Pobierz / APK",
-   "http": 200
+   "http": 0
   },
   {
    "file": "kali-live-classic.html",
