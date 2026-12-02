@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02 09:27 CET",
+ "generated": "2026-12-02 10:00 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -279,7 +279,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/shop.html",
    "title": "Ghost X G 🐲 Shop – AI DJ offline · Ghost Open SI · Maxi Ghost SI · DJ DaX Kraków",
    "cat": "Sklep i wsparcie",
-   "http": 200
+   "http": 503
   },
   {
    "file": "sklep.html",
