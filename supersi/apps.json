@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01 22:02 CET",
+ "generated": "2026-12-02 07:19 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -363,7 +363,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/wedj.html",
    "title": "🎚 WeDJ PRO · 7D",
    "cat": "Studio i generatory",
-   "http": 200
+   "http": 0
   },
   {
    "file": "supersi/",
