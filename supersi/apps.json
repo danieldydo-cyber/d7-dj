@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02 14:42 CET",
+ "generated": "2026-12-02 14:57 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -160,7 +160,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/kali-live-tile.html",
    "title": "7D · KALI LIVE · PRO8 Fluid",
    "cat": "Wizualizacje",
-   "http": 503
+   "http": 200
   },
   {
    "file": "kali-live.html",
