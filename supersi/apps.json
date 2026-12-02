@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02 10:16 CET",
+ "generated": "2026-12-02 10:46 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -459,6 +459,11 @@
   {
    "name": "DD-DJ-3.0.1.apk",
    "url": "https://danieldydo-cyber.github.io/d7-dj/downloads/DD-DJ-3.0.1.apk",
+   "mb": 10.6
+  },
+  {
+   "name": "DD-DJ-3.0.2.apk",
+   "url": "https://danieldydo-cyber.github.io/d7-dj/downloads/DD-DJ-3.0.2.apk",
    "mb": 10.6
   },
   {
