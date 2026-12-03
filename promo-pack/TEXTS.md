@@ -142,3 +142,8 @@ Krótki post: „D7 DJ by DJ DaX — techno ~120 BPM w przeglądarce + hub botó
 - D7 Super SI hub – jedno miejsce: aplikacje D7 DJ, boty AI i status całego systemu: https://danieldydo-cyber.github.io/d7-dj/supersi/
 - Krótki tekst (PL): 🎛️ D7 Super SI – hub aplikacji i botów D7 DJ w jednym miejscu. Android, desktop, PWA, wizje + MilkDrop. 👉 https://danieldydo-cyber.github.io/d7-dj/supersi/ #D7DJ #DJDaX #techno
 - Short text (EN): 🎛️ D7 Super SI – one hub for D7 DJ apps and AI bots. Android, desktop, PWA, visuals + MilkDrop. 👉 https://danieldydo-cyber.github.io/d7-dj/supersi/ #D7DJ #DJDaX #techno
+
+## Nowości 2026-12-03
+- DD DJ 3.0.2 – Club Pro (isolator, color FX, loop/roll, hot cues, blend, sync) + 16 scen 3DFX Magic Holographic. Web/Android/Windows: https://danieldydo-cyber.github.io/d7-dj/dd-dj/
+- Krótki tekst (PL): 🎚️ DD DJ 3.0.2 – Club Pro i 16 holograficznych scen wizualizera. Przeglądarka, Android, Windows. 👉 https://danieldydo-cyber.github.io/d7-dj/dd-dj/ #DDDJ #D7DJ #DJDaX #techno
+- Short text (EN): 🎚️ DD DJ 3.0.2 – Club Pro controls and 16 holographic visualizer scenes. Web, Android, Windows. 👉 https://danieldydo-cyber.github.io/d7-dj/dd-dj/ #DDDJ #D7DJ #DJDaX #techno
