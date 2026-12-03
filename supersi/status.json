@@ -1,39 +1,12 @@
 {
- "generated": "2026-12-03 23:48 CET",
- "bots": {
-  "count": 22,
-  "online": [
-   "supergrok",
-   "d",
-   "superbotd",
-   "autofix",
-   "dragon",
-   "77",
-   "dargonmoon",
-   "supercharger",
-   "superd",
-   "megabot",
-   "superg",
-   "mrdfluid",
-   "botpamiec",
-   "botd",
-   "supergrok-web",
-   "djmix",
-   "radiokali",
-   "visualizer",
-   "builderweb",
-   "builderapk",
-   "builderpromo",
-   "paysupport"
-  ]
- },
+ "generated": "2026-12-04 00:19 CET",
+ "bots": null,
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://wan-prisoners-scored-suburban.trycloudflare.com",
+ "liveUrl": null,
  "liveCandidates": [
-  "https://single-happen-commitment-dolls.trycloudflare.com",
-  "https://wan-prisoners-scored-suburban.trycloudflare.com"
+  "https://discipline-blvd-turns-offices.trycloudflare.com"
  ],
- "liveSource": "sync-manifest",
+ "liveSource": "offline",
  "pagesOk": 59,
  "pagesTotal": 59,
  "broken": []
