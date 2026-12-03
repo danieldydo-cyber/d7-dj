@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 10:13 CET",
+ "generated": "2026-12-03 10:20 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,11 +28,12 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://compile-transport-promotional-bowl.trycloudflare.com",
+ "liveUrl": "https://awareness-properties-sanyo-financial.trycloudflare.com",
  "liveCandidates": [
-  "https://compile-transport-promotional-bowl.trycloudflare.com"
+  "https://compile-transport-promotional-bowl.trycloudflare.com",
+  "https://awareness-properties-sanyo-financial.trycloudflare.com"
  ],
- "liveSource": "ntfy",
+ "liveSource": "sync-manifest",
  "pagesOk": 59,
  "pagesTotal": 59,
  "broken": []
