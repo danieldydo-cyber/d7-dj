@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 02:30 CET",
+ "generated": "2026-12-04 13:26 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -307,7 +307,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/superapp.html",
    "title": "7D · Super G 🐲",
    "cat": "Aplikacje DJ",
-   "http": 200
+   "http": 0
   },
   {
    "file": "superbotg.html",
