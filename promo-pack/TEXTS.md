@@ -1,6 +1,6 @@
 # D7 DJ · promo-pack (tylko aplikacje)
 
-Odświeżone 2026-12-02. Oferta: wyłącznie aplikacje D7 DJ (Android APK, Desktop Mac/Windows/Linux, PWA, Universal Bots, D7 Visions, voucher PRO). Sklep: https://danieldydo-cyber.github.io/d7-dj/sklep.html · Pobierz: https://danieldydo-cyber.github.io/d7-dj/download.html · Wizje: https://danieldydo-cyber.github.io/d7-dj/visions.html · Wizje GL (WebGL): https://danieldydo-cyber.github.io/d7-dj/visions-gl.html · iPhone: https://danieldydo-cyber.github.io/d7-dj/ios.html · Radio + generator techno: https://danieldydo-cyber.github.io/d7-dj/radio-gen.html · Super DJ Bot: https://danieldydo-cyber.github.io/d7-dj/dj.html · Generator muzyki: https://danieldydo-cyber.github.io/d7-dj/music-gen.html · Remixlive: https://danieldydo-cyber.github.io/d7-dj/remixlive.html · WeDJ PRO (2 decki online): https://danieldydo-cyber.github.io/d7-dj/wedj.html · PRO DJ Classic + MilkDrop: https://danieldydo-cyber.github.io/d7-dj/pro-dj-classic.html · Hub botów AI: https://danieldydo-cyber.github.io/d7-dj/agents.html · Mega Show 777 (wizualizacje + nagrywanie): https://danieldydo-cyber.github.io/d7-dj/mega-show.html · KALI RADIO (MilkDrop): https://danieldydo-cyber.github.io/d7-dj/kali.html · DJ 777 SI: https://danieldydo-cyber.github.io/d7-dj/dj777si.html · G DJ Super Pro (neonowa konsola): https://danieldydo-cyber.github.io/d7-dj/g-dj-super-pro.html · MK3 Pads (16 padów online, Web MIDI MC-707): https://danieldydo-cyber.github.io/d7-dj/mk3.html
+Odświeżone 2026-12-04. Oferta: wyłącznie aplikacje D7 DJ (Android APK, Desktop Mac/Windows/Linux, PWA, Universal Bots, D7 Visions, voucher PRO). Sklep: https://danieldydo-cyber.github.io/d7-dj/sklep.html · Pobierz: https://danieldydo-cyber.github.io/d7-dj/download.html · Wizje: https://danieldydo-cyber.github.io/d7-dj/visions.html · Wizje GL (WebGL): https://danieldydo-cyber.github.io/d7-dj/visions-gl.html · iPhone: https://danieldydo-cyber.github.io/d7-dj/ios.html · Radio + generator techno: https://danieldydo-cyber.github.io/d7-dj/radio-gen.html · Super DJ Bot: https://danieldydo-cyber.github.io/d7-dj/dj.html · Generator muzyki: https://danieldydo-cyber.github.io/d7-dj/music-gen.html · Remixlive: https://danieldydo-cyber.github.io/d7-dj/remixlive.html · WeDJ PRO (2 decki online): https://danieldydo-cyber.github.io/d7-dj/wedj.html · PRO DJ Classic + MilkDrop: https://danieldydo-cyber.github.io/d7-dj/pro-dj-classic.html · Hub botów AI: https://danieldydo-cyber.github.io/d7-dj/agents.html · Mega Show 777 (wizualizacje + nagrywanie): https://danieldydo-cyber.github.io/d7-dj/mega-show.html · KALI RADIO (MilkDrop): https://danieldydo-cyber.github.io/d7-dj/kali.html · DJ 777 SI: https://danieldydo-cyber.github.io/d7-dj/dj777si.html · G DJ Super Pro (neonowa konsola): https://danieldydo-cyber.github.io/d7-dj/g-dj-super-pro.html · MK3 Pads (16 padów online, Web MIDI MC-707): https://danieldydo-cyber.github.io/d7-dj/mk3.html
 
 ## Facebook (PL)
 
@@ -147,3 +147,16 @@ Krótki post: „D7 DJ by DJ DaX — techno ~120 BPM w przeglądarce + hub botó
 - DD DJ 3.0.2 – Club Pro (isolator, color FX, loop/roll, hot cues, blend, sync) + 16 scen 3DFX Magic Holographic. Web/Android/Windows: https://danieldydo-cyber.github.io/d7-dj/dd-dj/
 - Krótki tekst (PL): 🎚️ DD DJ 3.0.2 – Club Pro i 16 holograficznych scen wizualizera. Przeglądarka, Android, Windows. 👉 https://danieldydo-cyber.github.io/d7-dj/dd-dj/ #DDDJ #D7DJ #DJDaX #techno
 - Short text (EN): 🎚️ DD DJ 3.0.2 – Club Pro controls and 16 holographic visualizer scenes. Web, Android, Windows. 👉 https://danieldydo-cyber.github.io/d7-dj/dd-dj/ #DDDJ #D7DJ #DJDaX #techno
+
+
+## Święta / Mikołajki 2026 (PL)
+
+```
+🎄 Prezent na Mikołajki i Święta: voucher PRO D7 DJ – aplikacja DJ (Android, Desktop, PWA) dla fana muzyki. Odbiór od razu, bez wysyłki 🎁 https://danieldydo-cyber.github.io/d7-dj/prezent.html #D7DJ #DJDaX #prezent #voucher #Święta #aplikacjaDJ
+```
+
+## Christmas gift (EN)
+
+```
+🎄 Christmas gift idea: D7 DJ PRO voucher – a DJ app (Android, Desktop, PWA) for any music fan. Instant delivery 🎁 https://danieldydo-cyber.github.io/d7-dj/prezent.html #D7DJ #DJDaX #giftideas #voucher #DJapp
+```
