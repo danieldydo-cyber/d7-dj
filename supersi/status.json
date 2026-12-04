@@ -1,39 +1,20 @@
 {
- "generated": "2026-12-04 22:36 CET",
- "bots": {
-  "count": 22,
-  "online": [
-   "supergrok",
-   "d",
-   "superbotd",
-   "autofix",
-   "dragon",
-   "77",
-   "dargonmoon",
-   "supercharger",
-   "superd",
-   "megabot",
-   "superg",
-   "mrdfluid",
-   "botpamiec",
-   "botd",
-   "supergrok-web",
-   "djmix",
-   "radiokali",
-   "visualizer",
-   "builderweb",
-   "builderapk",
-   "builderpromo",
-   "paysupport"
-  ]
- },
+ "generated": "2026-12-04 22:56 CET",
+ "bots": null,
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://mass-thru-delhi-relatives.trycloudflare.com",
+ "liveUrl": null,
  "liveCandidates": [
-  "https://mass-thru-delhi-relatives.trycloudflare.com"
+  "https://skirts-chelsea-montgomery-amendment.trycloudflare.com"
  ],
- "liveSource": "ntfy",
- "pagesOk": 59,
+ "liveSource": "offline",
+ "pagesOk": 53,
  "pagesTotal": 59,
- "broken": []
+ "broken": [
+  "https://danieldydo-cyber.github.io/d7-dj/shop.html",
+  "https://danieldydo-cyber.github.io/d7-dj/hub/",
+  "https://danieldydo-cyber.github.io/d7-dj/dunit/",
+  "https://danieldydo-cyber.github.io/d7-dj/pay/",
+  "https://danieldydo-cyber.github.io/d7-dj/promo-pack/",
+  "https://danieldydo-cyber.github.io/d7-dj/visions/"
+ ]
 }
