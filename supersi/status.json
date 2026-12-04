@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 10:30 CET",
+ "generated": "2026-12-04 10:47 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,11 +28,12 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://handled-bears-staff-graham.trycloudflare.com",
+ "liveUrl": "https://empirical-applicant-lotus-compromise.trycloudflare.com",
  "liveCandidates": [
-  "https://handled-bears-staff-graham.trycloudflare.com"
+  "https://handled-bears-staff-graham.trycloudflare.com",
+  "https://empirical-applicant-lotus-compromise.trycloudflare.com"
  ],
- "liveSource": "ntfy",
+ "liveSource": "sync-manifest",
  "pagesOk": 59,
  "pagesTotal": 59,
  "broken": []
