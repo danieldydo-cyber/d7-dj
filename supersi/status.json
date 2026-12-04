@@ -1,15 +1,39 @@
 {
- "generated": "2026-12-04 13:42 CET",
- "bots": null,
+ "generated": "2026-12-04 14:01 CET",
+ "bots": {
+  "count": 22,
+  "online": [
+   "supergrok",
+   "d",
+   "superbotd",
+   "autofix",
+   "dragon",
+   "77",
+   "dargonmoon",
+   "supercharger",
+   "superd",
+   "megabot",
+   "superg",
+   "mrdfluid",
+   "botpamiec",
+   "botd",
+   "supergrok-web",
+   "djmix",
+   "radiokali",
+   "visualizer",
+   "builderweb",
+   "builderapk",
+   "builderpromo",
+   "paysupport"
+  ]
+ },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": null,
+ "liveUrl": "https://rush-bucks-joan-atmosphere.trycloudflare.com",
  "liveCandidates": [
-  "https://while-soft-motivated-framework.trycloudflare.com"
+  "https://rush-bucks-joan-atmosphere.trycloudflare.com"
  ],
- "liveSource": "offline",
- "pagesOk": 58,
+ "liveSource": "ntfy",
+ "pagesOk": 59,
  "pagesTotal": 59,
- "broken": [
-  "https://danieldydo-cyber.github.io/d7-dj/ios.html"
- ]
+ "broken": []
 }
