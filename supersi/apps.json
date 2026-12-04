@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 17:07 CET",
+ "generated": "2026-12-04 17:25 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -27,7 +27,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/autofix.html",
    "title": "🛠 Super Core Auto-Fix · v77",
    "cat": "Boty i SI",
-   "http": 0
+   "http": 200
   },
   {
    "file": "botfactory.html",
@@ -48,7 +48,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/classic.html",
    "title": "7D · D7 DJ · Classic · Daniel Dydo · Kraków",
    "cat": "Aplikacje DJ",
-   "http": 0
+   "http": 200
   },
   {
    "file": "d.html",
@@ -153,7 +153,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/kali-live-classic.html",
    "title": "7D · KALI LIVE · MilkDrop 1080p",
    "cat": "Wizualizacje",
-   "http": 200
+   "http": 0
   },
   {
    "file": "kali-live-tile.html",
@@ -370,14 +370,14 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/supersi/",
    "title": "D7 Super SI · hub botów, aplikacji i 7 silników muzyki · DJ DaX",
    "cat": "Boty i SI",
-   "http": 0
+   "http": 200
   },
   {
    "file": "hub/",
    "url": "https://danieldydo-cyber.github.io/d7-dj/hub/",
    "title": "D7 HUB // BOTS × BRAINS — boty DJ DaX",
    "cat": "Boty i SI",
-   "http": 0
+   "http": 200
   },
   {
    "file": "dunit/",
@@ -391,7 +391,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/pay/",
    "title": "Wesprzyj / Płatności · D7 DJ",
    "cat": "Sklep i wsparcie",
-   "http": 0
+   "http": 200
   },
   {
    "file": "promo-pack/",
