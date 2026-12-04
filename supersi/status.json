@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-04 14:53 CET",
+ "generated": "2026-12-04 15:14 CET",
  "bots": null,
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://seconds-individuals-suffered-streets.trycloudflare.com",
+ "liveUrl": null,
  "liveCandidates": [
   "https://seconds-individuals-suffered-streets.trycloudflare.com"
  ],
- "liveSource": "ntfy",
+ "liveSource": "offline",
  "pagesOk": 59,
  "pagesTotal": 59,
  "broken": []
