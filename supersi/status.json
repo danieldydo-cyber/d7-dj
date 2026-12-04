@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 15:33 CET",
+ "generated": "2026-12-04 15:49 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,12 +28,14 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://geological-hospitality-designated-tip.trycloudflare.com",
+ "liveUrl": "https://wash-protective-passport-charleston.trycloudflare.com",
  "liveCandidates": [
-  "https://geological-hospitality-designated-tip.trycloudflare.com"
+  "https://wash-protective-passport-charleston.trycloudflare.com"
  ],
  "liveSource": "ntfy",
- "pagesOk": 59,
+ "pagesOk": 58,
  "pagesTotal": 59,
- "broken": []
+ "broken": [
+  "https://danieldydo-cyber.github.io/d7-dj/gpro.html"
+ ]
 }
