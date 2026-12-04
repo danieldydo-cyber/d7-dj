@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 17:40 CET",
+ "generated": "2026-12-04 17:56 CET",
  "bots": null,
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
  "liveUrl": null,
@@ -7,9 +7,7 @@
   "https://knock-profits-rejected-documented.trycloudflare.com"
  ],
  "liveSource": "offline",
- "pagesOk": 58,
+ "pagesOk": 59,
  "pagesTotal": 59,
- "broken": [
-  "https://danieldydo-cyber.github.io/d7-dj/dragon71b.html"
- ]
+ "broken": []
 }
