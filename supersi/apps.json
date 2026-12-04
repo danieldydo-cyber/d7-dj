@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 13:26 CET",
+ "generated": "2026-12-04 13:42 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -146,7 +146,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/ios.html",
    "title": "📱 iPhone · 7D",
    "cat": "Pobierz / APK",
-   "http": 200
+   "http": 0
   },
   {
    "file": "kali-live-classic.html",
@@ -307,7 +307,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/superapp.html",
    "title": "7D · Super G 🐲",
    "cat": "Aplikacje DJ",
-   "http": 0
+   "http": 200
   },
   {
    "file": "superbotg.html",
