@@ -1,41 +1,13 @@
 {
- "generated": "2026-12-04 15:49 CET",
- "bots": {
-  "count": 22,
-  "online": [
-   "supergrok",
-   "d",
-   "superbotd",
-   "autofix",
-   "dragon",
-   "77",
-   "dargonmoon",
-   "supercharger",
-   "superd",
-   "megabot",
-   "superg",
-   "mrdfluid",
-   "botpamiec",
-   "botd",
-   "supergrok-web",
-   "djmix",
-   "radiokali",
-   "visualizer",
-   "builderweb",
-   "builderapk",
-   "builderpromo",
-   "paysupport"
-  ]
- },
+ "generated": "2026-12-04 16:11 CET",
+ "bots": null,
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://wash-protective-passport-charleston.trycloudflare.com",
+ "liveUrl": null,
  "liveCandidates": [
   "https://wash-protective-passport-charleston.trycloudflare.com"
  ],
- "liveSource": "ntfy",
- "pagesOk": 58,
+ "liveSource": "offline",
+ "pagesOk": 59,
  "pagesTotal": 59,
- "broken": [
-  "https://danieldydo-cyber.github.io/d7-dj/gpro.html"
- ]
+ "broken": []
 }
