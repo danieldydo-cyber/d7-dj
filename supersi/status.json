@@ -1,20 +1,13 @@
 {
- "generated": "2026-12-04 22:56 CET",
+ "generated": "2026-12-04 23:13 CET",
  "bots": null,
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
  "liveUrl": null,
  "liveCandidates": [
-  "https://skirts-chelsea-montgomery-amendment.trycloudflare.com"
+  "https://picking-kodak-sharp-javascript.trycloudflare.com"
  ],
  "liveSource": "offline",
- "pagesOk": 53,
+ "pagesOk": 59,
  "pagesTotal": 59,
- "broken": [
-  "https://danieldydo-cyber.github.io/d7-dj/shop.html",
-  "https://danieldydo-cyber.github.io/d7-dj/hub/",
-  "https://danieldydo-cyber.github.io/d7-dj/dunit/",
-  "https://danieldydo-cyber.github.io/d7-dj/pay/",
-  "https://danieldydo-cyber.github.io/d7-dj/promo-pack/",
-  "https://danieldydo-cyber.github.io/d7-dj/visions/"
- ]
+ "broken": []
 }

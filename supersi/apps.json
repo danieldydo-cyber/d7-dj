@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 22:56 CET",
+ "generated": "2026-12-04 23:13 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -279,7 +279,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/shop.html",
    "title": "Ghost X G 🐲 Shop – AI DJ offline · Ghost Open SI · Maxi Ghost SI · DJ DaX Kraków",
    "cat": "Sklep i wsparcie",
-   "http": 0
+   "http": 200
   },
   {
    "file": "sklep.html",
@@ -377,28 +377,28 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/hub/",
    "title": "D7 HUB // BOTS × BRAINS — boty DJ DaX",
    "cat": "Boty i SI",
-   "http": 0
+   "http": 200
   },
   {
    "file": "dunit/",
    "url": "https://danieldydo-cyber.github.io/d7-dj/dunit/",
    "title": "D Unit · Super SI — hub botów DJ DaX",
    "cat": "Boty i SI",
-   "http": 0
+   "http": 200
   },
   {
    "file": "pay/",
    "url": "https://danieldydo-cyber.github.io/d7-dj/pay/",
    "title": "Wesprzyj / Płatności · D7 DJ",
    "cat": "Sklep i wsparcie",
-   "http": 0
+   "http": 200
   },
   {
    "file": "promo-pack/",
    "url": "https://danieldydo-cyber.github.io/d7-dj/promo-pack/",
    "title": "Promo pack · DJ DaX · D7 DJ Kraków",
    "cat": "Sklep i wsparcie",
-   "http": 0
+   "http": 200
   },
   {
    "file": "gx/",
@@ -412,7 +412,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/visions/",
    "title": "D7 Visions · 77 generatorów wizji + MilkDrop · DJ DaX",
    "cat": "Wizualizacje",
-   "http": 0
+   "http": 200
   }
  ],
  "apks": [
