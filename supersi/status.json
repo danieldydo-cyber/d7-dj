@@ -1,41 +1,19 @@
 {
- "generated": "2026-12-04 16:47 CET",
- "bots": {
-  "count": 22,
-  "online": [
-   "supergrok",
-   "d",
-   "superbotd",
-   "autofix",
-   "dragon",
-   "77",
-   "dargonmoon",
-   "supercharger",
-   "superd",
-   "megabot",
-   "superg",
-   "mrdfluid",
-   "botpamiec",
-   "botd",
-   "supergrok-web",
-   "djmix",
-   "radiokali",
-   "visualizer",
-   "builderweb",
-   "builderapk",
-   "builderpromo",
-   "paysupport"
-  ]
- },
+ "generated": "2026-12-04 17:07 CET",
+ "bots": null,
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://specialist-jul-worcester-demographic.trycloudflare.com",
+ "liveUrl": null,
  "liveCandidates": [
   "https://specialist-jul-worcester-demographic.trycloudflare.com"
  ],
- "liveSource": "ntfy",
- "pagesOk": 58,
+ "liveSource": "offline",
+ "pagesOk": 54,
  "pagesTotal": 59,
  "broken": [
-  "https://danieldydo-cyber.github.io/d7-dj/gx/"
+  "https://danieldydo-cyber.github.io/d7-dj/autofix.html",
+  "https://danieldydo-cyber.github.io/d7-dj/classic.html",
+  "https://danieldydo-cyber.github.io/d7-dj/supersi/",
+  "https://danieldydo-cyber.github.io/d7-dj/hub/",
+  "https://danieldydo-cyber.github.io/d7-dj/pay/"
  ]
 }
