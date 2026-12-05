@@ -4,6 +4,8 @@
   var FB = 'https://www.facebook.com/share/19odcEUtXX/';
   var WA = 'https://wa.me/48730377357';
   var MAIL = 'mailto:danieldydo@gmail.com';
+  var TT_DAX = 'https://vm.tiktok.com/ZN8uqSuvJ/';
+  var TT = 'https://vm.tiktok.com/ZN8x3MWE7/';
   var CSS = ''
     + '#d7-support-banner,.d7-support-banner{display:block;margin:0;padding:8px 12px;'
     + 'background:linear-gradient(90deg,#2a0608,#1a0418 45%,#12061a);border-bottom:1px solid #ff4d00;'
@@ -15,6 +17,8 @@
     + '.d7-support-banner a.d7sb-fb{background:#1877f2;color:#fff!important;padding:5px 10px;border-radius:8px;display:inline-block}'
     + '.d7-support-banner a.d7sb-mail{background:#ffc400;color:#111!important;padding:5px 10px;border-radius:8px;display:inline-block}'
     + '.d7-support-banner a.d7sb-wa{background:#25d366;color:#031!important;padding:5px 10px;border-radius:8px;display:inline-block}'
+    + '.d7-support-banner a.d7sb-ttdax{background:#fe2c55;color:#fff!important;padding:5px 10px;border-radius:8px;display:inline-block}'
+    + '.d7-support-banner a.d7sb-tt{background:#010101;color:#fff!important;padding:5px 10px;border-radius:8px;display:inline-block;box-shadow:0 0 0 1px #25f4ee,0 0 0 2px #fe2c55}'
     + '.d7-support-banner button.d7sb-cp{background:#24100f;color:#f1e3df;border:1px solid #ff4d00;border-radius:8px;padding:4px 8px;cursor:pointer;font:700 12px system-ui}'
     + '.d7-support-banner button.d7sb-cp:hover{border-color:#ffc400;color:#ffc400}';
   var HTML = ''
@@ -28,6 +32,8 @@
     + '<a class="d7sb-wa" href="'+WA+'" target="_blank" rel="noopener">WhatsApp</a>'
     + '<a class="d7sb-fb" href="'+FB+'" target="_blank" rel="noopener">Facebook</a>'
     + '<a class="d7sb-mail" href="'+MAIL+'" title="Napisz do Daniela: danieldydo@gmail.com">✉ E-mail</a>'
+    + '<a class="d7sb-ttdax" href="'+TT_DAX+'" target="_blank" rel="noopener">DJ DaX TikTok</a>'
+    + '<a class="d7sb-tt" href="'+TT+'" target="_blank" rel="noopener">TikTok 🎵</a>'
     + '</div>';
   function cp(t, btn){
     var ok = function(){ if(!btn) return; var o=btn.textContent; btn.textContent='✅ Skopiowano'; setTimeout(function(){btn.textContent=o},1500); };

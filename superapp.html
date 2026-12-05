@@ -57,12 +57,15 @@ form{display:flex;gap:6px;margin-top:9px}input,select{background:#0e0606;border:
 <span>lub przelew Nest Bank IBAN <b>PL45 1870 1045 2083 1058 7576 0001</b>, odbiorca <b>Daniel Dydo</b>, BIC <b>NESBPLPW</b></span>
 <a class="d7sb-wa" href="https://wa.me/48730377357" target="_blank" rel="noopener">WhatsApp</a>
 <a class="d7sb-fb" href="https://www.facebook.com/share/19odcEUtXX/" target="_blank" rel="noopener">Facebook</a>
+<a class="d7sb-mail" href="mailto:danieldydo@gmail.com" title="Napisz do Daniela: danieldydo@gmail.com">✉ E-mail</a>
+<a class="d7sb-ttdax" href="https://vm.tiktok.com/ZN8uqSuvJ/" target="_blank" rel="noopener">DJ DaX TikTok</a>
+<a class="d7sb-tt" href="https://vm.tiktok.com/ZN8x3MWE7/" target="_blank" rel="noopener">TikTok 🎵</a>
 </div>
 </aside>
-<script src="/js/d7-support-banner.js?v=1" defer></script>
+<script src="/js/d7-support-banner.js?v=2" defer></script>
 <canvas id="viz"></canvas>
 <div class="top"><h1>🐲 SUPER G · D7 DJ</h1>
-<div class="row"><a class="big" id="apk-main" href="/D7-SuperApp.apk" download>📱 POBIERZ APK Super G v4.6 Święta</a><a class="apk-alt" id="apk-x71" href="/downloads/D7-DJ-X71.apk" download>📦 D7 DJ X71 (pełna)</a><button class="btn" id="d7-xmas-bar" title="Motyw świąteczny">🎄 Święta</button><button class="btn" id="inst" style="display:none">⬇ Zainstaluj web</button><button class="gear" id="gear" title="Ustawienia admina">⚙</button></div></div>
+<div class="row"><a class="big" id="apk-main" href="/D7-SuperApp.apk" download>📱 POBIERZ APK Super G v4.7 Święta</a><a class="apk-alt" id="apk-x71" href="/downloads/D7-DJ-X71.apk" download>📦 D7 DJ X71 (pełna)</a><button class="btn" id="d7-xmas-bar" title="Motyw świąteczny">🎄 Święta</button><button class="btn" id="inst" style="display:none">⬇ Zainstaluj web</button><button class="gear" id="gear" title="Ustawienia admina">⚙</button></div></div>
 <div id="d7g-mount"></div>
 <main><div>
 <div class="c" id="chat"><div class="hero">
@@ -115,7 +118,9 @@ form{display:flex;gap:6px;margin-top:9px}input,select{background:#0e0606;border:
 <tr><td>BIC / SWIFT</td><td><b>NESBPLPW</b></td><td></td></tr>
 <tr><td>WhatsApp</td><td colspan="2"><a href="https://wa.me/48730377357" target="_blank" rel="noopener">wa.me/48730377357</a></td></tr>
 <tr><td>Facebook</td><td colspan="2"><a class="btn tool" href="https://www.facebook.com/share/19odcEUtXX/" target="_blank" rel="noopener">Facebook</a></td></tr>
-<tr><td>E-mail</td><td><a href="mailto:danieldydo@gmail.com">danieldydo@gmail.com</a></td><td><button class="g tool" data-cp="danieldydo@gmail.com" data-d7cp="danieldydo@gmail.com">📋 Kopiuj</button></td></tr></table></div>
+<tr><td>E-mail</td><td><a href="mailto:danieldydo@gmail.com">danieldydo@gmail.com</a></td><td><button class="g tool" data-cp="danieldydo@gmail.com" data-d7cp="danieldydo@gmail.com">📋 Kopiuj</button></td></tr>
+<tr><td>DJ DaX TikTok</td><td colspan="2"><a href="https://vm.tiktok.com/ZN8uqSuvJ/" target="_blank" rel="noopener">vm.tiktok.com/ZN8uqSuvJ</a></td></tr>
+<tr><td>TikTok</td><td colspan="2"><a href="https://vm.tiktok.com/ZN8x3MWE7/" target="_blank" rel="noopener">TikTok 🎵</a></td></tr></table></div>
 <div class="c" id="adslot"><h2>Reklama</h2><div class="k">Miejsce na reklamę (AdSense) — wymaga prawdziwego, zatwierdzonego konta Google AdSense. Brak aktywnych reklam.</div>
 <!-- AdSense: po akceptacji konta wstaw swój identyfikator wydawcy i slot, potem odkomentuj:
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
@@ -165,7 +170,7 @@ var SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR)$('mic').
  $('mic').onclick=()=>{rec.lang=($('lang').value||'pl')=='pl'?'pl-PL':$('lang').value;$('mic').classList.add('rec');try{rec.start()}catch(e){}}}
 $('gear').onclick=()=>{var a=$('adm');a.style.display=a.style.display=='block'?'none':'block'};
 var T=$('tok');T.value=localStorage.getItem('d7.tok')||'';function ts(){$('tokst').textContent=T.value?'token zapisany ✅':'brak (niepotrzebny do zwykłego użycia)'}ts();T.onchange=()=>{localStorage.setItem('d7.tok',T.value.trim());ts()};
-var CMD={help:'pomoc',support:'wsparcie',status:'status',liveurl:'liveurl',bots:'boty',pages:'strony',health:'health',restart_server:'restart serwer',restart_tunnel:'restart tunel',logs:'logi',mem_clear_last:'usuń ostatni',broadcast:'do wszystkich: ',mem_save:'zapamiętaj: ',mem_search:'szukaj: ',relay:'@all '};
+var CMD={help:'pomoc',support:'wsparcie',tiktok:'tiktok',status:'status',liveurl:'liveurl',bots:'boty',pages:'strony',health:'health',restart_server:'restart serwer',restart_tunnel:'restart tunel',logs:'logi',mem_clear_last:'usuń ostatni',broadcast:'do wszystkich: ',mem_save:'zapamiętaj: ',mem_search:'szukaj: ',relay:'@all '};
 fetch('/api/actions').then(r=>r.json()).then(j=>{$('acts').innerHTML=j.actions.map(a=>`<button class="g tool" title="${esc(a.desc)}" data-a="${a.name}">${a.name}${a.needsToken?' 🔒':''}</button>`).join('');
  document.querySelectorAll('#acts button').forEach(b=>b.onclick=()=>{var c=CMD[b.dataset.a]||b.dataset.a;$('q').value=c;if(/[: ]$/.test(c))$('q').focus();else $('f').requestSubmit()})});
 function rl(){fetch('/api/relay').then(r=>r.json()).then(j=>{$('rl').innerHTML=(j.queue||[]).slice(-12).reverse().map(e=>`<div>${e.at.slice(11,16)} → <b>${esc(e.to)}</b> [${e.status}] ${esc(e.text.slice(0,70))}</div>`).join('')||'pusta kolejka'}).catch(()=>{})}
