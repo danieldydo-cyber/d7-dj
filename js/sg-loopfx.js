@@ -103,7 +103,7 @@ function makeEngine(ctx){
   for(var i=0;i<order.length-1;i++)order[i].output.connect(order[i+1].input);
   order[order.length-1].output.connect(E.master);
   E.analyser=ctx.createAnalyser();E.analyser.fftSize=1024;E.master.connect(E.analyser);
-  E.master.connect(ctx.destination);
+  E.master.connect(ctx.sgOut||ctx.destination);
   E.nodes=N;
 
   E.init=function(){
@@ -275,7 +275,10 @@ function renderOffline(opts){
 /* ---------------- Manifest ---------------- */
 var PACKS=[
  {id:'all',n:'Wszystkie pakiety'},
+ {id:'genius',n:'🧠 Genius Special Best Sound (DaX)'},
  {id:'queen',n:'👑 Queen Vibe (DaX original)'},
+ {id:'neon',n:'🌆 Neon Wave (DaX original)'},
+ {id:'moje',n:'🎧 DaX Moje Sample (twoje MP3)'},
  {id:'street',n:'🚦 Street Set'},
  {id:'xmas',n:'🎄 Berlin Christmas Techno'},
  {id:'dax',n:'DJ DaX'},{id:'techno',n:'Techno'},{id:'trance',n:'Trance'},{id:'jungle',n:'Jungle'},{id:'house',n:'House'},
@@ -377,7 +380,7 @@ function UI(){
 
   function ensureCtx(){
     if(st.ctx){if(st.ctx.state==='suspended')st.ctx.resume();return Promise.resolve(st.eng)}
-    var AC=window.AudioContext||window.webkitAudioContext;st.ctx=new AC({latencyHint:'interactive'});
+    var AC=window.AudioContext||window.webkitAudioContext;st.ctx=window.SGBus?SGBus.ctx():new AC({latencyHint:'interactive'});
     st.eng=makeEngine(st.ctx);window.__sgfxEngine=st.eng;
     return st.eng.init().then(function(){syncEngFromUI();startMeter();return st.eng});
   }
@@ -401,7 +404,7 @@ function UI(){
       return new Promise(function(res,rej){st.ctx.decodeAudioData(ab,res,rej)})}).then(function(b){st.bufs[l.id]=b;return b});
   }
   function pauseOthers(){
-    ['kr-a','berlinXmasAudio','queenVibeAudio','streetSetAudio'].forEach(function(id){var a=$(id);if(a&&!a.paused){a.pause();if(id==='kr-a'){var p=$('kr-p');if(p)p.textContent='▶'}}});
+    ['kr-a','berlinXmasAudio','queenVibeAudio','streetSetAudio','neonAudio','geniusAudio','mojeAudio'].forEach(function(id){var a=$(id);if(a&&!a.paused){a.pause();if(id==='kr-a'){var p=$('kr-p');if(p)p.textContent='▶'}}});
     document.querySelectorAll('audio').forEach(function(a){if(!a.paused&&a.id!=='sgfx-none')a.pause()});
   }
   function pick(l){
@@ -444,7 +447,7 @@ function UI(){
     win.classList.remove('sg-open','sg-fs');document.body.style.overflow='';
     if(st.rec)stopRec();
     if(st.eng&&st.eng.playing){st.eng.stop();setPlayBtn()}
-    if(st.ctx&&st.ctx.state==='running')st.ctx.suspend();
+    if(st.ctx&&st.ctx.state==='running'&&!window.SGBus)st.ctx.suspend();
     if(location.hash==='#loopfx'){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}
   }
   function toggleFs(){
