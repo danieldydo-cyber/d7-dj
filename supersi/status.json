@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 18:51 CET",
+ "generated": "2026-12-05 19:21 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -33,7 +33,9 @@
   "https://european-lbs-ancient-speech.trycloudflare.com"
  ],
  "liveSource": "ntfy",
- "pagesOk": 59,
+ "pagesOk": 58,
  "pagesTotal": 59,
- "broken": []
+ "broken": [
+  "https://danieldydo-cyber.github.io/d7-dj/sklep.html"
+ ]
 }

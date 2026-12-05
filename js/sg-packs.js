@@ -8,6 +8,8 @@ var PACKS=[
   desc:'Najwyższa jakość: hip-hop (Kali) + Berlin techno + trance, 120–130 BPM, warstwowa synteza, szerokie stereo, sidechain i mastering −9 LUFS / −1 dBTP. To domyślny styl Generator Set DJ. Własna synteza — bez cudzych nagrań i bez płatnego AI.',cover:true},
  {id:'neon',emoji:'🌆',title:'Neon Wave Pack (DaX original)',dir:'neon-wave',prev:'DJ_DaX_Neon_Wave_Preview.mp3',hl:'neon',
   desc:'Melodyjny dance-pop / house 122–126 BPM: pulse kick, offbeat bass, hook pluck, chord stabs, disco hats i arp glow. Własna synteza, mastering −9 LUFS.'},
+ {id:'polrap',emoji:'🎤',title:'Polski Rap Legenda (DaX)',dir:'polrap-legenda',prev:'DJ_DaX_Polski_Rap_Legenda_Preview.mp3',hl:'polrap',
+  desc:'Oryginalny boom-bap w klimacie polskiego rapu lat 90., 88–96 BPM: zakurzone swingowane bębny, szum winylu, syntetyczne scratche DJ, głęboki bas, pianino i smyczki. Cała synteza — bez próbek, tekstów i nagrań jakichkolwiek wykonawców.'},
  {id:'moje',emoji:'🎧',title:'DaX Moje Sample (twoje MP3)',dir:'moje-sample',prev:'DJ_DaX_Hood_Black_Banger_Preview.mp3',hl:'moje',
   desc:'Twoje własne pliki MP3: 4 pętle + klip 8 taktów + 2 one-shoty; BPM i tonacja wykryte z audio, pętle przycięte do taktów. Podgląd 1:15 miksu „Hood Black Banger” (Maria 19 Urodzinki); pełny 27-min miks i WAV na Dysku.'}
 ];
@@ -56,7 +58,7 @@ function boot(){
       var c=mk(p,loops,shots);
       if(anchor&&anchor.parentNode)anchor.parentNode.insertBefore(c,anchor);else document.body.appendChild(c);
     });
-    if(location.hash&&/^#(genius|neon|moje)PackFeat$/.test(location.hash)){var t=document.querySelector(location.hash);if(t)t.scrollIntoView()}
+    if(location.hash&&/^#(genius|neon|moje|polrap)PackFeat$/.test(location.hash)){var t=document.querySelector(location.hash);if(t)t.scrollIntoView()}
   }).catch(function(){});
 }
 if(document.readyState!=='loading')boot();else document.addEventListener('DOMContentLoaded',boot);

@@ -10,7 +10,7 @@ function rngMaker(seed){var a=(seed>>>0)||1;return function(){a|=0;a=a+0x6D2B79F
 function fmtT(s){s=Math.max(0,Math.round(s));var m=Math.floor(s/60),x=s%60;return m+':'+('0'+x).slice(-2)}
 
 /* ---------------- roles ---------------- */
-var PACKNAMES={genius:'🧠 Genius Special Best Sound',queen:'👑 Queen Vibe',neon:'🌆 Neon Wave',moje:'🎧 DaX Moje Sample',street:'🚦 Street Set',xmas:'🎄 Berlin Christmas Techno',dax:'DJ DaX',techno:'Techno',trance:'Trance',house:'House',jungle:'Jungle',hiphop:'Hip-hop',trap:'Trap',krakow:'Kraków',dark:'Dark / Hood',birthday:'Birthday'};
+var PACKNAMES={genius:'🧠 Genius Special Best Sound',queen:'👑 Queen Vibe',neon:'🌆 Neon Wave',moje:'🎧 DaX Moje Sample',polrap:'🎤 Polski Rap Legenda',street:'🚦 Street Set',xmas:'🎄 Berlin Christmas Techno',dax:'DJ DaX',techno:'Techno',trance:'Trance',house:'House',jungle:'Jungle',hiphop:'Hip-hop',trap:'Trap',krakow:'Kraków',dark:'Dark / Hood',birthday:'Birthday'};
 var ROLEGAIN={kick:.78,full:.66,bass:.6,hat:.42,perc:.42,mel:.5,pad:.46,fx:.42};
 function roleOf(l){
   var n=((l.name||'')+' '+(l.id||'')).toLowerCase();
@@ -140,7 +140,8 @@ function planSet(o){
   var track=[],names=function(L){return ['kick','full','bass','mel','pad'].map(function(r){return L[r]?L[r].name.replace(/^DJ DaX /,'').replace(/^DaX Moje Sample /,''):null}).filter(function(x,i,a){return x&&a.indexOf(x)===i}).slice(0,3).join(' + ')};
   secs.forEach(function(s,i){
     var lab={intro:'INTRO',build:'BUILD',drop:'DROP',break:'BREAK',outro:'OUTRO'}[s.type];
-    track.push({t:s.start,type:s.type,label:lab,bpm:s.bpm,bars:s.bars,text:names(s.L),cycle:s.cycle,idx:i});
+    var nm=[];['kick','full','bass','mel','pad','perc','hat','fx'].forEach(function(r){s.layers.forEach(function(ly){if(ly.role===r){var n=ly.loop.name.replace(/^DJ DaX /,'').replace(/^DaX Moje Sample /,'');if(nm.indexOf(n)<0)nm.push(n)}})});
+    track.push({t:s.start,type:s.type,label:lab,bpm:s.bpm,bars:s.bars,text:nm.slice(0,3).join(' + ')+(nm.length>3?' +'+(nm.length-3):''),cycle:s.cycle,idx:i});
   });
   var total=secs[secs.length-1].end+3;
   var used={};layers.forEach(function(l){used[l.id]=l.loop});
@@ -315,7 +316,7 @@ function UI(){
       var cnt={};st.loops.forEach(function(l){cnt[l.style]=(cnt[l.style]||0)+1});st.styles=cnt;renderStyles();return st.loops});
   }
   function renderStyles(){
-    var order=['genius','queen','neon','moje','street','xmas'].concat(Object.keys(st.styles).filter(function(k){return ['genius','queen','neon','moje','street','xmas'].indexOf(k)<0}));
+    var order=['genius','queen','neon','moje','polrap','street','xmas'].concat(Object.keys(st.styles).filter(function(k){return ['genius','queen','neon','moje','polrap','street','xmas'].indexOf(k)<0}));
     $('sgset-styles').innerHTML=order.filter(function(k){return st.styles[k]}).map(function(k){return '<label><input type="checkbox" data-style="'+k+'"'+(st.sel.indexOf(k)>=0?' checked':'')+'> '+(PACKNAMES[k]||k)+' ('+st.styles[k]+')</label>'}).join('');
   }
   function readOpts(){
@@ -422,7 +423,12 @@ function UI(){
       if(t.id==='sgset-rec'){SGBus.openPanel();return}
       if(t.id==='sgset-txt'){var b=new Blob([trackTxt()],{type:'text/plain;charset=utf-8'}),aEl=document.createElement('a');aEl.href=URL.createObjectURL(b);aEl.download='DaX-Set-tracklista-'+st.plan.minutes+'min.txt';document.body.appendChild(aEl);aEl.click();aEl.remove();return}
     });
-    win.addEventListener('change',function(e){if(e.target.getAttribute&&e.target.getAttribute('data-style')&&st.plan)status('Zmieniono style — kliknij „Zbuduj set”.')});
+    win.addEventListener('change',function(e){if(e.target.getAttribute&&e.target.getAttribute('data-style')){
+      var sel=[].slice.call(win.querySelectorAll('[data-style]:checked')).map(function(c){return c.getAttribute('data-style')});
+      var bp=(st.loops||[]).filter(function(l){return sel.indexOf(l.style)>=0}).map(function(l){return l.bpm}).sort(function(a,b){return a-b});
+      if(bp.length){var med=bp[Math.floor(bp.length/2)],b0=+$('sgset-b0').value||120,b1=+$('sgset-b1').value||130;
+        if(med<b0/1.17||med>b1/0.86){$('sgset-b0').value=Math.round(med-4);$('sgset-b1').value=Math.round(med+4);status('BPM dopasowane do wybranych paczek ('+Math.round(med-4)+'–'+Math.round(med+4)+'). Kliknij „Zbuduj set”.')}
+        else if(st.plan)status('Zmieniono style — kliknij „Zbuduj set”.')}}});
   }
   function injectButton(){
     if(document.getElementById('sgset-btn'))return;
