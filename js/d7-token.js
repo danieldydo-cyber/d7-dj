@@ -94,3 +94,5 @@ window.addEventListener('message',function(e){if(e.data&&e.data.type=='d7:resize
 
 /* v71-support: voluntary D7 DJ support banner on every page that loads this shim */
 (function(){if(window.__d7sbLoader)return;window.__d7sbLoader=1;var s=document.currentScript&&document.currentScript.src||'',b=s?s.replace(/js\/d7-token\.js.*$/,''):'/';var e=document.createElement('script');e.src=b+'js/d7-support-banner.js?v=1';e.defer=true;(document.head||document.documentElement).appendChild(e)})();
+/* v4.6-failover: multi-tunnel failover (primary -> backups, see js/d7-failover.js) */
+(function(){if(window.__d7foLoader)return;window.__d7foLoader=1;var s=document.currentScript&&document.currentScript.src||'',b=s?s.replace(/js\/d7-token\.js.*$/,''):'/';var e=document.createElement('script');e.src=b+'js/d7-failover.js?v=1';e.defer=true;(document.head||document.documentElement).appendChild(e)})();

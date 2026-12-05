@@ -3,6 +3,7 @@
   if (window.__d7supportBanner) return; window.__d7supportBanner = 1;
   var FB = 'https://www.facebook.com/share/19odcEUtXX/';
   var WA = 'https://wa.me/48730377357';
+  var MAIL = 'mailto:danieldydo@gmail.com';
   var CSS = ''
     + '#d7-support-banner,.d7-support-banner{display:block;margin:0;padding:8px 12px;'
     + 'background:linear-gradient(90deg,#2a0608,#1a0418 45%,#12061a);border-bottom:1px solid #ff4d00;'
@@ -12,6 +13,7 @@
     + '.d7-support-banner .d7sb-vol{color:#39ff88;font-weight:700}'
     + '.d7-support-banner a{color:#00f0ff;font-weight:700;text-decoration:none}'
     + '.d7-support-banner a.d7sb-fb{background:#1877f2;color:#fff!important;padding:5px 10px;border-radius:8px;display:inline-block}'
+    + '.d7-support-banner a.d7sb-mail{background:#ffc400;color:#111!important;padding:5px 10px;border-radius:8px;display:inline-block}'
     + '.d7-support-banner a.d7sb-wa{background:#25d366;color:#031!important;padding:5px 10px;border-radius:8px;display:inline-block}'
     + '.d7-support-banner button.d7sb-cp{background:#24100f;color:#f1e3df;border:1px solid #ff4d00;border-radius:8px;padding:4px 8px;cursor:pointer;font:700 12px system-ui}'
     + '.d7-support-banner button.d7sb-cp:hover{border-color:#ffc400;color:#ffc400}';
@@ -25,6 +27,7 @@
     + '<span>lub przelew Nest Bank IBAN <b>PL45 1870 1045 2083 1058 7576 0001</b>, odbiorca <b>Daniel Dydo</b>, BIC <b>NESBPLPW</b></span>'
     + '<a class="d7sb-wa" href="'+WA+'" target="_blank" rel="noopener">WhatsApp</a>'
     + '<a class="d7sb-fb" href="'+FB+'" target="_blank" rel="noopener">Facebook</a>'
+    + '<a class="d7sb-mail" href="'+MAIL+'" title="Napisz do Daniela: danieldydo@gmail.com">✉ E-mail</a>'
     + '</div>';
   function cp(t, btn){
     var ok = function(){ if(!btn) return; var o=btn.textContent; btn.textContent='✅ Skopiowano'; setTimeout(function(){btn.textContent=o},1500); };
