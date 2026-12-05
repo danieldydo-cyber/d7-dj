@@ -45,7 +45,20 @@ form{display:flex;gap:6px;margin-top:9px}input,select{background:#0e0606;border:
 <meta property="og:image" content="https://danieldydo-cyber.github.io/d7-dj/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "D7 Super App", "url": "https://danieldydo-cyber.github.io/d7-dj/superapp.html", "description": "D7 Super App: DJ, radio, wizualizacje i boty w jednej aplikacji webowej od DJ DaX.", "inLanguage": "pl", "author": {"@type": "Person", "name": "DJ DaX", "address": {"@type": "PostalAddress", "addressLocality": "Kraków", "addressCountry": "PL"}}, "applicationCategory": "MultimediaApplication", "operatingSystem": "Android, iOS, macOS, Windows, Web"}</script>
-</head><body><a href="gpro.html" id="gpro-banner" style="display:block;text-align:center;background:linear-gradient(90deg,#600,#f60);color:#fff;font:bold 22px system-ui;padding:14px;text-decoration:none">😈 Super Bot G Pro — lip-sync, rozmowa PL, Multiroom, DJ w panelu, Build app</a><a href="g.html" id="g-banner" style="display:block;text-align:center;background:linear-gradient(90deg,#a00,#f40);color:#fff;font:bold 22px system-ui;padding:14px;text-decoration:none">😈 Super Bot G — gadający awatar, wszystkie boty, Multiroom, Multitool</a><a href="dj.html" id="dj-banner" style="display:block;text-align:center;background:linear-gradient(90deg,#063,#0a8);color:#fff;font:bold 22px system-ui;padding:14px;text-decoration:none">🎛 Super DJ Bot — 2 decki radia, looper, FX, generator, pętle CC</a><canvas id="viz"></canvas>
+</head><body><a href="gpro.html" id="gpro-banner" style="display:block;text-align:center;background:linear-gradient(90deg,#600,#f60);color:#fff;font:bold 22px system-ui;padding:14px;text-decoration:none">😈 Super Bot G Pro — lip-sync, rozmowa PL, Multiroom, DJ w panelu, Build app</a><a href="g.html" id="g-banner" style="display:block;text-align:center;background:linear-gradient(90deg,#a00,#f40);color:#fff;font:bold 22px system-ui;padding:14px;text-decoration:none">😈 Super Bot G — gadający awatar, wszystkie boty, Multiroom, Multitool</a><a href="dj.html" id="dj-banner" style="display:block;text-align:center;background:linear-gradient(90deg,#063,#0a8);color:#fff;font:bold 22px system-ui;padding:14px;text-decoration:none">🎛 Super DJ Bot — 2 decki radia, looper, FX, generator, pętle CC</a><aside id="d7-support-banner" class="d7-support-banner" role="region" aria-label="Wesprzyj dobrowolnie D7 DJ">
+<div class="d7sb-in">
+<b>Wesprzyj D7 DJ 200 PLN</b> <span class="d7sb-vol">· Wesprzyj dobrowolnie</span>
+<span>BLIK na telefon <b>730 377 357</b></span>
+<button type="button" class="d7sb-cp" data-d7cp="730377357" title="Kopiuj numer BLIK">📋 BLIK</button>
+<span>tytuł/kod <b>D7-ZWW3</b></span>
+<button type="button" class="d7sb-cp" data-d7cp="D7-ZWW3" title="Kopiuj kod">📋 kod</button>
+<span>lub przelew Nest Bank IBAN <b>PL45 1870 1045 2083 1058 7576 0001</b>, odbiorca <b>Daniel Dydo</b>, BIC <b>NESBPLPW</b></span>
+<a class="d7sb-wa" href="https://wa.me/48730377357" target="_blank" rel="noopener">WhatsApp</a>
+<a class="d7sb-fb" href="https://www.facebook.com/share/19odcEUtXX/" target="_blank" rel="noopener">Facebook</a>
+</div>
+</aside>
+<script src="/js/d7-support-banner.js?v=1" defer></script>
+<canvas id="viz"></canvas>
 <div class="top"><h1>🐲 SUPER G · D7 DJ</h1>
 <div class="row"><a class="big" href="/Super-G-FINAL.apk" download>📱 POBIERZ APK Super G v4.0</a><button class="btn" id="inst" style="display:none">⬇ Zainstaluj web</button><button class="gear" id="gear" title="Ustawienia admina">⚙</button></div></div>
 <div id="d7g-mount"></div>
@@ -86,10 +99,14 @@ form{display:flex;gap:6px;margin-top:9px}input,select{background:#0e0606;border:
 <div class="k" id="bs" style="margin:6px 0">AI generuje jeden plik HTML; podgląd w bezpiecznym sandboxie (bez dostępu do tej strony).</div>
 <iframe id="bfr" sandbox="allow-scripts" style="width:100%;height:340px;border:1px solid #4a1a16;border-radius:10px;background:#fff;display:none"></iframe>
 <div class="row" style="margin-top:6px"><button class="g tool" id="bdl" style="display:none">⬇ Pobierz .html</button><button class="g tool" id="bsrc" style="display:none">👀 Kod</button></div><pre id="bcode" style="display:none;max-height:200px;overflow:auto;font-size:11px;background:#0e0606;padding:8px;border-radius:8px"></pre></div>
-<div class="c" id="support"><h2>💛 Wesprzyj DJ DaX</h2><div class="k">Tylko informacja — strona nie przetwarza płatności.</div>
-<table><tr><td>BLIK na telefon</td><td><b id="pblik">730 377 357</b></td><td><button class="g tool" data-cp="730377357">📋 Kopiuj</button></td></tr>
+<div class="c" id="support"><h2>💛 Wesprzyj D7 DJ 200 PLN</h2><div class="k">Wesprzyj dobrowolnie — aplikacje, czat, radio, wizualizacje i APK są darmowe i otwarte dla wszystkich. Strona nie przetwarza płatności.</div>
+<table><tr><td>BLIK na telefon</td><td><b id="pblik">730 377 357</b></td><td><button class="g tool" data-cp="730377357" data-d7cp="730377357">📋 Kopiuj</button></td></tr>
+<tr><td>Tytuł / kod</td><td><b id="pcode">D7-ZWW3</b></td><td><button class="g tool" data-cp="D7-ZWW3" data-d7cp="D7-ZWW3">📋 Kopiuj</button></td></tr>
 <tr><td>Nest Bank IBAN</td><td><b id="piban">PL45 1870 1045 2083 1058 7576 0001</b></td><td><button class="g tool" data-cp="PL45187010452083105875760001">📋 Kopiuj</button></td></tr>
-<tr><td>Odbiorca</td><td>Daniel Dydo</td><td></td></tr></table></div>
+<tr><td>Odbiorca</td><td>Daniel Dydo</td><td></td></tr>
+<tr><td>BIC / SWIFT</td><td><b>NESBPLPW</b></td><td></td></tr>
+<tr><td>WhatsApp</td><td colspan="2"><a href="https://wa.me/48730377357" target="_blank" rel="noopener">wa.me/48730377357</a></td></tr>
+<tr><td>Facebook</td><td colspan="2"><a class="btn tool" href="https://www.facebook.com/share/19odcEUtXX/" target="_blank" rel="noopener">Facebook</a></td></tr></table></div>
 <div class="c" id="adslot"><h2>Reklama</h2><div class="k">Miejsce na reklamę (AdSense) — wymaga prawdziwego, zatwierdzonego konta Google AdSense. Brak aktywnych reklam.</div>
 <!-- AdSense: po akceptacji konta wstaw swój identyfikator wydawcy i slot, potem odkomentuj:
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>

@@ -12,10 +12,11 @@
    '#d7p-m .soon{margin-top:8px;padding:8px;border:1px dashed #7a2dff;border-radius:10px;color:#cbf}';
   function ui(){
     var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
-    var b=document.createElement('button');b.id='d7p-btn';b.type='button';b.textContent='💳 Wsparcie';b.title='Wesprzyj DJ DaX (BLIK / przelew)';
+    var b=document.createElement('button');b.id='d7p-btn';b.type='button';b.textContent='💜 Wesprzyj dobrowolnie';b.title='Wesprzyj D7 DJ dobrowolnie (BLIK / przelew)';
     var m=document.createElement('div');m.id='d7p-m';
     m.innerHTML='<div class="bx"><button class="x" aria-label="Zamknij">×</button><div class="slot"></div>'+
       '<a class="wa" href="'+WA+'" target="_blank" rel="noopener">💬 WhatsApp 730 377 357</a>'+
+      '<a class="wa" style="background:#1877f2;color:#fff" href="https://www.facebook.com/share/19odcEUtXX/" target="_blank" rel="noopener">Facebook</a>'+
       '<a class="wa" style="background:#00f0ff" href="'+base+'pay.html">🔗 Strona płatności</a>'+
       '<a class="wa" style="background:#ff2d7a;color:#fff" href="'+base+'prezent.html">🎁 Prezent</a>'+
       '<a class="wa" style="background:linear-gradient(90deg,#00ffd5,#ff00e6);color:#000" href="'+base+'sklep.html">🛒 Sklep</a>'+
