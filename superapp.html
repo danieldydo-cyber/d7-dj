@@ -35,6 +35,8 @@ form{display:flex;gap:6px;margin-top:9px}input,select{background:#0e0606;border:
 .tool{font-size:12px;padding:6px 9px}td{padding:2px 4px;font-size:13px}#qr{width:130px;border-radius:8px}
 #adm{display:none;margin-top:8px}.gear{background:none;border:0;color:#888;font-size:18px;cursor:pointer}
 .rec{background:var(--r)!important;color:#000}
+#d7-santa{display:none}html.d7-xmas #d7-santa{display:inline}
+.apk-alt{font-size:13px;padding:8px 12px;border-radius:10px;background:#24100f;color:var(--t);border:1px solid #c9a227;text-decoration:none;font-weight:700}
 </style><link rel="stylesheet" href="css/d7-visions-gl.css"><script defer src="js/d7-visions-gl.js"></script><!-- seo 2026-10-29 -->
 <meta name="description" content="D7 Super App: DJ, radio, wizualizacje i boty w jednej aplikacji webowej od DJ DaX.">
 <link rel="canonical" href="https://danieldydo-cyber.github.io/d7-dj/superapp.html">
@@ -60,10 +62,10 @@ form{display:flex;gap:6px;margin-top:9px}input,select{background:#0e0606;border:
 <script src="/js/d7-support-banner.js?v=1" defer></script>
 <canvas id="viz"></canvas>
 <div class="top"><h1>🐲 SUPER G · D7 DJ</h1>
-<div class="row"><a class="big" href="/Super-G-FINAL.apk" download>📱 POBIERZ APK Super G v4.0</a><button class="btn" id="inst" style="display:none">⬇ Zainstaluj web</button><button class="gear" id="gear" title="Ustawienia admina">⚙</button></div></div>
+<div class="row"><a class="big" href="/Super-G-FINAL.apk" download>📱 POBIERZ APK Super G v4.3 Święta</a><a class="apk-alt" id="apk-x71" href="/downloads/D7-DJ-X71.apk" download>📦 D7 DJ X71 (pełna)</a><button class="btn" id="d7-xmas-bar" title="Motyw świąteczny">🎄 Święta</button><button class="btn" id="inst" style="display:none">⬇ Zainstaluj web</button><button class="gear" id="gear" title="Ustawienia admina">⚙</button></div></div>
 <div id="d7g-mount"></div>
 <main><div>
-<div class="c"><div class="hero">
+<div class="c" id="chat"><div class="hero">
 <svg id="drag" viewBox="0 0 160 160" aria-label="Super G smok">
  <defs><radialGradient id="sk" cx=".5" cy=".4"><stop offset="0" stop-color="#ff6a2a"/><stop offset="1" stop-color="#8a0d0d"/></radialGradient></defs>
  <path class="wing" d="M58 72 L8 30 L22 66 L4 70 L30 86 Z" fill="#5a0a0a" stroke="#ff4d00" stroke-width="2"/>
@@ -75,6 +77,12 @@ form{display:flex;gap:6px;margin-top:9px}input,select{background:#0e0606;border:
  <g class="jaw"><path d="M60 86 Q80 104 100 86 Q80 96 60 86" fill="#2a0303" stroke="#ff4d00"/><path d="M68 89 l3 5 l3-5 M86 89 l3 5 l3-5" fill="#fff"/></g>
  <text x="80" y="58" text-anchor="middle" font-size="16" font-weight="900" fill="#ffc400">G</text>
  <g class="fire"><path d="M70 100 Q80 140 90 100 Q85 118 80 108 Q75 118 70 100" fill="#ffc400"/><path d="M74 102 Q80 128 86 102 Q80 112 74 102" fill="#ff1744"/></g>
+ <g id="d7-santa" class="d7-santa">
+ <path d="M54 44 L80 6 L106 44 Z" fill="#e31c23" stroke="#7a0d12" stroke-width="1.2"/>
+ <ellipse cx="80" cy="44" rx="30" ry="7" fill="#f6f4ef" stroke="#ddd" stroke-width=".5"/>
+ <circle cx="80" cy="7" r="7" fill="#f8f6f0"/>
+ <circle cx="80" cy="7" r="3.2" fill="#e31c23"/>
+</g>
 </svg>
 <div style="flex:1"><b style="font-size:18px;color:var(--y)">Super G</b> <span class="k">główny gadający bot · połączony z całym zespołem</span><div id="say" class="k">Siema! Jestem Super G 🐲 — pisz albo mów (🎤). Odpowiadam na głos.</div>
 <div class="row" style="margin-top:6px"><button class="g on" id="m-g">🐲 Super G</button><button class="g" id="m-all">⚡ Wszystkie boty</button><select id="who" class="g"></select>
@@ -92,7 +100,7 @@ form{display:flex;gap:6px;margin-top:9px}input,select{background:#0e0606;border:
 <div id="mk-g" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:64px;pointer-events:none">🐲</div>
 <button class="btn" id="mk-start" style="position:absolute;left:50%;top:70%;transform:translateX(-50%)">▶ Start radio + wizualizacja</button></div>
 <div class="row" style="margin-top:6px"><button class="g tool on" id="mk-7">777 auto (15 s)</button><button class="g tool" id="mk-r">🎲 Losowy</button><button class="g tool" id="mk-x">⏭ Następny</button><button class="g tool" id="mk-f">⛶ Pełny ekran</button><button class="g tool" id="mk-mic">🎤 Mikrofon</button></div>
-<div class="row" style="margin-top:6px"><span class="k">Motyw:</span><button class="g tool" data-th="shark">🦈 Rekiny</button><button class="g tool" data-th="diablo">😈 Diablo</button><button class="g tool" data-th="alien">👽 Alien</button><button class="g tool" data-th="mix">777 mix</button><button class="g tool" data-th="none">czysty</button><span class="k" style="margin-left:8px">Jakość:</span><button class="g tool" data-q="auto">Auto</button><button class="g tool" data-q="ultra">Ultra</button><button class="g tool" data-q="eco">Eco</button></div></div>
+<div class="row" style="margin-top:6px"><span class="k">Motyw:</span><button class="g tool" data-th="shark">🦈 Rekiny</button><button class="g tool" data-th="diablo">😈 Diablo</button><button class="g tool" data-th="alien">👽 Alien</button><button class="g tool" data-th="xmas">🎄 Święta</button><button class="g tool" data-th="mix">777 mix</button><button class="g tool" data-th="none">czysty</button><span class="k" style="margin-left:8px">Jakość:</span><button class="g tool" data-q="auto">Auto</button><button class="g tool" data-q="ultra">Ultra</button><button class="g tool" data-q="eco">Eco</button></div></div>
 <div class="c" id="store"><h2>🛒 Sklep / Store</h2><div class="k" style="margin-bottom:6px"><a href="/store.html">Otwórz pełny sklep →</a></div><div id="d7-store">⏳</div></div>
 <div class="c" id="builder"><h2>🛠 App Builder — Super G zbuduje Ci apkę</h2>
 <form id="bf"><input id="bq" style="flex:1" placeholder="np. licznik BPM z przyciskiem TAP, lista zakupów, quiz o techno…" autocomplete="off"><button class="btn" id="bb">Zbuduj 🐲</button></form>
@@ -185,6 +193,6 @@ fetch('/api/build',{method:'POST',headers:{'Content-Type':'application/json'},bo
 $('bdl').onclick=()=>{var n='super-g-app-'+Date.now()+'.html';if(window.D7App&&D7App.saveHtml){D7App.saveHtml(n,HT);return}var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([HT],{type:'text/html'}));a.download=n;a.click()};
 $('bsrc').onclick=()=>{var c=$('bcode');c.style.display=c.style.display=='none'?'block':'none'};})();
 </script>
-<script defer src="js/d7-stations.js"></script><script defer src="js/sg-milk777.js"></script><script defer src="js/d7-store.js"></script>
+<script defer src="js/d7-stations.js"></script><script defer src="js/d7-xmas.js?v=1"></script><script defer src="js/sg-milk777.js"></script><script defer src="js/d7-store.js"></script>
 <script src="js/x77-dunit-link.js" defer></script><script src="js/d7-mk3-link.js?v=1" defer></script>
 </body></html>
