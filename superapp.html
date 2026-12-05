@@ -164,9 +164,9 @@ var SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR)$('mic').
  $('mic').onclick=()=>{rec.lang=($('lang').value||'pl')=='pl'?'pl-PL':$('lang').value;$('mic').classList.add('rec');try{rec.start()}catch(e){}}}
 $('gear').onclick=()=>{var a=$('adm');a.style.display=a.style.display=='block'?'none':'block'};
 var T=$('tok');T.value=localStorage.getItem('d7.tok')||'';function ts(){$('tokst').textContent=T.value?'token zapisany ✅':'brak (niepotrzebny do zwykłego użycia)'}ts();T.onchange=()=>{localStorage.setItem('d7.tok',T.value.trim());ts()};
-var CMD={help:'pomoc',status:'status',liveurl:'liveurl',bots:'boty',pages:'strony',health:'health',restart_server:'restart serwer',restart_tunnel:'restart tunel',logs:'logi',mem_clear_last:'usuń ostatni',broadcast:'do wszystkich: ',mem_save:'zapamiętaj: ',mem_search:'szukaj: ',relay:'@all '};
+var CMD={help:'pomoc',support:'wsparcie',status:'status',liveurl:'liveurl',bots:'boty',pages:'strony',health:'health',restart_server:'restart serwer',restart_tunnel:'restart tunel',logs:'logi',mem_clear_last:'usuń ostatni',broadcast:'do wszystkich: ',mem_save:'zapamiętaj: ',mem_search:'szukaj: ',relay:'@all '};
 fetch('/api/actions').then(r=>r.json()).then(j=>{$('acts').innerHTML=j.actions.map(a=>`<button class="g tool" title="${esc(a.desc)}" data-a="${a.name}">${a.name}${a.needsToken?' 🔒':''}</button>`).join('');
- document.querySelectorAll('#acts button').forEach(b=>b.onclick=()=>{var c=CMD[b.dataset.a];$('q').value=c;if(/[: ]$/.test(c))$('q').focus();else $('f').requestSubmit()})});
+ document.querySelectorAll('#acts button').forEach(b=>b.onclick=()=>{var c=CMD[b.dataset.a]||b.dataset.a;$('q').value=c;if(/[: ]$/.test(c))$('q').focus();else $('f').requestSubmit()})});
 function rl(){fetch('/api/relay').then(r=>r.json()).then(j=>{$('rl').innerHTML=(j.queue||[]).slice(-12).reverse().map(e=>`<div>${e.at.slice(11,16)} → <b>${esc(e.to)}</b> [${e.status}] ${esc(e.text.slice(0,70))}</div>`).join('')||'pusta kolejka'}).catch(()=>{})}
 var TUN='',MESH='?',HB=[];
 function st(){fetch('/api/status').then(r=>r.json()).then(s=>{if(s.tunnel!=TUN){TUN=s.tunnel;$('qr').src='/api/qr.svg?'+Date.now()}
