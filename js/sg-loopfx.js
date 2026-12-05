@@ -50,7 +50,7 @@ function makeEngine(ctx){
   var E={ctx:ctx,fx:defaultFx(),bars:4,reverse:false,speed:1,semis:0,buf:null,info:null,work:null,main:null,mainGain:null,
     stut:null,stutGain:null,stutDiv:null,playing:false,anchorT:0,anchorPos:0,anchorRate:1,tapeOn:false,crushMode:'none'};
   var g=function(v){var n=ctx.createGain();n.gain.value=v==null?1:v;return n};
-  E.bus=g(1); E.master=g(0.9);
+  E.bus=g(1); E.tapeG=g(1); E.tapeG.connect(E.bus); E.master=g(0.9);
   /* wrapper: mix 'x' crossfade, 's' send (dry stays) */
   function wrap(mode,fxIn,fxOut){
     var inp=g(1),out=g(1),dry=g(1),wet=g(0);
@@ -164,7 +164,7 @@ function makeEngine(ctx){
     E.stopSrc(when);
     E.work=E.makeWork();if(!E.work)return;
     var t=when==null?ctx.currentTime:when;
-    E.mainGain=g(1);E.main=mkSrc(E.work);E.main.connect(E.mainGain);E.mainGain.connect(E.bus);
+    E.mainGain=g(1);E.main=mkSrc(E.work);E.main.connect(E.mainGain);E.mainGain.connect(E.tapeG);
     E.main.start(t,(offset||0)%E.work.duration);
     E.anchorT=t;E.anchorPos=(offset||0)%E.work.duration;E.anchorRate=E.rate();E.playing=true;
     E.syncDelay();E.stutterUpdate(true);if(E.fx.tape.on)E.tapeUpdate();
@@ -175,7 +175,7 @@ function makeEngine(ctx){
     var mg=E.mainGain,sg=E.stutGain;setTimeout(function(){try{mg&&mg.disconnect()}catch(e){}try{sg&&sg.disconnect()}catch(e){}},400);
     E.main=null;E.stut=null;E.mainGain=null;E.stutGain=null;E.stutDiv=null;E.playing=false;
   };
-  E.stop=function(){E.stopSrc();E.tapeOn=false};
+  E.stop=function(){E.stopSrc();E.tapeOn=false;E.tapeG.gain.cancelScheduledValues(0);E.tapeG.gain.value=1};
   /* replace the source keeping the position (bars / reverse change) */
   E.restartKeep=function(newPosMap){
     if(!E.playing){return}
@@ -183,7 +183,7 @@ function makeEngine(ctx){
     var w=E.makeWork(),np=newPosMap?newPosMap(p,oldDur,w.duration):p%w.duration;
     var old=E.main,oldG=E.mainGain,t=ctx.currentTime;
     var oldStut=E.stut;if(oldStut){try{oldStut.stop(t+0.02)}catch(e){}E.stut=null;E.stutDiv=null}
-    E.work=w;E.mainGain=g(0);E.main=mkSrc(w);E.main.connect(E.mainGain);E.mainGain.connect(E.bus);
+    E.work=w;E.mainGain=g(0);E.main=mkSrc(w);E.main.connect(E.mainGain);E.mainGain.connect(E.tapeG);
     E.main.start(t,np);E.mainGain.gain.setTargetAtTime(1,t,0.006);
     if(old){oldG.gain.setTargetAtTime(0,t,0.006);try{old.stop(t+0.05)}catch(e){}}
     E.anchorT=t;E.anchorPos=np;E.anchorRate=E.rate();
@@ -196,7 +196,7 @@ function makeEngine(ctx){
     if(!E.playing){return}
     if(quantize&&E.work){var left=(E.work.duration-E.pos())/Math.max(0.05,E.anchorRate);var when=ctx.currentTime+left;
       var oldMain=E.main,oldGain=E.mainGain,oldStut=E.stut;
-      var w=E.makeWork();var ng=g(1),ns=mkSrc(w);ns.connect(ng);ng.connect(E.bus);ns.start(when,0);
+      var w=E.makeWork();var ng=g(1),ns=mkSrc(w);ns.connect(ng);ng.connect(E.tapeG);ns.start(when,0);
       oldGain.gain.setValueAtTime(1,when-0.001);oldGain.gain.setValueAtTime(0,when);try{oldMain.stop(when+0.05)}catch(e){}
       if(oldStut){try{oldStut.stop(when+0.05)}catch(e){}}
       var self=E;setTimeout(function(){},0);
@@ -220,9 +220,10 @@ function makeEngine(ctx){
     if(f.on){
       var floor=clamp(1-f.wet,0,0.95)*E.rate();var tt=Math.max(0.05,f.time);
       [E.main,E.stut].forEach(function(s){if(!s)return;var p=s.playbackRate;p.cancelScheduledValues(t);p.setValueAtTime(p.value,t);p.linearRampToValueAtTime(Math.max(floor,0.0001),t+tt)});
+      var tg=E.tapeG.gain;tg.cancelScheduledValues(t);tg.setValueAtTime(1,t);if(floor<0.05){tg.setValueAtTime(1,t+tt*0.7);tg.linearRampToValueAtTime(0,t+tt*0.98)}
       E.tapeOn=true;E.anchorRate=Math.max(floor,0.0001)*0.5+E.rate()*0.5;
     }else if(E.tapeOn){
-      E.tapeOn=false;E.applyRate(Math.min(0.5,Math.max(0.15,f.time*0.3)));
+      E.tapeOn=false;var back=Math.min(0.5,Math.max(0.15,f.time*0.3));var tg2=E.tapeG.gain;tg2.cancelScheduledValues(t);tg2.setValueAtTime(tg2.value,t);tg2.linearRampToValueAtTime(1,t+back*0.6);E.applyRate(back);
     }
   };
   /* --- stutter / beat repeat: re-triggers a slice of the loop --- */
@@ -237,7 +238,7 @@ function makeEngine(ctx){
       var p=when==null?E.pos():0,start=Math.floor(p/sliceBuf)*sliceBuf,dur=E.work.duration;
       start=clamp(start,0,Math.max(0,dur-sliceBuf));
       var s=ctx.createBufferSource();s.buffer=E.work;s.loop=true;s.loopStart=start;s.loopEnd=Math.min(dur,start+sliceBuf);s.playbackRate.value=E.main?E.main.playbackRate.value:E.rate();
-      var sg=g(0);s.connect(sg);sg.connect(E.bus);s.start(t,start);
+      var sg=g(0);s.connect(sg);sg.connect(E.tapeG);s.start(t,start);
       sg.gain.setTargetAtTime(f.wet,t,0.003);E.mainGain.gain.setTargetAtTime(1-f.wet,t,0.003);
       E.stut=s;E.stutGain=sg;E.stutDiv=f.div;
     }else if(active){
@@ -421,8 +422,9 @@ function UI(){
     $('sgfx-count').textContent=list.length+' pętli';
     $('sgfx-list').innerHTML=list.map(function(l){return '<button type="button" role="option" data-loop="'+l.id+'" aria-selected="'+(l.id===st.selId)+'"'+(l.id===st.selId?' class="on"':'')+'>'+(l.name||l.id).replace('DJ DaX ','').slice(0,40)+'<br><span>'+l.style+' · '+l.bpm+' BPM · '+(l.bars||'?')+'t</span></button>'}).join('');
   }
-  function openWin(){
+  function openWin(packId){
     build();
+    if(typeof packId==='string')st.pack=packId;
     /* one window at a time: close the other windows (Super G listens to Esc) */
     document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true,cancelable:true}));
     var pay=document.getElementById('d7p-m');if(pay)pay.classList.remove('on');
@@ -431,9 +433,9 @@ function UI(){
       st.loops=(m.loops||[]).map(function(l){return {id:l.id,name:l.name||l.id,file:l.file,bpm:l.bpm||128,bars:l.bars||4,style:l.style||'dax'}});
       var cnt={};st.loops.forEach(function(l){cnt[l.style]=(cnt[l.style]||0)+1});
       $('sgfx-pack').innerHTML=PACKS.filter(function(p){return p.id==='all'||cnt[p.id]}).map(function(p){return '<option value="'+p.id+'">'+p.n+' ('+(p.id==='all'?st.loops.length:cnt[p.id])+')</option>'}).join('');
-      st.packs=cnt;renderList();
+      st.packs=cnt;if(!cnt[st.pack])st.pack='all';$('sgfx-pack').value=st.pack;renderList();
     }).catch(function(e){status('Nie wczytano manifestu: '+e.message,true)})}
-    else renderList();
+    else{if(typeof packId==='string'&&st.packs&&st.packs[packId]){$('sgfx-pack').value=packId}renderList()}
     var f=$('sgfx-play');if(f)f.focus({preventScroll:true});
   }
   function closeWin(){
@@ -556,10 +558,10 @@ function UI(){
   window.addEventListener('hashchange',checkHash);
   /* hash deep link: open the window (no audio is started) */
   if(document.readyState==='complete')setTimeout(checkHash,300);else window.addEventListener('load',function(){setTimeout(checkHash,500)});
-  return {open:function(){openWin()},close:closeWin,state:st};
+  return {open:function(id){openWin(id)},close:closeWin,state:st};
 }
 
 window.SGLoopFX={version:VERSION,FXDEFS:FXDEFS,PRESETS:PRESETS,makeEngine:makeEngine,renderOffline:renderOffline,loadManifest:loadManifest,encodeWav:encodeWav,STUT_DIVS:STUT_DIVS,DIVS:DIVS};
-function boot(){try{window.SGLoopFX.ui=UI()}catch(e){console.warn('SGLoopFX UI',e)}}
+function boot(){try{var u=UI();window.SGLoopFX.ui=u;window.SGLoopFX.openPack=function(id){u.open(id)}}catch(e){console.warn('SGLoopFX UI',e)}}
 if(document.body)boot();else document.addEventListener('DOMContentLoaded',boot);
 })();
