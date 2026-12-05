@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-05 10:12 CET",
+ "generated": "2026-12-05 10:48 CET",
  "apps": [
   {
    "file": "agents.html",
    "url": "https://danieldydo-cyber.github.io/d7-dj/agents.html",
    "title": "🧠 Hub 8888 agentów SI · v77",
    "cat": "Boty i SI",
-   "http": 200
+   "http": 0
   },
   {
    "file": "app-gen.html",
@@ -20,7 +20,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/app.html",
    "title": "D7 DJ ONE · aplikacja DJ online · DJ DaX Kraków",
    "cat": "Aplikacje DJ",
-   "http": 200
+   "http": 0
   },
   {
    "file": "autofix.html",
@@ -62,7 +62,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/dd-dj-7777777.html",
    "title": "DD DJ 7777777 · Trance · PSY PRO FINAL",
    "cat": "Studio i generatory",
-   "http": 200
+   "http": 0
   },
   {
    "file": "dj.html",

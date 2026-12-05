@@ -1,13 +1,17 @@
 {
- "generated": "2026-12-05 10:12 CET",
+ "generated": "2026-12-05 10:48 CET",
  "bots": null,
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
  "liveUrl": null,
  "liveCandidates": [
-  "https://drain-warner-shame-launches.trycloudflare.com"
+  "https://everything-asin-elizabeth-attitude.trycloudflare.com"
  ],
  "liveSource": "offline",
- "pagesOk": 59,
+ "pagesOk": 56,
  "pagesTotal": 59,
- "broken": []
+ "broken": [
+  "https://danieldydo-cyber.github.io/d7-dj/agents.html",
+  "https://danieldydo-cyber.github.io/d7-dj/app.html",
+  "https://danieldydo-cyber.github.io/d7-dj/dd-dj-7777777.html"
+ ]
 }
