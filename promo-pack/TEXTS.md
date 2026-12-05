@@ -160,3 +160,14 @@ Krótki post: „D7 DJ by DJ DaX — techno ~120 BPM w przeglądarce + hub botó
 ```
 🎄 Christmas gift idea: D7 DJ PRO voucher – a DJ app (Android, Desktop, PWA) for any music fan. Instant delivery 🎁 https://danieldydo-cyber.github.io/d7-dj/prezent.html #D7DJ #DJDaX #giftideas #voucher #DJapp
 ```
+
+
+## MC-707 Companion 2026-12-05
+
+```
+🎹 Masz Roland MC-707? D7 DJ MC707 Companion to darmowa apka pomocnicza: sterowanie, wizualizer i MilkDrop w jednym miejscu (Android, Desktop, PWA). 👉 https://danieldydo-cyber.github.io/d7-dj/supersi/ #MC707 #D7DJ #DJDaX #techno #groovebox
+```
+
+```
+🎹 Own a Roland MC-707? D7 DJ MC707 Companion: controls, visualizer and MilkDrop in one app (Android, Desktop, PWA). 👉 https://danieldydo-cyber.github.io/d7-dj/supersi/ #MC707 #D7DJ #DJDaX #techno #groovebox
+```
