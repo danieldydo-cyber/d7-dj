@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 09:46 CET",
+ "generated": "2026-12-05 10:12 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -20,7 +20,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/app.html",
    "title": "D7 DJ ONE · aplikacja DJ online · DJ DaX Kraków",
    "cat": "Aplikacje DJ",
-   "http": 0
+   "http": 200
   },
   {
    "file": "autofix.html",
@@ -62,14 +62,14 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/dd-dj-7777777.html",
    "title": "DD DJ 7777777 · Trance · PSY PRO FINAL",
    "cat": "Studio i generatory",
-   "http": 0
+   "http": 200
   },
   {
    "file": "dj.html",
    "url": "https://danieldydo-cyber.github.io/d7-dj/dj.html",
    "title": "7D · 🎛 Super DJ Bot",
    "cat": "Aplikacje DJ",
-   "http": 0
+   "http": 200
   },
   {
    "file": "dj777si.html",
@@ -90,7 +90,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/dragon71b.html",
    "title": "DJ Dragon 🐲 v71b – 7D v71 + Ghost X G + Sklep",
    "cat": "Pobierz / APK",
-   "http": 0
+   "http": 200
   },
   {
    "file": "g-dj-super-pro.html",
@@ -258,7 +258,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/public-chat.html",
    "title": "D7 DJ · Bot D – czat publiczny",
    "cat": "Boty i SI",
-   "http": 0
+   "http": 200
   },
   {
    "file": "radio-gen.html",
