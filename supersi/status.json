@@ -1,39 +1,19 @@
 {
- "generated": "2026-12-05 09:28 CET",
- "bots": {
-  "count": 22,
-  "online": [
-   "supergrok",
-   "d",
-   "superbotd",
-   "autofix",
-   "dragon",
-   "77",
-   "dargonmoon",
-   "supercharger",
-   "superd",
-   "megabot",
-   "superg",
-   "mrdfluid",
-   "botpamiec",
-   "botd",
-   "supergrok-web",
-   "djmix",
-   "radiokali",
-   "visualizer",
-   "builderweb",
-   "builderapk",
-   "builderpromo",
-   "paysupport"
-  ]
- },
+ "generated": "2026-12-05 09:46 CET",
+ "bots": null,
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://charlie-jake-tablets-applying.trycloudflare.com",
+ "liveUrl": null,
  "liveCandidates": [
   "https://charlie-jake-tablets-applying.trycloudflare.com"
  ],
- "liveSource": "ntfy",
- "pagesOk": 59,
+ "liveSource": "offline",
+ "pagesOk": 54,
  "pagesTotal": 59,
- "broken": []
+ "broken": [
+  "https://danieldydo-cyber.github.io/d7-dj/app.html",
+  "https://danieldydo-cyber.github.io/d7-dj/dd-dj-7777777.html",
+  "https://danieldydo-cyber.github.io/d7-dj/dj.html",
+  "https://danieldydo-cyber.github.io/d7-dj/dragon71b.html",
+  "https://danieldydo-cyber.github.io/d7-dj/public-chat.html"
+ ]
 }
