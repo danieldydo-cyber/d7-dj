@@ -1,12 +1,38 @@
 {
- "generated": "2026-12-05 14:55 CET",
- "bots": null,
+ "generated": "2026-12-05 15:14 CET",
+ "bots": {
+  "count": 22,
+  "online": [
+   "supergrok",
+   "d",
+   "superbotd",
+   "autofix",
+   "dragon",
+   "77",
+   "dargonmoon",
+   "supercharger",
+   "superd",
+   "megabot",
+   "superg",
+   "mrdfluid",
+   "botpamiec",
+   "botd",
+   "supergrok-web",
+   "djmix",
+   "radiokali",
+   "visualizer",
+   "builderweb",
+   "builderapk",
+   "builderpromo",
+   "paysupport"
+  ]
+ },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": null,
+ "liveUrl": "https://final-levy-requesting-small.trycloudflare.com",
  "liveCandidates": [
-  "https://sculpture-milwaukee-difference-prevention.trycloudflare.com"
+  "https://final-levy-requesting-small.trycloudflare.com"
  ],
- "liveSource": "offline",
+ "liveSource": "ntfy",
  "pagesOk": 59,
  "pagesTotal": 59,
  "broken": []
