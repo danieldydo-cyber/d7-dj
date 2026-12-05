@@ -1,5 +1,5 @@
-// D7 Super G SW v7 (cache d7-superapp-v10, christmas 2026-12-05): precache shell, stale-while-revalidate for static, network-only for /api and APK
-const C='d7-superapp-v10',A=['/','/superapp.html','/js/d7-token.js','/js/d7-support-banner.js','/js/d7-xmas.js','/js/d7-stations.js','/js/butterchurn.min.js','/js/butterchurnPresets.min.js','/js/butterchurnPresetsExtra.min.js','/js/sg-milk777.js','/js/d7-store.js','/store.html','/store-products.json','/superapp.webmanifest','/icons/icon-192.png','/icons/icon-512.png'];
+// D7 Super G SW v8 (cache d7-superapp-v11, christmas 2026-12-05): precache shell, stale-while-revalidate for static, network-only for /api and APK
+const C='d7-superapp-v11',A=['/','/superapp.html','/js/d7-token.js','/js/d7-support-banner.js','/js/d7-xmas.js','/js/d7-stations.js','/js/butterchurn.min.js','/js/butterchurnPresets.min.js','/js/butterchurnPresetsExtra.min.js','/js/sg-milk777.js','/js/d7-store.js','/store.html','/store-products.json','/superapp.webmanifest','/icons/icon-192.png','/icons/icon-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(A)).catch(()=>{}));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('d7-superapp')&&x!==C).map(x=>caches.delete(x)))));self.clients.claim()});
 self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);
