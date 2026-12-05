@@ -90,7 +90,7 @@ window.addEventListener('message',function(e){if(e.data&&e.data.type=='d7:resize
 })();
 
 /* v69: universal controls (Play/AUTO/Stop all/bots/🦈/pure viz) */
-(function(){if(window.__d7ctlL)return;window.__d7ctlL=1;var pn=location.pathname;if(!/\/(dxf|d)\//.test(pn)&&/(\/|\/index\.html|\/kali-live\.html|\/pro-dj\.html)$/.test(pn))return;/* original Special X v38 pages stay untouched */var s=document.currentScript&&document.currentScript.src||'',b=s?s.replace(/js\/d7-token\.js.*$/,''):'';var e=document.createElement('script');e.src=b+'js/d7-ctl.js?v=1071';e.async=true;(document.head||document.documentElement).appendChild(e)})();
+(function(){if(window.__d7ctlL)return;window.__d7ctlL=1;var pn=location.pathname;if(!/\/(dxf|d)\//.test(pn)&&/(\/|\/index\.html|\/kali-live\.html|\/pro-dj\.html)$/.test(pn))return;/* original Special X v38 pages stay untouched */var s=document.currentScript&&document.currentScript.src||'',b=s?s.replace(/js\/d7-token\.js.*$/,''):'';var e=document.createElement('script');e.src=b+'js/d7-ctl.js?v=1072';e.async=true;(document.head||document.documentElement).appendChild(e)})();
 
 /* v71-support: voluntary D7 DJ support banner on every page that loads this shim */
 (function(){if(window.__d7sbLoader)return;window.__d7sbLoader=1;var s=document.currentScript&&document.currentScript.src||'',b=s?s.replace(/js\/d7-token\.js.*$/,''):'/';var e=document.createElement('script');e.src=b+'js/d7-support-banner.js?v=1';e.defer=true;(document.head||document.documentElement).appendChild(e)})();

@@ -15,8 +15,9 @@ function ac(){if(!ctx){ctx=new (window.AudioContext||window.webkitAudioContext)(
 function hook(){ac();if(!src){try{src=ctx.createMediaElementSource(A);src.connect(an)}catch(e){}}return initViz()}
 function useMic(){navigator.mediaDevices&&navigator.mediaDevices.getUserMedia({audio:true}).then(s=>{ac();var m=ctx.createMediaStreamSource(s),g=ctx.createGain();m.connect(g);m.connect(an);an.disconnect();hook().then(()=>viz&&viz.connectAudio(g));st('🎤 wizualizacja z mikrofonu (CORS blokuje stream)')}).catch(()=>st('⚠ brak audio do wizualizacji'))}
 function play(k){if(k!=null){i=k;localStorage.setItem('sg.st',i);$('kr-l').value=i}hook();A.src=S[i][1];st('⏳ '+S[i][0]);A.play().then(()=>{st('▶ '+S[i][0]);$('kr-p').textContent='⏸'}).catch(e=>st('⚠ '+e.name+' — kliknij ▶ / następna'))}
-A.onerror=()=>{if(A.src)st('⚠ stacja nie odpowiada')};
-$('kr-p').onclick=()=>{if(A.paused){if(!A.src)play();else{hook();A.play();$('kr-p').textContent='⏸'}}else{A.pause();$('kr-p').textContent='▶'}};
+var tries=0;A.addEventListener('playing',()=>{tries=0});
+A.onerror=()=>{if(!A.src)return;if(++tries<=S.length){st('⚠ stacja nie odpowiada → następna ('+tries+'/'+S.length+')');play((i+1)%S.length)}else st('⚠ żadna stacja nie odpowiada — sprawdź internet i kliknij ▶')};
+$('kr-p').onclick=()=>{if(A.paused){if(!A.src)play();else{hook();var pp=A.play();if(pp&&pp.catch)pp.catch(e=>st('⚠ '+e.name+' — kliknij ▶ / następna'));$('kr-p').textContent='⏸'}}else{A.pause();$('kr-p').textContent='▶'}};
 $('kr-n').onclick=()=>play((i+1)%S.length);$('kr-l').onchange=()=>play(+$('kr-l').value);
 $('kr-v').oninput=()=>{A.volume=+$('kr-v').value;localStorage.setItem('sg.vol',A.volume)};$('mk-mic').onclick=useMic;
 /* ---- lazy butterchurn ---- */
@@ -25,7 +26,7 @@ function loadBC(){return bcP||(bcP=Promise.all(['js/butterchurn.min.js','js/butt
 if('IntersectionObserver' in window){var io=new IntersectionObserver(e=>{if(e[0].isIntersecting){io.disconnect();(window.requestIdleCallback||setTimeout)(loadBC)}},{rootMargin:'200px'});io.observe(W)}
 function initViz(){if(viz)return Promise.resolve();return loadBC().then(()=>{if(viz)return;var B=butterchurn.default||butterchurn;
  [window.butterchurnPresets,window.butterchurnPresetsExtra].forEach(m=>{try{Object.assign(P,(m.default||m).getPresets())}catch(e){}});K=Object.keys(P);
- si=startStep();size();viz=B.createVisualizer(ctx,C,{width:C.width,height:C.height,pixelRatio:1,textureRatio:1});viz.connectAudio(src||an);rnd(0);requestAnimationFrame(loop)})}
+ si=startStep();size();viz=B.createVisualizer(ctx,C,{width:C.width,height:C.height,pixelRatio:1,textureRatio:1});viz.connectAudio(src||an);rnd(0);requestAnimationFrame(loop)}).catch(e=>{bcP=null;try{console.warn('MilkDrop init failed',e&&e.message||e)}catch(x){}st('⚠ MilkDrop: nie udało się wczytać wizualizacji — radio gra dalej')})}
 /* ---- adaptive resolution ---- */
 function fs(){return !!(document.fullscreenElement||document.webkitFullscreenElement)}
 function maxStep(){var d=devicePixelRatio||1,m=qual=='eco'?.75:qual=='ultra'?Math.min(3,d*(fs()?1.5:1.25)):Math.min(fs()?3:2,d);var k=0;STEPS.forEach((s,j)=>{if(s<=m+1e-3)k=j});return k}
