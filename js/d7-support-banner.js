@@ -58,6 +58,14 @@
       }
     }
     bind(document);
+    fit(); [400, 1200, 3000].forEach(function(t){ setTimeout(fit, t); }); addEventListener('resize', fit);
+  }
+  /* v4.5: floating chips (D Unit / Visions / MK3 / Studio) are position:fixed top-left and used to cover the banner buttons -> push the banner below them */
+  function fit(){
+    var b=document.getElementById('d7-support-banner'); if(!b) return;
+    var h=0; ['x77-dlink','d7-mk3-link'].forEach(function(id){ var e=document.getElementById(id); if(e){ var r=e.getBoundingClientRect(); if(r.height>0) h=Math.max(h,r.bottom); }});
+    var top=b.getBoundingClientRect().top + (window.pageYOffset||0) - (parseFloat(b.style.marginTop)||0);
+    b.style.marginTop = (h>0 && top<h) ? Math.ceil(h-top+4)+'px' : '0px';
   }
   if (document.readyState==='loading') document.addEventListener('DOMContentLoaded', go); else go();
 })();
