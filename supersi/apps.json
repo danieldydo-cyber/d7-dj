@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05 19:21 CET",
+ "generated": "2026-12-05 19:36 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -286,7 +286,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/sklep.html",
    "title": "Sklep D7 DJ · aplikacje DJ DaX · APK, Desktop, PWA, PRO",
    "cat": "Sklep i wsparcie",
-   "http": 0
+   "http": 200
   },
   {
    "file": "store.html",
