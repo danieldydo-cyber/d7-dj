@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 20:02 CET",
+ "generated": "2026-12-06 20:21 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -146,7 +146,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/ios.html",
    "title": "📱 iPhone · 7D",
    "cat": "Pobierz / APK",
-   "http": 503
+   "http": 200
   },
   {
    "file": "kali-live-classic.html",

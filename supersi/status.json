@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 20:02 CET",
+ "generated": "2026-12-06 20:21 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,14 +28,13 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://halloween-jacob-passion-bishop.trycloudflare.com",
+ "liveUrl": "https://bf398309bbf9a0.app.lhr.life",
  "liveCandidates": [
-  "https://halloween-jacob-passion-bishop.trycloudflare.com"
+  "https://bf398309bbf9a0.app.lhr.life",
+  "https://packet-palmer-farmer-span.trycloudflare.com"
  ],
  "liveSource": "ntfy",
- "pagesOk": 58,
+ "pagesOk": 59,
  "pagesTotal": 59,
- "broken": [
-  "https://danieldydo-cyber.github.io/d7-dj/ios.html"
- ]
+ "broken": []
 }
