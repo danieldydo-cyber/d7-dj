@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 04:15 CET",
+ "generated": "2026-12-06 04:31 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,11 +28,12 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://rio-cincinnati-nor-leadership.trycloudflare.com",
+ "liveUrl": "https://comic-expense-garbage-christina.trycloudflare.com",
  "liveCandidates": [
-  "https://rio-cincinnati-nor-leadership.trycloudflare.com"
+  "https://rio-cincinnati-nor-leadership.trycloudflare.com",
+  "https://comic-expense-garbage-christina.trycloudflare.com"
  ],
- "liveSource": "ntfy",
+ "liveSource": "sync-manifest",
  "pagesOk": 59,
  "pagesTotal": 59,
  "broken": []
