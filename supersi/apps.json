@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 11:19 CET",
+ "generated": "2026-12-06 11:35 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -398,7 +398,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/promo-pack/",
    "title": "Promo pack · DJ DaX · D7 DJ Kraków",
    "cat": "Sklep i wsparcie",
-   "http": 503
+   "http": 200
   },
   {
    "file": "gx/",
