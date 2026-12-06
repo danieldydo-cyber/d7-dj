@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 19:44 CET",
+ "generated": "2026-12-06 20:02 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,12 +28,14 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://medicare-bears-configuration-clarity.trycloudflare.com",
+ "liveUrl": "https://halloween-jacob-passion-bishop.trycloudflare.com",
  "liveCandidates": [
-  "https://medicare-bears-configuration-clarity.trycloudflare.com"
+  "https://halloween-jacob-passion-bishop.trycloudflare.com"
  ],
  "liveSource": "ntfy",
- "pagesOk": 59,
+ "pagesOk": 58,
  "pagesTotal": 59,
- "broken": []
+ "broken": [
+  "https://danieldydo-cyber.github.io/d7-dj/ios.html"
+ ]
 }
