@@ -1,39 +1,12 @@
 {
- "generated": "2026-12-06 04:31 CET",
- "bots": {
-  "count": 22,
-  "online": [
-   "supergrok",
-   "d",
-   "superbotd",
-   "autofix",
-   "dragon",
-   "77",
-   "dargonmoon",
-   "supercharger",
-   "superd",
-   "megabot",
-   "superg",
-   "mrdfluid",
-   "botpamiec",
-   "botd",
-   "supergrok-web",
-   "djmix",
-   "radiokali",
-   "visualizer",
-   "builderweb",
-   "builderapk",
-   "builderpromo",
-   "paysupport"
-  ]
- },
+ "generated": "2026-12-06 04:53 CET",
+ "bots": null,
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://comic-expense-garbage-christina.trycloudflare.com",
+ "liveUrl": null,
  "liveCandidates": [
-  "https://rio-cincinnati-nor-leadership.trycloudflare.com",
-  "https://comic-expense-garbage-christina.trycloudflare.com"
+  "https://608941d7701648.app.lhr.life"
  ],
- "liveSource": "sync-manifest",
+ "liveSource": "offline",
  "pagesOk": 59,
  "pagesTotal": 59,
  "broken": []
