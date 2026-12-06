@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 02:36 CET",
+ "generated": "2026-12-06 02:53 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,11 +28,12 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://ram-jail-leeds-needs.trycloudflare.com",
+ "liveUrl": "https://speech-elder-mono-bills.trycloudflare.com",
  "liveCandidates": [
-  "https://ram-jail-leeds-needs.trycloudflare.com"
+  "https://tradition-titanium-sims-wood.trycloudflare.com",
+  "https://speech-elder-mono-bills.trycloudflare.com"
  ],
- "liveSource": "ntfy",
+ "liveSource": "sync-manifest",
  "pagesOk": 59,
  "pagesTotal": 59,
  "broken": []
