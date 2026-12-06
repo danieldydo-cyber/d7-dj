@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 10:59 CET",
+ "generated": "2026-12-06 11:19 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,12 +28,15 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://screensaver-president-salmon-tries.trycloudflare.com",
+ "liveUrl": "https://4234734614ef98.app.lhr.life",
  "liveCandidates": [
-  "https://screensaver-president-salmon-tries.trycloudflare.com"
+  "https://e55e47b7307d7d.app.lhr.life",
+  "https://4234734614ef98.app.lhr.life"
  ],
- "liveSource": "ntfy",
- "pagesOk": 59,
+ "liveSource": "sync-manifest",
+ "pagesOk": 58,
  "pagesTotal": 59,
- "broken": []
+ "broken": [
+  "https://danieldydo-cyber.github.io/d7-dj/promo-pack/"
+ ]
 }
