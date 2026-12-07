@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 11:45 CET",
+ "generated": "2026-12-07 12:04 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,12 +28,14 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://comprehensive-hebrew-findings-casual.trycloudflare.com",
+ "liveUrl": "https://empire-screening-beer-neighbors.trycloudflare.com",
  "liveCandidates": [
-  "https://comprehensive-hebrew-findings-casual.trycloudflare.com"
+  "https://empire-screening-beer-neighbors.trycloudflare.com"
  ],
  "liveSource": "ntfy",
- "pagesOk": 59,
+ "pagesOk": 58,
  "pagesTotal": 59,
- "broken": []
+ "broken": [
+  "https://danieldydo-cyber.github.io/d7-dj/app.html"
+ ]
 }
