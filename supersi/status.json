@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 04:13 CET",
+ "generated": "2026-12-07 04:30 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,11 +28,12 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://analytical-oriented-car-eyes.trycloudflare.com",
+ "liveUrl": "https://f7261376a79963.app.lhr.life",
  "liveCandidates": [
-  "https://analytical-oriented-car-eyes.trycloudflare.com"
+  "https://tail-cite-viewed-mario.trycloudflare.com",
+  "https://f7261376a79963.app.lhr.life"
  ],
- "liveSource": "ntfy",
+ "liveSource": "sync-manifest",
  "pagesOk": 59,
  "pagesTotal": 59,
  "broken": []
