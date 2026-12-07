@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 00:28 CET",
+ "generated": "2026-12-07 01:00 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,11 +28,12 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://regarding-websites-division-freely.trycloudflare.com",
+ "liveUrl": "https://459d2b78f386a6.app.lhr.life",
  "liveCandidates": [
-  "https://regarding-websites-division-freely.trycloudflare.com"
+  "https://permission-punk-weather-camcorder.trycloudflare.com",
+  "https://459d2b78f386a6.app.lhr.life"
  ],
- "liveSource": "ntfy",
+ "liveSource": "sync-manifest",
  "pagesOk": 59,
  "pagesTotal": 59,
  "broken": []
