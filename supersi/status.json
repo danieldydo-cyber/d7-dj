@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 17:18 CET",
+ "generated": "2026-12-07 17:49 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,11 +28,12 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://mirrors-prescription-ampland-always.trycloudflare.com",
+ "liveUrl": "https://hart-archives-announced-applicable.trycloudflare.com",
  "liveCandidates": [
-  "https://mirrors-prescription-ampland-always.trycloudflare.com"
+  "https://73c9f4b2a42294.app.lhr.life",
+  "https://hart-archives-announced-applicable.trycloudflare.com"
  ],
- "liveSource": "ntfy",
+ "liveSource": "sync-manifest",
  "pagesOk": 59,
  "pagesTotal": 59,
  "broken": []
