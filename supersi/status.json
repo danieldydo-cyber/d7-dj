@@ -1,39 +1,12 @@
 {
- "generated": "2026-12-07 06:30 CET",
- "bots": {
-  "count": 22,
-  "online": [
-   "supergrok",
-   "d",
-   "superbotd",
-   "autofix",
-   "dragon",
-   "77",
-   "dargonmoon",
-   "supercharger",
-   "superd",
-   "megabot",
-   "superg",
-   "mrdfluid",
-   "botpamiec",
-   "botd",
-   "supergrok-web",
-   "djmix",
-   "radiokali",
-   "visualizer",
-   "builderweb",
-   "builderapk",
-   "builderpromo",
-   "paysupport"
-  ]
- },
+ "generated": "2026-12-07 06:45 CET",
+ "bots": null,
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://c303b9ae4d808f.app.lhr.life",
+ "liveUrl": null,
  "liveCandidates": [
-  "https://trackback-aquarium-handed-dubai.trycloudflare.com",
-  "https://c303b9ae4d808f.app.lhr.life"
+  "https://allowed-polyphonic-calculations-garmin.trycloudflare.com"
  ],
- "liveSource": "sync-manifest",
+ "liveSource": "offline",
  "pagesOk": 59,
  "pagesTotal": 59,
  "broken": []
