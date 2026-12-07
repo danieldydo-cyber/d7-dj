@@ -1,41 +1,13 @@
 {
- "generated": "2026-12-07 12:04 CET",
- "bots": {
-  "count": 22,
-  "online": [
-   "supergrok",
-   "d",
-   "superbotd",
-   "autofix",
-   "dragon",
-   "77",
-   "dargonmoon",
-   "supercharger",
-   "superd",
-   "megabot",
-   "superg",
-   "mrdfluid",
-   "botpamiec",
-   "botd",
-   "supergrok-web",
-   "djmix",
-   "radiokali",
-   "visualizer",
-   "builderweb",
-   "builderapk",
-   "builderpromo",
-   "paysupport"
-  ]
- },
+ "generated": "2026-12-07 12:26 CET",
+ "bots": null,
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://empire-screening-beer-neighbors.trycloudflare.com",
+ "liveUrl": null,
  "liveCandidates": [
-  "https://empire-screening-beer-neighbors.trycloudflare.com"
+  "https://collect-distances-webpage-gardening.trycloudflare.com"
  ],
- "liveSource": "ntfy",
- "pagesOk": 58,
+ "liveSource": "offline",
+ "pagesOk": 59,
  "pagesTotal": 59,
- "broken": [
-  "https://danieldydo-cyber.github.io/d7-dj/app.html"
- ]
+ "broken": []
 }

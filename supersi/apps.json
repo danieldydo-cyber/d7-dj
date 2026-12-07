@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 12:04 CET",
+ "generated": "2026-12-07 12:26 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -20,7 +20,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/app.html",
    "title": "D7 DJ ONE · aplikacja DJ online · DJ DaX Kraków",
    "cat": "Aplikacje DJ",
-   "http": 0
+   "http": 200
   },
   {
    "file": "autofix.html",
