@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 19:10 CET",
+ "generated": "2026-12-07 19:28 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,11 +28,12 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://beijing-luxury-pci-shield.trycloudflare.com",
+ "liveUrl": "https://consultants-considered-technologies-chef.trycloudflare.com",
  "liveCandidates": [
-  "https://beijing-luxury-pci-shield.trycloudflare.com"
+  "https://f5ed78334181ec.app.lhr.life",
+  "https://consultants-considered-technologies-chef.trycloudflare.com"
  ],
- "liveSource": "ntfy",
+ "liveSource": "sync-manifest",
  "pagesOk": 59,
  "pagesTotal": 59,
  "broken": []
