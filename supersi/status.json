@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 15:17 CET",
+ "generated": "2026-12-07 15:35 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,12 +28,11 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://d18e5d5b522472.app.lhr.life",
+ "liveUrl": "https://florists-nam-published-highway.trycloudflare.com",
  "liveCandidates": [
-  "https://7af00c86a4e6d4.app.lhr.life",
-  "https://d18e5d5b522472.app.lhr.life"
+  "https://florists-nam-published-highway.trycloudflare.com"
  ],
- "liveSource": "sync-manifest",
+ "liveSource": "ntfy",
  "pagesOk": 59,
  "pagesTotal": 59,
  "broken": []
