@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 05:20 CET",
+ "generated": "2026-12-07 05:36 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,11 +28,12 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://announce-circle-vacancies-equality.trycloudflare.com",
+ "liveUrl": "https://767f836157a00d.app.lhr.life",
  "liveCandidates": [
-  "https://announce-circle-vacancies-equality.trycloudflare.com"
+  "https://grace-wrote-look-your.trycloudflare.com",
+  "https://767f836157a00d.app.lhr.life"
  ],
- "liveSource": "ntfy",
+ "liveSource": "sync-manifest",
  "pagesOk": 59,
  "pagesTotal": 59,
  "broken": []
