@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 15:56 CET",
+ "generated": "2026-12-07 16:13 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,11 +28,12 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://pmid-polished-genius-wto.trycloudflare.com",
+ "liveUrl": "https://7daf9bd034d796.app.lhr.life",
  "liveCandidates": [
-  "https://pmid-polished-genius-wto.trycloudflare.com"
+  "https://gains-urge-commissioner-eastern.trycloudflare.com",
+  "https://7daf9bd034d796.app.lhr.life"
  ],
- "liveSource": "ntfy",
+ "liveSource": "sync-manifest",
  "pagesOk": 59,
  "pagesTotal": 59,
  "broken": []
