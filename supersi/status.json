@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 12:41 CET",
+ "generated": "2026-12-08 12:59 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,11 +28,12 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://9d1a93d7b5173d.app.lhr.life",
+ "liveUrl": "https://renaissance-organisation-void-alphabetical.trycloudflare.com",
  "liveCandidates": [
-  "https://9d1a93d7b5173d.app.lhr.life"
+  "https://cab7fef35f70ba.app.lhr.life",
+  "https://renaissance-organisation-void-alphabetical.trycloudflare.com"
  ],
- "liveSource": "ntfy",
+ "liveSource": "sync-manifest",
  "pagesOk": 62,
  "pagesTotal": 62,
  "broken": []
