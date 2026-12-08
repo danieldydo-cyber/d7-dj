@@ -1,38 +1,12 @@
 {
- "generated": "2026-12-08 13:16 CET",
- "bots": {
-  "count": 22,
-  "online": [
-   "supergrok",
-   "d",
-   "superbotd",
-   "autofix",
-   "dragon",
-   "77",
-   "dargonmoon",
-   "supercharger",
-   "superd",
-   "megabot",
-   "superg",
-   "mrdfluid",
-   "botpamiec",
-   "botd",
-   "supergrok-web",
-   "djmix",
-   "radiokali",
-   "visualizer",
-   "builderweb",
-   "builderapk",
-   "builderpromo",
-   "paysupport"
-  ]
- },
+ "generated": "2026-12-08 13:41 CET",
+ "bots": null,
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://ask-cartridge-office-model.trycloudflare.com",
+ "liveUrl": null,
  "liveCandidates": [
-  "https://ask-cartridge-office-model.trycloudflare.com"
+  "https://influences-whatever-textbook-character.trycloudflare.com"
  ],
- "liveSource": "ntfy",
+ "liveSource": "offline",
  "pagesOk": 62,
  "pagesTotal": 62,
  "broken": []
