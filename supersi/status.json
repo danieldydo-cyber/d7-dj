@@ -1,39 +1,12 @@
 {
- "generated": "2026-12-08 21:49 CET",
- "bots": {
-  "count": 22,
-  "online": [
-   "supergrok",
-   "d",
-   "superbotd",
-   "autofix",
-   "dragon",
-   "77",
-   "dargonmoon",
-   "supercharger",
-   "superd",
-   "megabot",
-   "superg",
-   "mrdfluid",
-   "botpamiec",
-   "botd",
-   "supergrok-web",
-   "djmix",
-   "radiokali",
-   "visualizer",
-   "builderweb",
-   "builderapk",
-   "builderpromo",
-   "paysupport"
-  ]
- },
+ "generated": "2026-12-08 22:08 CET",
+ "bots": null,
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://2ded540a285f61.app.lhr.life",
+ "liveUrl": null,
  "liveCandidates": [
-  "https://2ded540a285f61.app.lhr.life",
-  "https://effort-apparently-kilometers-omissions.trycloudflare.com"
+  "https://successful-lauderdale-pitch-offerings.trycloudflare.com"
  ],
- "liveSource": "ntfy",
+ "liveSource": "offline",
  "pagesOk": 62,
  "pagesTotal": 62,
  "broken": []
