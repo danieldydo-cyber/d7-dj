@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 12:26 CET",
+ "generated": "2026-12-08 10:25 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -412,6 +412,27 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/visions/",
    "title": "D7 Visions · 77 generatorów wizji + MilkDrop · DJ DaX",
    "cat": "Wizualizacje",
+   "http": 200
+  },
+  {
+   "file": "d7s/",
+   "url": "https://danieldydo-cyber.github.io/d7-dj/d7s/",
+   "title": "D7S v2 · G Studio Cosmos · D DJ Professional · DJ, Nova, Cosmos, 40 padów, Mega Show · DJ DaX",
+   "cat": "Studio i generatory",
+   "http": 200
+  },
+  {
+   "file": "dd-dj/",
+   "url": "https://danieldydo-cyber.github.io/d7-dj/dd-dj/",
+   "title": "DD DJ · Space Nova DJ Studio Pro 3.0.2 · Club Pro · DJ DaX",
+   "cat": "Studio i generatory",
+   "http": 200
+  },
+  {
+   "file": "g-ghost/",
+   "url": "https://danieldydo-cyber.github.io/d7-dj/g-ghost/",
+   "title": "PRO MAX G-GHOST SYNTH v3 // DJ DaX D7 AUDIO ENGINE",
+   "cat": "Studio i generatory",
    "http": 200
   }
  ],

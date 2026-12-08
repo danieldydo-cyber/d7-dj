@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 10:11 CET",
+ "generated": "2026-12-08 10:25 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -33,7 +33,7 @@
   "https://personnel-bandwidth-consistent-bufing.trycloudflare.com"
  ],
  "liveSource": "ntfy",
- "pagesOk": 59,
- "pagesTotal": 59,
+ "pagesOk": 62,
+ "pagesTotal": 62,
  "broken": []
 }

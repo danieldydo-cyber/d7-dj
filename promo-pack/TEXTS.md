@@ -1,6 +1,6 @@
 # D7 DJ · promo-pack (tylko aplikacje)
 
-Odświeżone 2026-12-04. Oferta: wyłącznie aplikacje D7 DJ (Android APK, Desktop Mac/Windows/Linux, PWA, Universal Bots, D7 Visions, voucher PRO). Sklep: https://danieldydo-cyber.github.io/d7-dj/sklep.html · Pobierz: https://danieldydo-cyber.github.io/d7-dj/download.html · Wizje: https://danieldydo-cyber.github.io/d7-dj/visions.html · Wizje GL (WebGL): https://danieldydo-cyber.github.io/d7-dj/visions-gl.html · iPhone: https://danieldydo-cyber.github.io/d7-dj/ios.html · Radio + generator techno: https://danieldydo-cyber.github.io/d7-dj/radio-gen.html · Super DJ Bot: https://danieldydo-cyber.github.io/d7-dj/dj.html · Generator muzyki: https://danieldydo-cyber.github.io/d7-dj/music-gen.html · Remixlive: https://danieldydo-cyber.github.io/d7-dj/remixlive.html · WeDJ PRO (2 decki online): https://danieldydo-cyber.github.io/d7-dj/wedj.html · PRO DJ Classic + MilkDrop: https://danieldydo-cyber.github.io/d7-dj/pro-dj-classic.html · Hub botów AI: https://danieldydo-cyber.github.io/d7-dj/agents.html · Mega Show 777 (wizualizacje + nagrywanie): https://danieldydo-cyber.github.io/d7-dj/mega-show.html · KALI RADIO (MilkDrop): https://danieldydo-cyber.github.io/d7-dj/kali.html · DJ 777 SI: https://danieldydo-cyber.github.io/d7-dj/dj777si.html · G DJ Super Pro (neonowa konsola): https://danieldydo-cyber.github.io/d7-dj/g-dj-super-pro.html · MK3 Pads (16 padów online, Web MIDI MC-707): https://danieldydo-cyber.github.io/d7-dj/mk3.html
+Odświeżone 2026-12-08. Oferta: wyłącznie aplikacje D7 DJ (Android APK, Desktop Mac/Windows/Linux, PWA, Universal Bots, D7 Visions, voucher PRO). Sklep: https://danieldydo-cyber.github.io/d7-dj/sklep.html · Pobierz: https://danieldydo-cyber.github.io/d7-dj/download.html · Wizje: https://danieldydo-cyber.github.io/d7-dj/visions.html · Wizje GL (WebGL): https://danieldydo-cyber.github.io/d7-dj/visions-gl.html · iPhone: https://danieldydo-cyber.github.io/d7-dj/ios.html · Radio + generator techno: https://danieldydo-cyber.github.io/d7-dj/radio-gen.html · Super DJ Bot: https://danieldydo-cyber.github.io/d7-dj/dj.html · Generator muzyki: https://danieldydo-cyber.github.io/d7-dj/music-gen.html · Remixlive: https://danieldydo-cyber.github.io/d7-dj/remixlive.html · WeDJ PRO (2 decki online): https://danieldydo-cyber.github.io/d7-dj/wedj.html · PRO DJ Classic + MilkDrop: https://danieldydo-cyber.github.io/d7-dj/pro-dj-classic.html · Hub botów AI: https://danieldydo-cyber.github.io/d7-dj/agents.html · Mega Show 777 (wizualizacje + nagrywanie): https://danieldydo-cyber.github.io/d7-dj/mega-show.html · KALI RADIO (MilkDrop): https://danieldydo-cyber.github.io/d7-dj/kali.html · DJ 777 SI: https://danieldydo-cyber.github.io/d7-dj/dj777si.html · G DJ Super Pro (neonowa konsola): https://danieldydo-cyber.github.io/d7-dj/g-dj-super-pro.html · MK3 Pads (16 padów online, Web MIDI MC-707): https://danieldydo-cyber.github.io/d7-dj/mk3.html
 
 ## Facebook (PL)
 
@@ -170,4 +170,15 @@ Krótki post: „D7 DJ by DJ DaX — techno ~120 BPM w przeglądarce + hub botó
 
 ```
 🎹 Own a Roland MC-707? D7 DJ MC707 Companion: controls, visualizer and MilkDrop in one app (Android, Desktop, PWA). 👉 https://danieldydo-cyber.github.io/d7-dj/supersi/ #MC707 #D7DJ #DJDaX #techno #groovebox
+```
+
+## G-GHOST SYNTH v3 2026-12-08
+- Hub D7 Super SI pokazuje teraz też DD DJ 3.0.2, D7S i G-GHOST: https://danieldydo-cyber.github.io/d7-dj/supersi/
+
+```
+👻 PRO MAX G-GHOST SYNTH v3 – darmowy syntezator w przeglądarce: Ghost Lead, acid Bass Pulse, pady, arpeggiator, bit Jungle/Dub, Cosmos drone i dub delay. Aplikacja D7 DJ od DJ DaX. 👉 https://danieldydo-cyber.github.io/d7-dj/g-ghost/ #D7DJ #DJDaX #synth #techno #aplikacjaDJ
+```
+
+```
+👻 PRO MAX G-GHOST SYNTH v3 – free browser synth: Ghost Lead, acid Bass Pulse, pads, arpeggiator, Jungle/Dub beat, Cosmos drone and dub delay. A D7 DJ app by DJ DaX. 👉 https://danieldydo-cyber.github.io/d7-dj/g-ghost/ #D7DJ #DJDaX #synth #techno
 ```
