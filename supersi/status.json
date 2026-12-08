@@ -1,12 +1,38 @@
 {
- "generated": "2026-12-08 15:01 CET",
- "bots": null,
+ "generated": "2026-12-08 15:17 CET",
+ "bots": {
+  "count": 22,
+  "online": [
+   "supergrok",
+   "d",
+   "superbotd",
+   "autofix",
+   "dragon",
+   "77",
+   "dargonmoon",
+   "supercharger",
+   "superd",
+   "megabot",
+   "superg",
+   "mrdfluid",
+   "botpamiec",
+   "botd",
+   "supergrok-web",
+   "djmix",
+   "radiokali",
+   "visualizer",
+   "builderweb",
+   "builderapk",
+   "builderpromo",
+   "paysupport"
+  ]
+ },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": null,
+ "liveUrl": "https://pittsburgh-ddr-incorporated-municipal.trycloudflare.com",
  "liveCandidates": [
-  "https://radical-insider-quotations-loose.trycloudflare.com"
+  "https://pittsburgh-ddr-incorporated-municipal.trycloudflare.com"
  ],
- "liveSource": "offline",
+ "liveSource": "ntfy",
  "pagesOk": 62,
  "pagesTotal": 62,
  "broken": []
