@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 07:47 CET",
+ "generated": "2026-12-08 08:08 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,11 +28,12 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://finances-refused-reg-materials.trycloudflare.com",
+ "liveUrl": "https://13f828262f909a.app.lhr.life",
  "liveCandidates": [
-  "https://finances-refused-reg-materials.trycloudflare.com"
+  "https://contributed-speeds-roommates-request.trycloudflare.com",
+  "https://13f828262f909a.app.lhr.life"
  ],
- "liveSource": "ntfy",
+ "liveSource": "sync-manifest",
  "pagesOk": 59,
  "pagesTotal": 59,
  "broken": []
