@@ -1,39 +1,12 @@
 {
- "generated": "2026-12-08 08:08 CET",
- "bots": {
-  "count": 22,
-  "online": [
-   "supergrok",
-   "d",
-   "superbotd",
-   "autofix",
-   "dragon",
-   "77",
-   "dargonmoon",
-   "supercharger",
-   "superd",
-   "megabot",
-   "superg",
-   "mrdfluid",
-   "botpamiec",
-   "botd",
-   "supergrok-web",
-   "djmix",
-   "radiokali",
-   "visualizer",
-   "builderweb",
-   "builderapk",
-   "builderpromo",
-   "paysupport"
-  ]
- },
+ "generated": "2026-12-08 08:33 CET",
+ "bots": null,
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://13f828262f909a.app.lhr.life",
+ "liveUrl": null,
  "liveCandidates": [
-  "https://contributed-speeds-roommates-request.trycloudflare.com",
-  "https://13f828262f909a.app.lhr.life"
+  "https://3221b45c5e7208.app.lhr.life"
  ],
- "liveSource": "sync-manifest",
+ "liveSource": "offline",
  "pagesOk": 59,
  "pagesTotal": 59,
  "broken": []
