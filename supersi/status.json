@@ -1,12 +1,38 @@
 {
- "generated": "2026-12-08 23:25 CET",
- "bots": null,
+ "generated": "2026-12-08 23:59 CET",
+ "bots": {
+  "count": 22,
+  "online": [
+   "supergrok",
+   "d",
+   "superbotd",
+   "autofix",
+   "dragon",
+   "77",
+   "dargonmoon",
+   "supercharger",
+   "superd",
+   "megabot",
+   "superg",
+   "mrdfluid",
+   "botpamiec",
+   "botd",
+   "supergrok-web",
+   "djmix",
+   "radiokali",
+   "visualizer",
+   "builderweb",
+   "builderapk",
+   "builderpromo",
+   "paysupport"
+  ]
+ },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": null,
+ "liveUrl": "https://overnight-kentucky-dicke-supplied.trycloudflare.com",
  "liveCandidates": [
-  "https://automobiles-hudson-nodes-presently.trycloudflare.com"
+  "https://overnight-kentucky-dicke-supplied.trycloudflare.com"
  ],
- "liveSource": "offline",
+ "liveSource": "ntfy",
  "pagesOk": 62,
  "pagesTotal": 62,
  "broken": []
