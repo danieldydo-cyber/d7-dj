@@ -1,12 +1,38 @@
 {
- "generated": "2026-12-08 12:25 CET",
- "bots": null,
+ "generated": "2026-12-08 12:41 CET",
+ "bots": {
+  "count": 22,
+  "online": [
+   "supergrok",
+   "d",
+   "superbotd",
+   "autofix",
+   "dragon",
+   "77",
+   "dargonmoon",
+   "supercharger",
+   "superd",
+   "megabot",
+   "superg",
+   "mrdfluid",
+   "botpamiec",
+   "botd",
+   "supergrok-web",
+   "djmix",
+   "radiokali",
+   "visualizer",
+   "builderweb",
+   "builderapk",
+   "builderpromo",
+   "paysupport"
+  ]
+ },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": null,
+ "liveUrl": "https://9d1a93d7b5173d.app.lhr.life",
  "liveCandidates": [
-  "https://rail-university-families-command.trycloudflare.com"
+  "https://9d1a93d7b5173d.app.lhr.life"
  ],
- "liveSource": "offline",
+ "liveSource": "ntfy",
  "pagesOk": 62,
  "pagesTotal": 62,
  "broken": []
