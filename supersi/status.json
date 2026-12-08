@@ -1,12 +1,38 @@
 {
- "generated": "2026-12-08 19:01 CET",
- "bots": null,
+ "generated": "2026-12-08 19:18 CET",
+ "bots": {
+  "count": 22,
+  "online": [
+   "supergrok",
+   "d",
+   "superbotd",
+   "autofix",
+   "dragon",
+   "77",
+   "dargonmoon",
+   "supercharger",
+   "superd",
+   "megabot",
+   "superg",
+   "mrdfluid",
+   "botpamiec",
+   "botd",
+   "supergrok-web",
+   "djmix",
+   "radiokali",
+   "visualizer",
+   "builderweb",
+   "builderapk",
+   "builderpromo",
+   "paysupport"
+  ]
+ },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": null,
+ "liveUrl": "https://fundamentals-causes-blessed-von.trycloudflare.com",
  "liveCandidates": [
-  "https://autumn-fires-existing-headphones.trycloudflare.com"
+  "https://fundamentals-causes-blessed-von.trycloudflare.com"
  ],
- "liveSource": "offline",
+ "liveSource": "ntfy",
  "pagesOk": 62,
  "pagesTotal": 62,
  "broken": []
