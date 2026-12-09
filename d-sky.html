@@ -47,8 +47,12 @@
   </div>
   <h2>Moduły <span id="sum" class="wait"></span></h2>
   <div class="grid" id="mods"></div>
+  <h2>Mózg AI <span id="brain" class="wait">sprawdzam…</span></h2>
   <h2>7 agentów D SKY</h2>
   <div class="agents" id="agents"></div>
+  <h2>777 agentów G X <span id="cnt" class="wait"></span></h2>
+  <div class="row"><input id="flt" placeholder="Szukaj agenta…" style="max-width:320px"><button id="more" type="button">Pokaż wszystkie 777</button></div>
+  <div class="agents" id="a777" style="max-height:420px;overflow:auto"></div>
   <h2>Dziennik</h2>
   <div id="log"></div>
   <h2>Czat z mózgiem D SKY</h2>
@@ -125,6 +129,30 @@ async function ask(text){
 document.getElementById('f').onsubmit=async e=>{e.preventDefault();const q=document.getElementById('q');const t=q.value.trim();if(!t)return;q.value='';
  bubble('me',t);hist.push({role:'user',content:t});
  try{const a=await ask(t);bubble('bot',a);hist.push({role:'assistant',content:a})}catch(err){bubble('bot','Mózg teraz nie odpowiada.')}};
+
+// brain status
+async function brainCheck(){
+ const el=document.getElementById('brain');
+ try{const r=await fetch('/api/brain',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:'ping'})});
+  if(r.ok){const j=await r.json();if(j.reply){el.textContent='● online (bramka)';el.className='ok';return}}}catch(e){}
+ try{const r=await fetch('https://text.pollinations.ai/openai',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({model:'openai',messages:[{role:'user',content:'ping'}]})});
+  if(r.ok){el.textContent='● online (zapasowy mózg)';el.className='ok';return}}catch(e){}
+ el.textContent='● offline';el.className='bad';log('Mózg AI nie odpowiada');
+}
+brainCheck();setInterval(brainCheck,60000);
+// 777 agents registry
+const BASE=["Bot D (Daniel)", "Orchestrator", "Coder Core", "DJ Techno", "Research", "Repair", "Multitool", "Tactical", "Hologram Visuals", "Android APK Builder", "Web Sync", "BLIK Payments", "Social Connector", "Memory Keeper", "Skill Creator", "Music Generator", "Visual Sync", "Auto Deploy", "Bot Spawner", "Self-Learning", "Drive Sync Master", "Core Scheduler", "Task Router", "Health Monitor", "Roland Jupiter Engine", "Pioneer DSP FX", "Akai Sample Engine", "Mega DJ 27 · Super Grok Engine X7 (7 Core)", "Novation Circuit Tracks Engine", "Engine7 Core Sound Magic", "Phantom Engine", "Roland JD Libraries", "Bass Sequencer", "AI Suno-style Gen", "Music Scheme Engine", "MIDI / MC-707 Bridge", "Mixer 16ch", "Genre Packs", "Loop Sections", "Sample Librarian", "Export 48k/24bit", "3D Visuals", "MilkDrop / Butterchurn", "Holo Dance", "Psychedelic Dream", "Teledysk Recorder", "WebGL / Three.js", "Visual Preset Bank", "Windows 10 App", "HTML / PWA App", "Android Release", "App Packaging", "QA Tester", "Auto Fix", "Crash Watcher", "Performance Tuner", "Memory Sync", "State Journal", "Config Backup", "Sales Bot", "BLIK Checkout Helper", "Promo / Ads", "Shop Catalog", "Web Research", "Docs Librarian", "Signal Watch", "Help / Tutor", "Radio Source", "YouTube Adapter", "Beat Sync 1/2/4/8", "Super Star Generator", "Multibot Preset Coordinator", "Render Profile 7 Core", "Fast Smart Build", "HTML Live Preview", "Android Sync", "Windows Sync", "Autonomic Scheduler"];
+const ROLES=['Core','Sync','Beat','Visual','Fix','Build','Chat','Mix','Space','Loop'];
+const A777=[];for(let i=0;i<777;i++){const b=BASE[i%BASE.length];const g=Math.floor(i/BASE.length);A777.push({n:i+1,name:g?b+' · '+ROLES[g%ROLES.length]+' '+(g+1):b})}
+const box=document.getElementById('a777');let showAll=false;
+function render777(){const q=document.getElementById('flt').value.trim().toLowerCase();
+ const list=A777.filter(a=>!q||a.name.toLowerCase().includes(q)||String(a.n)===q);
+ const view=(showAll||q)?list:list.slice(0,78);
+ box.innerHTML=view.map(a=>'<div>'+a.n+' · '+a.name.replace(/</g,'&lt;')+'</div>').join('');
+ document.getElementById('cnt').textContent=view.length+'/'+list.length+' pokazanych'}
+document.getElementById('flt').oninput=render777;
+document.getElementById('more').onclick=()=>{showAll=!showAll;document.getElementById('more').textContent=showAll?'Pokaż 78 bazowych':'Pokaż wszystkie 777';render777()};
+render777();
 </script>
 </body>
 </html>
