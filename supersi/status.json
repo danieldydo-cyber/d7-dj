@@ -1,39 +1,13 @@
 {
- "generated": "2026-12-09 12:03 CET",
- "bots": {
-  "count": 22,
-  "online": [
-   "supergrok",
-   "d",
-   "superbotd",
-   "autofix",
-   "dragon",
-   "77",
-   "dargonmoon",
-   "supercharger",
-   "superd",
-   "megabot",
-   "superg",
-   "mrdfluid",
-   "botpamiec",
-   "botd",
-   "supergrok-web",
-   "djmix",
-   "radiokali",
-   "visualizer",
-   "builderweb",
-   "builderapk",
-   "builderpromo",
-   "paysupport"
-  ]
- },
+ "generated": "2026-12-09 12:26 CET",
+ "bots": null,
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://den-riders-centres-scientist.trycloudflare.com",
+ "liveUrl": null,
  "liveCandidates": [
   "https://nature-prices-judy-appearing.trycloudflare.com",
-  "https://den-riders-centres-scientist.trycloudflare.com"
+  "https://knee-tough-connectors-maple.trycloudflare.com"
  ],
- "liveSource": "sync-manifest",
+ "liveSource": "offline",
  "pagesOk": 63,
  "pagesTotal": 63,
  "broken": []
