@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#05030f">
+<title>D SKY · główny program D7 DJ</title>
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+:root{--bg:#05030f;--card:#0d0a22cc;--line:#2a2260;--cyan:#39e6ff;--mag:#ff3df0;--lime:#b6ff3d;--txt:#eef0ff;--mut:#9a96c8}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--txt);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+#sky{position:fixed;inset:0;z-index:0;display:block}
+.wrap{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:18px 14px 40px}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between}
+h1{margin:0;font-size:clamp(28px,6vw,52px);letter-spacing:2px;background:linear-gradient(90deg,var(--cyan),var(--mag),var(--lime));-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 30px #ff3df055}
+.sub{color:var(--mut);margin:4px 0 0}
+.tools{display:flex;gap:8px;flex-wrap:wrap}
+button{background:#15103a;color:var(--txt);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:15px;cursor:pointer}
+button:active{transform:scale(.97)}
+button.on{border-color:var(--cyan);box-shadow:0 0 14px #39e6ff66}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-top:20px}
+a.card{display:block;text-decoration:none;color:var(--txt);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;backdrop-filter:blur(6px);transition:border-color .2s,transform .2s}
+a.card:hover{border-color:var(--mag);transform:translateY(-2px)}
+.card .t{font-weight:700;font-size:17px;display:flex;justify-content:space-between;gap:8px}
+.card .d{color:var(--mut);font-size:13px;margin-top:6px}
+.dot{width:10px;height:10px;border-radius:50%;background:#666;display:inline-block;flex:none;margin-top:5px}
+.dot.ok{background:var(--lime);box-shadow:0 0 8px var(--lime)}
+.dot.bad{background:#ff4d4d;box-shadow:0 0 8px #ff4d4d}
+.sec{margin-top:26px;color:var(--cyan);font-size:13px;letter-spacing:3px;text-transform:uppercase}
+footer{margin-top:30px;color:var(--mut);font-size:12px;line-height:1.5}
+#stat{margin-top:14px;color:var(--mut);font-size:13px}
+</style>
+</head>
+<body>
+<canvas id="sky"></canvas>
+<div class="wrap">
+<header>
+<div><h1>D SKY 🐉👽</h1><p class="sub">Główny program · D7 DJ · DJ DaX Kraków · v1.0</p></div>
+<div class="tools">
+<button id="play">▶ Kosmos beat</button>
+<button id="chk">⟳ Sprawdź status</button>
+<button id="fs">⛶ Pełny ekran</button>
+</div>
+</header>
+<div id="stat">Status sprawdzam…</div>
+
+<div class="sec">Moje studio</div>
+<div class="grid">
+<a class="card" data-check href="../holo7/"><div class="t">Cosmos Bandit D7 <span class="dot"></span></div><div class="d">Holo7 v2.3 · Pro 3D, Real DJ Club Set, 77 wizuali, 77 stylów pętli</div></a>
+<a class="card" data-check href="../studio7/"><div class="t">Studio 7 <span class="dot"></span></div><div class="d">Super Studio AI SI DJ 7 · 32 decki, Jupiter, MIDI Circuit Rhythm</div></a>
+<a class="card" data-check href="../remixlive.html"><div class="t">Remixlive <span class="dot"></span></div><div class="d">Pady loopów i remiksów</div></a>
+<a class="card" data-check href="../mk3.html"><div class="t">MK3 <span class="dot"></span></div><div class="d">Groovebox w stylu MC-707</div></a>
+<a class="card" data-check href="../superapp.html"><div class="t">Super App <span class="dot"></span></div><div class="d">Lista wszystkich apek DJ</div></a>
+<a class="card" data-check href="../"><div class="t">D7 DJ · strona główna <span class="dot"></span></div><div class="d">Główna aplikacja D7 DJ · X7S</div></a>
+<a class="card" data-check href="../dj.html"><div class="t">DJ <span class="dot"></span></div><div class="d">dj.html</div></a>
+<a class="card" data-check href="../download.html"><div class="t">Pobieranie aplikacji <span class="dot"></span></div><div class="d">download.html · APK i Windows</div></a>
+</div>
+
+<div class="sec">Apki innych botów</div>
+<div class="grid">
+<a class="card" data-check data-ext href="https://danieldydo-cyber.github.io/d7-music-ai-pro/"><div class="t">D7 Music AI PRO · 77 <span class="dot"></span></div><div class="d">Decki, AUTO DJ, agenci</div></a>
+<a class="card" data-check data-ext href="https://danieldydo-cyber.github.io/super-g-dragonmoon/dbot-x.html"><div class="t">D Bot X · DargonMoon <span class="dot"></span></div><div class="d">Strona agenta DargonMoon</div></a>
+<a class="card" data-check data-ext href="https://danieldydo-cyber.github.io/d7-dj/dd-dj/"><div class="t">DD DJ 3.0.2 <span class="dot"></span></div><div class="d">Club Pro, sceny 3DFX, style</div></a>
+<a class="card" data-check data-ext href="https://danieldydo-cyber.github.io/d7-dj/autofix.html"><div class="t">Auto-Fix <span class="dot"></span></div><div class="d">Status napraw</div></a>
+<a class="card" data-check data-ext href="https://danieldydo-cyber.github.io/d7-dj/g-ghost/"><div class="t">G-GHOST <span class="dot"></span></div><div class="d">Apka DD DJ</div></a>
+</div>
+
+<footer>
+D SKY to nowa strona obok, zbudowana przez bota D. Nie zmienia plików D BOT, G BOT ani głównej wersji D7 DJ · X7S. Zielona kropka znaczy, że link odpowiada, a czerwona, że nie. Dźwięk „Kosmos beat” jest w całości syntezowany w przeglądarce, 124 BPM.
+</footer>
+</div>
+<script>
+(()=>{
+const c=document.getElementById('sky'),x=c.getContext('2d');
+let W,H,stars=[],beat=0;
+function size(){const d=Math.min(devicePixelRatio||1,2);W=c.width=innerWidth*d;H=c.height=innerHeight*d;c.style.width=innerWidth+'px';c.style.height=innerHeight+'px';
+ stars=Array.from({length:Math.min(260,Math.floor(innerWidth*innerHeight/4000))},()=>({x:Math.random()*W,y:Math.random()*H,z:Math.random()*.8+.2,h:Math.random()}));}
+addEventListener('resize',size);size();
+let t0=performance.now();
+function draw(now){const t=(now-t0)/1000;x.fillStyle='rgba(5,3,15,.35)';x.fillRect(0,0,W,H);
+ const cx=W/2,cy=H/2;
+ for(const s of stars){let dx=s.x-cx,dy=s.y-cy;const sp=(0.6+beat*4)*s.z;const r=Math.hypot(dx,dy)||1;s.x+=dx/r*sp*(1+r/W*3);s.y+=dy/r*sp*(1+r/W*3);
+  if(s.x<0||s.x>W||s.y<0||s.y>H){s.x=cx+(Math.random()-.5)*W*.2;s.y=cy+(Math.random()-.5)*H*.2;}
+  const hue=190+s.h*120;x.fillStyle=`hsla(${hue},100%,75%,${.35+s.z*.6})`;const sz=s.z*(1.2+beat*2)*(W/1000+1);x.fillRect(s.x,s.y,sz,sz);}
+ // orbital rings
+ for(let i=0;i<4;i++){x.beginPath();const rr=(Math.min(W,H)*(.12+i*.07))*(1+beat*.06);x.ellipse(cx,cy,rr,rr*.38,t*.15*(i%2?1:-1)+i,0,Math.PI*2);x.strokeStyle=`hsla(${190+i*40},100%,65%,${.12+beat*.25})`;x.lineWidth=1.5;x.stroke();}
+ beat*=.9;requestAnimationFrame(draw);}
+requestAnimationFrame(draw);
+
+// Status
+const stat=document.getElementById('stat');
+async function check(){const cards=[...document.querySelectorAll('a.card')];let ok=0,bad=0;
+ stat.textContent='Status sprawdzam…';
+ await Promise.all(cards.map(async a=>{const dot=a.querySelector('.dot');dot.className='dot';
+  try{if(a.hasAttribute('data-ext')){await fetch(a.href,{mode:'no-cors',cache:'no-store'});dot.className='dot ok';ok++;}
+   else{const r=await fetch(a.getAttribute('href'),{method:'HEAD',cache:'no-store'});if(r.ok){dot.className='dot ok';ok++;}else{dot.className='dot bad';bad++;}}}
+  catch(e){dot.className='dot bad';bad++;}}));
+ stat.textContent=`Online: ${ok} · niedostępne: ${bad} · sprawdzone ${new Date().toLocaleTimeString('pl-PL')} (zewnętrzne linki sprawdzane bez odczytu odpowiedzi)`;}
+document.getElementById('chk').onclick=check;check();
+
+document.getElementById('fs').onclick=()=>{if(!document.fullscreenElement)document.documentElement.requestFullscreen?.();else document.exitFullscreen?.();};
+
+// Kosmos beat: synthesized 124 BPM
+let ac=null,timer=null,step=0,next=0;const BPM=124;
+function env(g,t,a,d,peak){g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(peak,t+a);g.gain.exponentialRampToValueAtTime(0.0001,t+a+d);}
+function kick(t){const o=ac.createOscillator(),g=ac.createGain();o.frequency.setValueAtTime(150,t);o.frequency.exponentialRampToValueAtTime(45,t+.12);env(g,t,.002,.35,.9);o.connect(g).connect(master);o.start(t);o.stop(t+.4);}
+function noise(t,d,f,peak,type='highpass'){const n=ac.createBufferSource(),b=ac.createBuffer(1,ac.sampleRate*d,ac.sampleRate),ch=b.getChannelData(0);for(let i=0;i<ch.length;i++)ch[i]=Math.random()*2-1;n.buffer=b;const fl=ac.createBiquadFilter();fl.type=type;fl.frequency.value=f;const g=ac.createGain();env(g,t,.002,d,peak);n.connect(fl).connect(g).connect(master);n.start(t);n.stop(t+d+.05);}
+function tone(t,f,d,peak,type='sine'){const o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.setValueAtTime(f,t);const fl=ac.createBiquadFilter();fl.type='lowpass';fl.frequency.setValueAtTime(1800,t);fl.frequency.exponentialRampToValueAtTime(300,t+d);env(g,t,.005,d,peak);o.connect(fl).connect(g).connect(delay).connect(master);g.connect(master);o.start(t);o.stop(t+d+.1);}
+let master,delay;
+const bass=[55,55,0,55,65.4,0,55,49];const starNotes=[659.3,783.99,987.77,587.33];
+function sched(s,t){const i=s%16;if(i%4===0){kick(t);setTimeout(()=>beat=1,Math.max(0,(t-ac.currentTime)*1000));}
+ if(i%4===2)noise(t,.18,7000,.18);
+ if(i%2===1)noise(t,.05,9000,.06);
+ const b=bass[Math.floor(i/2)];if(b&&i%2===0)tone(t,b,.22,.35,'sawtooth');
+ if(i===6||i===14)tone(t,starNotes[(Math.floor(s/16)+i)%starNotes.length],.6,.12,'triangle');
+ if(s%64===60)noise(t,1.2,400,.12,'bandpass');}
+function loop(){while(next<ac.currentTime+.12){sched(step,next);step++;next+=60/BPM/4;}timer=setTimeout(loop,25);}
+const btn=document.getElementById('play');
+btn.onclick=async()=>{if(!ac){ac=new (window.AudioContext||window.webkitAudioContext)();master=ac.createGain();master.gain.value=.8;const comp=ac.createDynamicsCompressor();master.connect(comp).connect(ac.destination);delay=ac.createDelay(1);delay.delayTime.value=60/BPM*.75;const fb=ac.createGain();fb.gain.value=.35;const wet=ac.createGain();wet.gain.value=.3;delay.connect(fb).connect(delay);delay.connect(wet).connect(master);}
+ if(ac.state==='suspended')await ac.resume();
+ if(timer){clearTimeout(timer);timer=null;btn.classList.remove('on');btn.textContent='▶ Kosmos beat';}
+ else{step=0;next=ac.currentTime+.05;loop();btn.classList.add('on');btn.textContent='⏸ Stop beat';}};
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+})();
+</script>
+</body>
+</html>
