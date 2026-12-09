@@ -65,7 +65,7 @@ form{display:flex;gap:6px;margin-top:9px}input,select{background:#0e0606;border:
 <script src="/js/d7-support-banner.js?v=2" defer></script>
 <canvas id="viz"></canvas>
 <div class="top"><h1>🐲 SUPER G · D7 DJ</h1>
-<div class="row"><a class="big" id="apk-main" href="/D7-SuperApp.apk" download>📱 POBIERZ APK Super G v4.8 Święta</a><a class="apk-alt" id="apk-x71" href="/downloads/D7-DJ-X71.apk" download>📦 D7 DJ X71 (pełna)</a><button class="btn" id="d7-xmas-bar" title="Motyw świąteczny">🎄 Święta</button><button class="btn" id="inst" style="display:none">⬇ Zainstaluj web</button><button class="gear" id="gear" title="Ustawienia admina">⚙</button></div></div>
+<div class="row"><a class="big" id="apk-main" href="/D7-SuperApp.apk" download>📱 POBIERZ APK Super G v4.9 Święta</a><a class="apk-alt" id="apk-x71" href="/downloads/D7-DJ-X71.apk" download>📦 D7 DJ X71 (pełna)</a><a class="btn" id="genius-nav" href="#genius" data-open-genius title="Genius G — Hub 77 presetów (#genius)" style="text-decoration:none;display:inline-block">Genius G 🧠</a><button class="btn" id="d7-xmas-bar" title="Motyw świąteczny">🎄 Święta</button><button class="btn" id="inst" style="display:none">⬇ Zainstaluj web</button><button class="gear" id="gear" title="Ustawienia admina">⚙</button></div></div>
 <div id="d7g-mount"></div>
 <main><div>
 <div class="c" id="chat"><div class="hero">
@@ -104,6 +104,46 @@ form{display:flex;gap:6px;margin-top:9px}input,select{background:#0e0606;border:
 <button class="btn" id="mk-start" style="position:absolute;left:50%;top:70%;transform:translateX(-50%)">▶ Start radio + wizualizacja</button></div>
 <div class="row" style="margin-top:6px"><button class="g tool on" id="mk-7">777 auto (15 s)</button><button class="g tool" id="mk-r">🎲 Losowy</button><button class="g tool" id="mk-x">⏭ Następny</button><button class="g tool" id="mk-f">⛶ Pełny ekran</button><button class="g tool" id="mk-mic">🎤 Mikrofon</button></div>
 <div class="row" style="margin-top:6px"><span class="k">Motyw:</span><button class="g tool" data-th="shark">🦈 Rekiny</button><button class="g tool" data-th="diablo">😈 Diablo</button><button class="g tool" data-th="alien">👽 Alien</button><button class="g tool" data-th="xmas">🎄 Święta</button><button class="g tool" data-th="mix">777 mix</button><button class="g tool" data-th="none">czysty</button><span class="k" style="margin-left:8px">Jakość:</span><button class="g tool" data-q="auto">Auto</button><button class="g tool" data-q="ultra">Ultra</button><button class="g tool" data-q="eco">Eco</button></div></div>
+<div class="c" id="berlinXmasFeat">
+  <div class="sg-winbar"><button type="button" class="g tool" data-bx="fs" title="Pełny ekran">⛶</button><button type="button" class="g tool" data-bx="close" title="Zamknij">✕</button></div>
+  <h2>🎄 DJ DaX Berlin Christmas Techno</h2>
+  <p class="k">Oryginalny zestaw ~128 BPM (126–130): Berlin techno + dzwonki, sleigh-bell hats i staby. Motywy public-domain (Jingle Bells, Carol of the Bells) wplecione we własne riffy — synteza, bez cudzych nagrań i bez płatnego AI. W DLoop: Style Core, Smart Ritmus, bank sampli i boty.</p>
+  <audio id="berlinXmasAudio" controls preload="none" src="berlin-xmas/DJ_DaX_Berlin_Christmas_Techno_Preview.mp3"></audio>
+  <div class="row" style="margin:8px 0">
+    <a href="berlin-xmas/DJ_DaX_Berlin_Christmas_Techno_Preview.mp3" download><button type="button" class="btn">⬇️ Podgląd MP3 320k</button></a>
+    <a href="dloop.html?hl=xmas#berlinXmasFeat"><button type="button" class="g tool">🎨 Style Core / Ritmus</button></a>
+    <a href="dloop.html?hl=bank#berlinXmasFeat"><button type="button" class="g tool">🏦 Bank sampli</button></a>
+  </div>
+  <div class="k">Pętle (klik = 1 podgląd, bez autostartu, nie rusza radia):</div>
+  <div class="sg-pads" id="berlinXmasPads"></div>
+</div>
+<script>
+(function(){var $=function(i){return document.getElementById(i)},card=$('berlinXmasFeat'),box=$('berlinXmasPads'),au=$('berlinXmasAudio');
+ if(!card)return;
+ var PADS=[
+    ['187_xmas_berlin_kick','Kick 128','128 BPM · 4t'],
+    ['188_xmas_sleigh_hats','Sleigh Hats 128','128 BPM · 4t'],
+    ['189_xmas_sub_pulse','Sub Pulse 128','128 BPM · 4t'],
+    ['190_xmas_jingle_stabs','Jingle Stabs 128','128 BPM · 4t'],
+    ['191_xmas_carol_bells','Carol Bells 128','128 BPM · 4t'],
+    ['192_xmas_ice_pad','Ice Pad 126','126 BPM · 8t'],
+    ['193_xmas_offbeat_stab','Offbeat 126','126 BPM · 4t'],
+    ['194_xmas_warehouse','Warehouse 130','130 BPM · 4t'],
+    ['195_xmas_rolling_hats','Rolling Hats 130','130 BPM · 4t'],
+    ['196_xmas_choir_drone','Choir Drone 128','128 BPM · 8t'],
+    ['197_xmas_ritual_tom','Ritual Tom 126','126 BPM · 4t'],
+    ['198_xmas_night_groove','Night Groove 128','128 BPM · 4t']
+ ];
+ if(box)box.innerHTML=PADS.map(function(p){return '<button type="button" data-src="dloop/samples/loops/'+p[0]+'.mp3" title="'+p[2]+'">🎄 '+p[1]+'<br><span class="k">'+p[2]+'</span></button>'}).join('');
+ card.addEventListener('click',function(e){var q=e.target.closest('[data-bx]');if(q){var a=q.getAttribute('data-bx');
+   if(a==='close'){card.style.display='none'}
+   else if(a==='fs'){if(document.fullscreenElement){document.exitFullscreen()}else if(card.requestFullscreen){card.requestFullscreen().catch(function(){})}}return}
+  var b=e.target.closest('button[data-src]');if(!b||!au)return;
+  var r=$('kr-a');if(r&&!r.paused){r.pause();var pb=$('kr-p');if(pb)pb.textContent='▶'}
+  var fx=window.__sgfxEngine;if(fx&&fx.playing)fx.stop();
+  au.src=b.getAttribute('data-src');au.play().catch(function(){})});
+})();
+</script>
 <div class="c" id="queenVibeFeat">
   <div class="sg-winbar"><button type="button" class="g tool" data-qv="fs" title="Pełny ekran">⛶</button><button type="button" class="g tool" data-qv="close" title="Zamknij">✕</button></div>
   <h2>👑 Queen Vibe Pack (DaX original)</h2>
@@ -206,7 +246,7 @@ var SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR)$('mic').
  $('mic').onclick=()=>{rec.lang=($('lang').value||'pl')=='pl'?'pl-PL':$('lang').value;$('mic').classList.add('rec');try{rec.start()}catch(e){}}}
 $('gear').onclick=()=>{var a=$('adm');a.style.display=a.style.display=='block'?'none':'block'};
 var T=$('tok');T.value=localStorage.getItem('d7.tok')||'';function ts(){$('tokst').textContent=T.value?'token zapisany ✅':'brak (niepotrzebny do zwykłego użycia)'}ts();T.onchange=()=>{localStorage.setItem('d7.tok',T.value.trim());ts()};
-var CMD={help:'pomoc',support:'wsparcie',tiktok:'tiktok',d27:'d27',status:'status',liveurl:'liveurl',bots:'boty',pages:'strony',health:'health',restart_server:'restart serwer',restart_tunnel:'restart tunel',logs:'logi',mem_clear_last:'usuń ostatni',broadcast:'do wszystkich: ',mem_save:'zapamiętaj: ',mem_search:'szukaj: ',relay:'@all '};
+var CMD={help:'pomoc',support:'wsparcie',tiktok:'tiktok',d27:'d27',genius:'genius',status:'status',liveurl:'liveurl',bots:'boty',pages:'strony',health:'health',restart_server:'restart serwer',restart_tunnel:'restart tunel',logs:'logi',mem_clear_last:'usuń ostatni',broadcast:'do wszystkich: ',mem_save:'zapamiętaj: ',mem_search:'szukaj: ',relay:'@all '};
 fetch('/api/actions').then(r=>r.json()).then(j=>{$('acts').innerHTML=j.actions.map(a=>`<button class="g tool" title="${esc(a.desc)}" data-a="${a.name}">${a.name}${a.needsToken?' 🔒':''}</button>`).join('');
  document.querySelectorAll('#acts button').forEach(b=>b.onclick=()=>{var c=CMD[b.dataset.a]||b.dataset.a;$('q').value=c;if(/[: ]$/.test(c))$('q').focus();else $('f').requestSubmit()})});
 function rl(){fetch('/api/relay').then(r=>r.json()).then(j=>{$('rl').innerHTML=(j.queue||[]).slice(-12).reverse().map(e=>`<div>${e.at.slice(11,16)} → <b>${esc(e.to)}</b> [${e.status}] ${esc(e.text.slice(0,70))}</div>`).join('')||'pusta kolejka'}).catch(()=>{})}
@@ -236,5 +276,5 @@ $('bdl').onclick=()=>{var n='super-g-app-'+Date.now()+'.html';if(window.D7App&&D
 $('bsrc').onclick=()=>{var c=$('bcode');c.style.display=c.style.display=='none'?'block':'none'};})();
 </script>
 <script defer src="js/d7-stations.js"></script><script defer src="js/d7-xmas.js?v=1"></script><script defer src="js/sg-milk777.js"></script><script defer src="js/d7-store.js"></script>
-<script src="js/x77-dunit-link.js" defer></script><script src="js/d7-mk3-link.js?v=1" defer></script><script defer src="js/sg-bus.js?v=1"></script><script defer src="js/sg-loopfx.js?v=2"></script><script defer src="js/sg-setdj.js?v=1"></script><script defer src="js/sg-packs.js?v=1"></script><script defer src="js/sg-sunmoon.js?v=1"></script><script defer src="js/sg-trancegate.js?v=1"></script>
+<script src="js/x77-dunit-link.js" defer></script><script src="js/d7-mk3-link.js?v=1" defer></script><script defer src="js/sg-bus.js?v=1"></script><script defer src="js/sg-loopfx.js?v=3"></script><script defer src="js/sg-setdj.js?v=2"></script><script defer src="js/sg-packs.js?v=1"></script><script defer src="js/sg-sunmoon.js?v=1"></script><script defer src="js/sg-genius.js?v=2"></script><script defer src="js/sg-trancegate.js?v=1"></script>
 </body></html>

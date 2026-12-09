@@ -430,6 +430,18 @@ function UI(){
         if(med<b0/1.17||med>b1/0.86){$('sgset-b0').value=Math.round(med-4);$('sgset-b1').value=Math.round(med+4);status('BPM dopasowane do wybranych paczek ('+Math.round(med-4)+'–'+Math.round(med+4)+'). Kliknij „Zbuduj set”.')}
         else if(st.plan)status('Zmieniono style — kliknij „Zbuduj set”.')}}});
   }
+  function apply(opts){
+    opts=opts||{};
+    openWin();
+    return loadLoops().then(function(){
+      if(opts.minutes){st.minutes=+opts.minutes;win.querySelectorAll('[data-min]').forEach(function(b){b.classList.toggle('on',+b.getAttribute('data-min')===st.minutes)})}
+      if(opts.bpmMin!=null){var e0=$('sgset-b0');if(e0)e0.value=opts.bpmMin}
+      if(opts.bpmMax!=null){var e1=$('sgset-b1');if(e1)e1.value=opts.bpmMax}
+      if(opts.styles&&opts.styles.length){st.sel=opts.styles.slice();renderStyles()}
+      if(opts.seed!=null)st.seed=opts.seed;
+      if(opts.build)return genPlan();
+    });
+  }
   function injectButton(){
     if(document.getElementById('sgset-btn'))return;
     var b=document.createElement('button');b.type='button';b.id='sgset-btn';b.className='g tool';b.textContent='🎛 Generator Set DJ';b.title='Generator Set DJ (#setdj)';
@@ -451,7 +463,7 @@ function UI(){
   function checkHash(){if(location.hash==='#setdj')openWin()}
   window.addEventListener('hashchange',checkHash);
   if(document.readyState==='complete')setTimeout(checkHash,350);else window.addEventListener('load',function(){setTimeout(checkHash,550)});
-  return {open:openWin,close:closeWin,state:st,gen:genPlan,play:play,stop:stopPlay,exportWav:doExport};
+  return {open:openWin,close:closeWin,apply:apply,state:st,gen:genPlan,play:play,stop:stopPlay,exportWav:doExport};
 }
 
 window.SGSetDJ={version:VERSION,planSet:planSet,buildGraph:buildGraph,renderChunk:renderChunk,exportWav:exportWav,preload:preload,roleOf:roleOf,cache:cache,fetchBuf:fetchBuf};

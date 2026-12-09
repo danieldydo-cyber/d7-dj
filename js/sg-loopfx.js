@@ -538,6 +538,18 @@ function UI(){
     });
   }
 
+  function apply(opts){
+    opts=opts||{};
+    openWin(opts.pack);
+    return ensureCtx().then(function(en){
+      if(opts.preset){
+        var p=PRESETS.filter(function(x){return x.id===opts.preset})[0];
+        if(p){en.loadPreset(p);var s=$('sgfx-preset');if(s)s.value=p.id;pushUIFromEngine();status('Preset: '+p.name)}
+      }
+      if(opts.reverse){en.setReverse(true);var t=$('sgfx-rev');if(t){t.classList.add('on');t.setAttribute('aria-pressed','true')}}
+      if(opts.bpm){var b=$('sgfx-bpm');if(b)b.value=opts.bpm}
+    });
+  }
   /* entry points */
   function injectButton(){
     if(document.getElementById('sgfx-btn'))return;
@@ -562,7 +574,7 @@ function UI(){
   window.addEventListener('hashchange',checkHash);
   /* hash deep link: open the window (no audio is started) */
   if(document.readyState==='complete')setTimeout(checkHash,300);else window.addEventListener('load',function(){setTimeout(checkHash,500)});
-  return {open:function(id){openWin(id)},close:closeWin,state:st};
+  return {open:function(id){openWin(id)},close:closeWin,apply:apply,state:st};
 }
 
 window.SGLoopFX={version:VERSION,FXDEFS:FXDEFS,PRESETS:PRESETS,makeEngine:makeEngine,renderOffline:renderOffline,loadManifest:loadManifest,encodeWav:encodeWav,STUT_DIVS:STUT_DIVS,DIVS:DIVS};
