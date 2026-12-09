@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 21:51 CET",
+ "generated": "2026-12-09 22:13 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,25 +28,12 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://random-integral-roots-slim.trycloudflare.com",
+ "liveUrl": "https://avenue-inches-please-kilometers.trycloudflare.com",
  "liveCandidates": [
-  "https://random-integral-roots-slim.trycloudflare.com"
+  "https://avenue-inches-please-kilometers.trycloudflare.com"
  ],
  "liveSource": "sync-manifest",
- "pagesOk": 51,
+ "pagesOk": 63,
  "pagesTotal": 63,
- "broken": [
-  "https://danieldydo-cyber.github.io/d7-dj/agents.html",
-  "https://danieldydo-cyber.github.io/d7-dj/app-gen.html",
-  "https://danieldydo-cyber.github.io/d7-dj/app.html",
-  "https://danieldydo-cyber.github.io/d7-dj/autofix.html",
-  "https://danieldydo-cyber.github.io/d7-dj/botfactory.html",
-  "https://danieldydo-cyber.github.io/d7-dj/bots.html",
-  "https://danieldydo-cyber.github.io/d7-dj/classic.html",
-  "https://danieldydo-cyber.github.io/d7-dj/d.html",
-  "https://danieldydo-cyber.github.io/d7-dj/dd-dj-7777777.html",
-  "https://danieldydo-cyber.github.io/d7-dj/dj.html",
-  "https://danieldydo-cyber.github.io/d7-dj/dj777si.html",
-  "https://danieldydo-cyber.github.io/d7-dj/download.html"
- ]
+ "broken": []
 }
