@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 22:13 CET",
+ "generated": "2026-12-09 23:58 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -75,6 +75,13 @@
    "file": "dj777si.html",
    "url": "https://danieldydo-cyber.github.io/d7-dj/dj777si.html",
    "title": "7D · DJ 777 SI 🧠",
+   "cat": "Aplikacje DJ",
+   "http": 200
+  },
+  {
+   "file": "dloop.html",
+   "url": "https://danieldydo-cyber.github.io/d7-dj/dloop.html",
+   "title": "DLoop X D DJ · D7 DJ Studio · DJ DaX",
    "cat": "Aplikacje DJ",
    "http": 200
   },
@@ -314,6 +321,13 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/superbotg.html",
    "title": "7D · Super Bot D PRO",
    "cat": "Boty i SI",
+   "http": 200
+  },
+  {
+   "file": "superdj.html",
+   "url": "https://danieldydo-cyber.github.io/d7-dj/superdj.html",
+   "title": "Super DJ Loops · DJ DaX",
+   "cat": "Aplikacje DJ",
    "http": 200
   },
   {
