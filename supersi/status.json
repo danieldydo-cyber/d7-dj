@@ -1,12 +1,38 @@
 {
- "generated": "2026-12-09 15:41 CET",
- "bots": null,
+ "generated": "2026-12-09 15:57 CET",
+ "bots": {
+  "count": 22,
+  "online": [
+   "supergrok",
+   "d",
+   "superbotd",
+   "autofix",
+   "dragon",
+   "77",
+   "dargonmoon",
+   "supercharger",
+   "superd",
+   "megabot",
+   "superg",
+   "mrdfluid",
+   "botpamiec",
+   "botd",
+   "supergrok-web",
+   "djmix",
+   "radiokali",
+   "visualizer",
+   "builderweb",
+   "builderapk",
+   "builderpromo",
+   "paysupport"
+  ]
+ },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": null,
+ "liveUrl": "https://bulletin-intervention-track-commissions.trycloudflare.com",
  "liveCandidates": [
-  "https://continental-clean-velocity-schools.trycloudflare.com"
+  "https://bulletin-intervention-track-commissions.trycloudflare.com"
  ],
- "liveSource": "none",
+ "liveSource": "sync-manifest",
  "pagesOk": 63,
  "pagesTotal": 63,
  "broken": []
