@@ -1,13 +1,39 @@
 {
- "generated": "2026-12-09 12:26 CET",
- "bots": null,
+ "generated": "2026-12-09 12:46 CET",
+ "bots": {
+  "count": 22,
+  "online": [
+   "supergrok",
+   "d",
+   "superbotd",
+   "autofix",
+   "dragon",
+   "77",
+   "dargonmoon",
+   "supercharger",
+   "superd",
+   "megabot",
+   "superg",
+   "mrdfluid",
+   "botpamiec",
+   "botd",
+   "supergrok-web",
+   "djmix",
+   "radiokali",
+   "visualizer",
+   "builderweb",
+   "builderapk",
+   "builderpromo",
+   "paysupport"
+  ]
+ },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": null,
+ "liveUrl": "https://3ae96238d9f05b.app.lhr.life",
  "liveCandidates": [
   "https://nature-prices-judy-appearing.trycloudflare.com",
-  "https://knee-tough-connectors-maple.trycloudflare.com"
+  "https://3ae96238d9f05b.app.lhr.life"
  ],
- "liveSource": "offline",
+ "liveSource": "sync-manifest",
  "pagesOk": 63,
  "pagesTotal": 63,
  "broken": []
