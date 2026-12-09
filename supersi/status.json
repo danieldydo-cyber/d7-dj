@@ -1,38 +1,12 @@
 {
- "generated": "2026-12-09 20:00 CET",
- "bots": {
-  "count": 22,
-  "online": [
-   "supergrok",
-   "d",
-   "superbotd",
-   "autofix",
-   "dragon",
-   "77",
-   "dargonmoon",
-   "supercharger",
-   "superd",
-   "megabot",
-   "superg",
-   "mrdfluid",
-   "botpamiec",
-   "botd",
-   "supergrok-web",
-   "djmix",
-   "radiokali",
-   "visualizer",
-   "builderweb",
-   "builderapk",
-   "builderpromo",
-   "paysupport"
-  ]
- },
+ "generated": "2026-12-09 20:35 CET",
+ "bots": null,
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://roughly-minister-often-immigrants.trycloudflare.com",
+ "liveUrl": null,
  "liveCandidates": [
-  "https://roughly-minister-often-immigrants.trycloudflare.com"
+  "https://name-host-meyer-went.trycloudflare.com"
  ],
- "liveSource": "sync-manifest",
+ "liveSource": "none",
  "pagesOk": 63,
  "pagesTotal": 63,
  "broken": []
