@@ -65,7 +65,7 @@ form{display:flex;gap:6px;margin-top:9px}input,select{background:#0e0606;border:
 <script src="/js/d7-support-banner.js?v=2" defer></script>
 <canvas id="viz"></canvas>
 <div class="top"><h1>🐲 SUPER G · D7 DJ</h1>
-<div class="row"><a class="big" id="apk-main" href="/D7-SuperApp.apk" download>📱 POBIERZ APK Super G v4.7 Święta</a><a class="apk-alt" id="apk-x71" href="/downloads/D7-DJ-X71.apk" download>📦 D7 DJ X71 (pełna)</a><button class="btn" id="d7-xmas-bar" title="Motyw świąteczny">🎄 Święta</button><button class="btn" id="inst" style="display:none">⬇ Zainstaluj web</button><button class="gear" id="gear" title="Ustawienia admina">⚙</button></div></div>
+<div class="row"><a class="big" id="apk-main" href="/D7-SuperApp.apk" download>📱 POBIERZ APK Super G v4.8 Święta</a><a class="apk-alt" id="apk-x71" href="/downloads/D7-DJ-X71.apk" download>📦 D7 DJ X71 (pełna)</a><button class="btn" id="d7-xmas-bar" title="Motyw świąteczny">🎄 Święta</button><button class="btn" id="inst" style="display:none">⬇ Zainstaluj web</button><button class="gear" id="gear" title="Ustawienia admina">⚙</button></div></div>
 <div id="d7g-mount"></div>
 <main><div>
 <div class="c" id="chat"><div class="hero">
@@ -132,6 +132,14 @@ form{display:flex;gap:6px;margin-top:9px}input,select{background:#0e0606;border:
  var fb=$('qv-fx');if(fb)fb.addEventListener('click',function(){if(window.SGLoopFX&&SGLoopFX.openPack)SGLoopFX.openPack('queen')});
 })();
 </script>
+<div class="c" id="d27rap"><h2>👽 D 27 RAP</h2>
+<div style="display:flex;flex-wrap:wrap;gap:14px;align-items:flex-start">
+<a href="https://suno.com/song/f6f8f3ce-a91f-4334-804c-b62d40ae1cf6?sh=nfAGiV3iYyScMhMx" target="_blank" rel="noopener" title="Otwórz D 27 RAP na Suno"><img src="/img/D27-RAP-alien.jpg" alt="D 27 RAP — alien" width="220" height="220" loading="lazy" style="width:220px;max-width:100%;height:auto;aspect-ratio:1/1;border-radius:14px;border:1px solid #39ff88;box-shadow:0 0 22px #39ff8833;display:block"></a>
+<div style="flex:1;min-width:260px">
+<div class="k" style="margin-bottom:8px">Nowy numer DJ DaX / DD DJ z Suno. Listen and make your own song with Suno. · Słuchaj i zrób własny numer z Suno.</div>
+<iframe src="https://suno.com/embed/f6f8f3ce-a91f-4334-804c-b62d40ae1cf6" title="D 27 RAP — Suno player" width="100%" height="240" loading="lazy" frameborder="0" allow="autoplay; encrypted-media; clipboard-write" style="display:block;width:100%;max-width:640px;height:240px;border:0;border-radius:12px;background:#0b1020"></iframe>
+<div class="row" style="margin-top:8px"><a class="btn tool" href="https://suno.com/song/f6f8f3ce-a91f-4334-804c-b62d40ae1cf6?sh=nfAGiV3iYyScMhMx" target="_blank" rel="noopener">🎧 Suno: D 27 RAP</a><a class="g tool" href="https://suno.com/s/nfAGiV3iYyScMhMx" target="_blank" rel="noopener">🔗 suno.com/s/nfAGiV3iYyScMhMx</a><a class="g tool" href="https://x.com/DanielDydo63541/status/2130758609789489598" target="_blank" rel="noopener">𝕏 post Daniela</a></div>
+</div></div></div>
 <div class="c" id="store"><h2>🛒 Sklep / Store</h2><div class="k" style="margin-bottom:6px"><a href="/store.html">Otwórz pełny sklep →</a></div><div id="d7-store">⏳</div></div>
 <div class="c" id="builder"><h2>🛠 App Builder — Super G zbuduje Ci apkę</h2>
 <form id="bf"><input id="bq" style="flex:1" placeholder="np. licznik BPM z przyciskiem TAP, lista zakupów, quiz o techno…" autocomplete="off"><button class="btn" id="bb">Zbuduj 🐲</button></form>
@@ -198,7 +206,7 @@ var SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR)$('mic').
  $('mic').onclick=()=>{rec.lang=($('lang').value||'pl')=='pl'?'pl-PL':$('lang').value;$('mic').classList.add('rec');try{rec.start()}catch(e){}}}
 $('gear').onclick=()=>{var a=$('adm');a.style.display=a.style.display=='block'?'none':'block'};
 var T=$('tok');T.value=localStorage.getItem('d7.tok')||'';function ts(){$('tokst').textContent=T.value?'token zapisany ✅':'brak (niepotrzebny do zwykłego użycia)'}ts();T.onchange=()=>{localStorage.setItem('d7.tok',T.value.trim());ts()};
-var CMD={help:'pomoc',support:'wsparcie',tiktok:'tiktok',status:'status',liveurl:'liveurl',bots:'boty',pages:'strony',health:'health',restart_server:'restart serwer',restart_tunnel:'restart tunel',logs:'logi',mem_clear_last:'usuń ostatni',broadcast:'do wszystkich: ',mem_save:'zapamiętaj: ',mem_search:'szukaj: ',relay:'@all '};
+var CMD={help:'pomoc',support:'wsparcie',tiktok:'tiktok',d27:'d27',status:'status',liveurl:'liveurl',bots:'boty',pages:'strony',health:'health',restart_server:'restart serwer',restart_tunnel:'restart tunel',logs:'logi',mem_clear_last:'usuń ostatni',broadcast:'do wszystkich: ',mem_save:'zapamiętaj: ',mem_search:'szukaj: ',relay:'@all '};
 fetch('/api/actions').then(r=>r.json()).then(j=>{$('acts').innerHTML=j.actions.map(a=>`<button class="g tool" title="${esc(a.desc)}" data-a="${a.name}">${a.name}${a.needsToken?' 🔒':''}</button>`).join('');
  document.querySelectorAll('#acts button').forEach(b=>b.onclick=()=>{var c=CMD[b.dataset.a]||b.dataset.a;$('q').value=c;if(/[: ]$/.test(c))$('q').focus();else $('f').requestSubmit()})});
 function rl(){fetch('/api/relay').then(r=>r.json()).then(j=>{$('rl').innerHTML=(j.queue||[]).slice(-12).reverse().map(e=>`<div>${e.at.slice(11,16)} → <b>${esc(e.to)}</b> [${e.status}] ${esc(e.text.slice(0,70))}</div>`).join('')||'pusta kolejka'}).catch(()=>{})}
