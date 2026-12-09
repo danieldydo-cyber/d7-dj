@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 16:33 CET",
+ "generated": "2026-12-09 16:50 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,9 +28,9 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://guided-kits-daniel-projectors.trycloudflare.com",
+ "liveUrl": "https://eb5c03ef4fc657.app.lhr.life",
  "liveCandidates": [
-  "https://guided-kits-daniel-projectors.trycloudflare.com"
+  "https://eb5c03ef4fc657.app.lhr.life"
  ],
  "liveSource": "sync-manifest",
  "pagesOk": 63,
