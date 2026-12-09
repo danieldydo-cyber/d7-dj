@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#05060d">
+<title>D SKY · główny program · DJ DaX</title>
+<meta name="description" content="D SKY — główny program DD SKY. Otwiera działające aplikacje DJ DaX w jednym oknie.">
+<style>
+  :root { --bg:#05060d; --card:#0c1020; --line:#243056; --txt:#e8eefc; --dim:#93a0c2; --acc:#7cf0ff; --mag:#ff4fd8; --ok:#5dffa8; --bad:#ff6b7a; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--txt); font-family:ui-sans-serif,system-ui,Segoe UI,Roboto,sans-serif; }
+  canvas#sky { position:fixed; inset:0; width:100%; height:100%; z-index:0; }
+  .wrap { position:relative; z-index:1; min-height:100%; display:flex; flex-direction:column; }
+  header { display:flex; align-items:center; gap:12px; padding:14px 16px 8px; }
+  header h1 { margin:0; font-size:22px; letter-spacing:.14em; }
+  header h1 span { color:var(--acc); }
+  header p { margin:2px 0 0; color:var(--dim); font-size:13px; }
+  .pulse { width:12px; height:12px; border-radius:50%; background:var(--mag); box-shadow:0 0 16px var(--mag); animation:p 1.2s ease-in-out infinite; }
+  @keyframes p { 50% { transform:scale(1.35); opacity:.6; } }
+  main { display:grid; grid-template-columns:minmax(220px,300px) 1fr; gap:12px; padding:8px 12px 16px; flex:1; min-height:0; }
+  .list { display:flex; flex-direction:column; gap:8px; overflow:auto; }
+  button.app { text-align:left; background:rgba(12,16,32,.82); color:var(--txt); border:1px solid var(--line); border-radius:14px; padding:10px 12px; cursor:pointer; }
+  button.app:hover, button.app.on { border-color:var(--acc); box-shadow:0 0 0 1px rgba(124,240,255,.35); }
+  button.app b { display:block; font-size:15px; }
+  button.app small { color:var(--dim); }
+  .st { float:right; font-size:12px; }
+  .st.ok { color:var(--ok); } .st.bad { color:var(--bad); } .st.wait { color:var(--dim); }
+  .stage { position:relative; min-height:420px; border:1px solid var(--line); border-radius:16px; overflow:hidden; background:rgba(5,6,13,.55); display:flex; flex-direction:column; }
+  .bar { display:flex; align-items:center; gap:8px; padding:8px 10px; background:rgba(8,10,22,.9); border-bottom:1px solid var(--line); }
+  .bar strong { flex:1; font-size:14px; }
+  .bar a, .bar button { color:var(--acc); background:transparent; border:1px solid var(--line); border-radius:10px; padding:6px 10px; text-decoration:none; cursor:pointer; font-size:13px; }
+  iframe { flex:1; width:100%; border:0; background:#000; min-height:380px; }
+  .hello { margin:auto; text-align:center; padding:24px; color:var(--dim); max-width:420px; }
+  .hello h2 { color:var(--txt); margin:0 0 8px; }
+  footer { padding:0 16px 14px; color:var(--dim); font-size:12px; }
+  @media (max-width:760px) {
+    main { grid-template-columns:1fr; }
+    .list { flex-direction:row; overflow:auto; }
+    button.app { min-width:180px; }
+    .stage { min-height:62vh; }
+  }
+</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="wrap">
+  <header>
+    <div class="pulse" aria-hidden="true"></div>
+    <div>
+      <h1>D <span>SKY</span></h1>
+      <p>Główny program · DD SKY · DJ DaX · Kraków</p>
+    </div>
+  </header>
+  <main>
+    <nav class="list" id="list" aria-label="Aplikacje"></nav>
+    <section class="stage">
+      <div class="bar">
+        <strong id="now">Wybierz aplikację</strong>
+        <a id="open" href="#" target="_blank" rel="noopener" hidden>Otwórz osobno</a>
+        <button type="button" id="close" hidden>Zamknij</button>
+      </div>
+      <div class="hello" id="hello">
+        <h2>Niebo jest otwarte</h2>
+        <p>Kliknij aplikację po lewej. Otwiera się tutaj, w jednym oknie. Zamknij wraca do tego ekranu.</p>
+      </div>
+      <iframe id="frame" title="Aplikacja" hidden></iframe>
+    </section>
+  </main>
+  <footer>Moduły zostają w swoich plikach. D SKY tylko je otwiera. Status sprawdzany na żywo.</footer>
+</div>
+<script>
+const APPS = [
+  { id:"dddj", name:"DD DJ 3.0.2", note:"Space Nova · Club Pro", url:"https://danieldydo-cyber.github.io/d7-dj/dd-dj/" },
+  { id:"ghost", name:"G-GHOST SYNTH", note:"syntezator v3", url:"https://danieldydo-cyber.github.io/d7-dj/g-ghost/" },
+  { id:"autofix", name:"Auto-Fix", note:"Super Core v77", url:"https://danieldydo-cyber.github.io/d7-dj/autofix.html" },
+  { id:"genius", name:"Genius Builder", note:"77 presetów", url:"https://danieldydo-cyber.github.io/super-x-g/superapp.html#genius" },
+  { id:"music", name:"D7 Music AI PRO", note:"decki · AUTO DJ", url:"https://danieldydo-cyber.github.io/d7-music-ai-pro/" },
+  { id:"holo7", name:"Holo7", note:"Cosmos Bandit", url:"https://danieldydo-cyber.github.io/d7-dj/holo7/" },
+  { id:"studio7", name:"Studio 7", note:"studio", url:"https://danieldydo-cyber.github.io/d7-dj/studio7/" },
+  { id:"dbotx", name:"D Bot X", note:"agent", url:"https://danieldydo-cyber.github.io/super-g-dragonmoon/dbot-x.html" },
+  { id:"home", name:"D7 DJ", note:"strona główna", url:"https://danieldydo-cyber.github.io/d7-dj/" },
+  { id:"dl", name:"Pobieranie", note:"APK i Windows", url:"https://danieldydo-cyber.github.io/d7-dj/download.html" }
+];
+const list = document.getElementById("list");
+const frame = document.getElementById("frame");
+const hello = document.getElementById("hello");
+const now = document.getElementById("now");
+const openA = document.getElementById("open");
+const closeB = document.getElementById("close");
+let current = null;
+
+function render() {
+  list.innerHTML = "";
+  APPS.forEach(a => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "app" + (current === a.id ? " on" : "");
+    b.dataset.id = a.id;
+    b.innerHTML = `<span class="st wait" data-st="${a.id}">…</span><b>${a.name}</b><small>${a.note}</small>`;
+    b.addEventListener("click", () => openApp(a));
+    list.appendChild(b);
+  });
+}
+function openApp(a) {
+  current = a.id;
+  hello.hidden = true;
+  frame.hidden = false;
+  frame.src = a.url;
+  now.textContent = a.name;
+  openA.hidden = false;
+  openA.href = a.url;
+  closeB.hidden = false;
+  render();
+  checkAll();
+}
+function closeApp() {
+  current = null;
+  frame.hidden = true;
+  frame.src = "about:blank";
+  hello.hidden = false;
+  now.textContent = "Wybierz aplikację";
+  openA.hidden = true;
+  closeB.hidden = true;
+  render();
+  checkAll();
+}
+closeB.addEventListener("click", closeApp);
+document.addEventListener("keydown", e => { if (e.key === "Escape" && current) closeApp(); });
+
+async function checkAll() {
+  await Promise.all(APPS.map(async a => {
+    const el = document.querySelector(`[data-st="${a.id}"]`);
+    if (!el) return;
+    try {
+      const r = await fetch(a.url, { method:"GET", cache:"no-store" });
+      el.textContent = r.ok ? "OK" : String(r.status);
+      el.className = "st " + (r.ok ? "ok" : "bad");
+    } catch (e) {
+      el.textContent = "—";
+      el.className = "st bad";
+    }
+  }));
+}
+render();
+checkAll();
+
+const c = document.getElementById("sky");
+const ctx = c.getContext("2d");
+let stars = [];
+function resize() {
+  c.width = innerWidth * devicePixelRatio;
+  c.height = innerHeight * devicePixelRatio;
+  stars = Array.from({ length: Math.min(180, Math.floor(innerWidth / 6)) }, () => ({
+    x: Math.random() * c.width, y: Math.random() * c.height,
+    r: Math.random() * 1.6 + 0.3, s: Math.random() * 0.25 + 0.05, p: Math.random() * 6.28
+  }));
+}
+function draw(t) {
+  ctx.clearRect(0, 0, c.width, c.height);
+  const g = ctx.createLinearGradient(0, 0, 0, c.height);
+  g.addColorStop(0, "#07091a");
+  g.addColorStop(1, "#05060d");
+  ctx.fillStyle = g;
+  ctx.fillRect(0, 0, c.width, c.height);
+  stars.forEach(st => {
+    st.y += st.s * devicePixelRatio;
+    if (st.y > c.height) st.y = 0;
+    const a = 0.45 + 0.55 * Math.abs(Math.sin(t / 900 + st.p));
+    ctx.beginPath();
+    ctx.fillStyle = `rgba(190,220,255,${a})`;
+    ctx.arc(st.x, st.y, st.r * devicePixelRatio, 0, 6.28);
+    ctx.fill();
+  });
+  requestAnimationFrame(draw);
+}
+addEventListener("resize", resize);
+resize();
+requestAnimationFrame(draw);
+</script>
+</body>
+</html>
