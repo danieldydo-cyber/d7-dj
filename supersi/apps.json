@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 10:25 CET",
+ "generated": "2026-12-09 10:21 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -237,7 +237,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/pro-dj.html",
    "title": "PRO DJ · D7 DJ · PRO8 Fluid",
    "cat": "Aplikacje DJ",
-   "http": 200
+   "http": 503
   },
   {
    "file": "pro8-tile.html",

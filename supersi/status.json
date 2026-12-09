@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 10:19 CET",
+ "generated": "2026-12-09 10:21 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,13 +28,15 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://170c7be9496fab.app.lhr.life",
+ "liveUrl": "https://director-proceedings-demographic-lowest.trycloudflare.com",
  "liveCandidates": [
   "https://nature-prices-judy-appearing.trycloudflare.com",
-  "https://170c7be9496fab.app.lhr.life"
+  "https://director-proceedings-demographic-lowest.trycloudflare.com"
  ],
  "liveSource": "sync-manifest",
- "pagesOk": 62,
+ "pagesOk": 61,
  "pagesTotal": 62,
- "broken": []
+ "broken": [
+  "https://danieldydo-cyber.github.io/d7-dj/pro-dj.html"
+ ]
 }
