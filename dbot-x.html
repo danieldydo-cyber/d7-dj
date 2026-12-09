@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>D Bot X · Agent autonomiczny</title>
+<style>
+  :root{color-scheme:dark}
+  body{margin:0;background:#07060c;color:#f1e3df;font:15px/1.45 system-ui,sans-serif}
+  header{padding:14px 16px;border-bottom:1px solid #ff4d00;background:linear-gradient(90deg,#2a0608,#12061a)}
+  h1{margin:0;font-size:20px}
+  main{max-width:980px;margin:auto;padding:14px}
+  .row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+  button,a.btn{background:#24100f;color:#f1e3df;border:1px solid #ff4d00;border-radius:8px;padding:8px 12px;cursor:pointer;font-weight:700;text-decoration:none}
+  button.on{border-color:#39ff88;color:#39ff88}
+  #log{background:#100c16;border:1px solid #3a2040;border-radius:10px;padding:10px;min-height:180px;white-space:pre-wrap}
+  #chat{display:flex;flex-direction:column;gap:6px;margin:10px 0}
+  .me{align-self:flex-end;background:#2a1030;padding:6px 10px;border-radius:10px;max-width:85%}
+  .bot{align-self:flex-start;background:#142018;padding:6px 10px;border-radius:10px;max-width:85%}
+  form{display:flex;gap:8px}
+  input{flex:1;background:#100c16;color:#f1e3df;border:1px solid #ff4d00;border-radius:8px;padding:8px}
+  .ok{color:#39ff88}.bad{color:#ff6b6b}
+  .agents{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
+  .agents div{border:1px solid #3a2040;border-radius:8px;padding:8px;background:#100c16}
+</style>
+</head>
+<body>
+<header>
+  <h1>🐲 D Bot X · agent autonomiczny</h1>
+  <div>Czat z mózgiem AI, 7 agentów, pętla statusu tylko wewnątrz aplikacji. Nic nie publikuje na zewnątrz.</div>
+</header>
+<main>
+  <div class="row">
+    <button id="auto" type="button">AUTO: wył.</button>
+    <button id="stop" type="button">STOP</button>
+    <a class="btn" href="./">← pierwsza strona</a>
+    <a class="btn" href="https://danieldydo-cyber.github.io/d7-dj/d.html">Bot D czat</a>
+  </div>
+  <div class="agents" id="agents"></div>
+  <h2>Status</h2>
+  <div id="status">sprawdzam…</div>
+  <h2>Dziennik autonomiczny</h2>
+  <div id="log"></div>
+  <h2>Czat</h2>
+  <div id="chat"></div>
+  <form id="f"><input id="q" autocomplete="off" placeholder="Napisz do D Bot X…"><button>Wyślij</button></form>
+</main>
+<script>
+const AGENTS=['D-Unit','Shorty G','Moon Dragon','Spida Bot','Afrikal SI','Vega 7','Sonic Wave'];
+const agents=document.getElementById('agents');
+AGENTS.forEach((n,i)=>{const d=document.createElement('div');d.textContent=(i+1)+' · '+n;agents.appendChild(d)});
+const logEl=document.getElementById('log');
+const statusEl=document.getElementById('status');
+function log(line){const t=new Date().toLocaleTimeString('pl-PL');logEl.textContent=(t+'  '+line+'\n'+logEl.textContent).slice(0,4000)}
+async function ping(path){
+  try{const r=await fetch(path,{cache:'no-store'});return r.status}catch(e){return 0}
+}
+async function cycle(){
+  const h=await ping('health');
+  const home=await ping('./');
+  const cc=await ping('cc/');
+  const ok=h===200||home===200;
+  statusEl.innerHTML='strona <b class="'+(home===200?'ok':'bad')+'">'+home+'</b> · health <b class="'+(h===200?'ok':'bad')+'">'+h+'</b> · command center <b class="'+(cc===200?'ok':'bad')+'">'+cc+'</b>';
+  const agent=AGENTS[Math.floor(Math.random()*AGENTS.length)];
+  log((ok?'OK':'UWAGA')+' · '+agent+' sprawdził status. Nic nie wysłano na zewnątrz.');
+}
+let timer=null;
+const autoBtn=document.getElementById('auto');
+function setAuto(on){
+  if(timer){clearInterval(timer);timer=null}
+  autoBtn.textContent=on?'AUTO: wł.':'AUTO: wył.';
+  autoBtn.classList.toggle('on',on);
+  if(on){log('AUTO start. Pętla co 20 s, tylko status.');cycle();timer=setInterval(cycle,20000)}
+  else log('AUTO stop.');
+}
+autoBtn.onclick=()=>setAuto(!timer);
+document.getElementById('stop').onclick=()=>setAuto(false);
+cycle();
+
+const chat=document.getElementById('chat');
+const hist=[];
+function bubble(cls,text){const d=document.createElement('div');d.className=cls;d.textContent=text;chat.appendChild(d);d.scrollIntoView({block:'nearest'})}
+async function brain(text){
+  const system='Jesteś D Bot X, autonomiczny agent DJ DaX / D7 DJ. Odpowiadaj krótko po polsku, styl techno. Nie obiecuj publikacji na social media.';
+  try{
+    const r=await fetch('/api/brain',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text,system,history:hist.slice(-6)})});
+    const j=await r.json();
+    if(j.reply) return j.reply;
+  }catch(e){}
+  try{
+    const r=await fetch('https://text.pollinations.ai/openai',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({model:'openai',messages:[{role:'system',content:system},{role:'user',content:text}]})});
+    const j=await r.json();
+    return j.choices[0].message.content;
+  }catch(e){return 'Brak połączenia z mózgiem AI.'}
+}
+document.getElementById('f').onsubmit=async(e)=>{
+  e.preventDefault();
+  const q=document.getElementById('q');
+  const text=q.value.trim(); if(!text) return;
+  q.value='';
+  bubble('me',text); hist.push({role:'user',content:text});
+  const reply=await brain(text);
+  bubble('bot',reply); hist.push({role:'assistant',content:reply});
+};
+</script>
+</body>
+</html>
