@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cosmos Bandit D7 Studio DJ</title>
+<meta name="description" content="Cosmos Bandit D7 Studio DJ v2.3 — Pro 3D visuals, real club grooves, Real DJ Club Set Special Magic, 77 generatorów, 77 stylów, REC. Synteza WebAudio, bez cudzych sampli.">
+<meta name="theme-color" content="#050010">
+<link rel="icon" href="/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/icons/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="holo7.css">
+</head>
+<body>
+<div class="scan" aria-hidden="true"></div>
+<header class="top">
+  <div class="logo" title="Cosmos Bandit D7 Studio DJ">
+    <span class="mark" aria-hidden="true"></span>
+    <div class="brand"><b>COSMOS BANDIT</b><small>D7 Studio DJ · S D7 · v2.3 Club Set Magic</small></div>
+  </div>
+  <button id="play" class="play">▶ GRAJ</button>
+  <label class="bpm">BPM <input id="bpm" type="range" min="60" max="200" value="124"><input id="bpmn" type="number" min="60" max="200" value="124"></label>
+  <label class="bpm groove">Swing <input id="swing" type="range" min="0" max="127" value="4"><b id="swingn">4</b></label>
+  <label class="bpm groove">Groove <input id="groove" type="range" min="0" max="127" value="48"><b id="grooven">48</b></label>
+  <span class="chip" id="preset">Minimal · Deep</span>
+  <span class="chip" id="pos">takt – · krok –</span>
+  <button id="auto" class="chip" title="7 agentów na zmianę — silnik regułowy, nie model AI">AUTO</button>
+  <button id="rec" class="chip" title="Nagraj set: wideo (płótno+audio) WebM + audio WAV">● REC</button>
+  <button id="fullmagic" class="masterpiece" type="button" title="AUTO + VIS AUTO + DragonMoon set + automatyka FX">✨ FULL MAGIC</button>
+  <label class="magiclab" title="Jedno pokrętło: filtr, wysyłka FX, reverb, intensywność wizuali, energia agentów">MAGIC
+    <input id="magic" type="range" min="0" max="127" value="64">
+    <b id="magicn">64</b>
+  </label>
+  <button id="multitoolbtn" class="chip" type="button" title="Pro Multitool D">🧰 Multitool D</button>
+  <span class="chip" id="midichip">🎹 MIDI…</span>
+  <a class="chip" href="/studio7/">← Studio 7</a>
+</header>
+
+<div class="vizbox" id="vizbox">
+  <canvas id="gfx"></canvas>
+  <div class="viztop">
+    <span class="clubchip" id="clubchip" hidden>CLUB SET off</span>
+    <span class="scenelabel" id="scenelabel" hidden></span>
+  </div>
+  <div class="vizui">
+    <button id="fs">⛶ Pełny ekran</button>
+    <button id="visauto" class="chip" title="Auto-zmiana generatora wizualnego co N taktów (7-core)">VIS AUTO</button>
+    <span class="chip" id="genname">Planet Holo · Core</span>
+    <span class="chip" id="agentst">AUTO off</span>
+    <span id="hybline"></span>
+  </div>
+</div>
+
+<main>
+<section class="card">
+  <h2>🌈 77 generatorów wizualnych <small>11 rodzin × 7 wariantów · WebGL (proceduralnie, bez filmów SpaceX). AUTO: rotacja 7-core — każdy agent ma swoje 11 generatorów (jeden wariant każdej rodziny)</small></h2>
+  <div class="famtab" id="famtab"></div>
+  <div id="vispick" class="vispick"></div>
+  <div class="visctrl" id="visctrl">
+    <label class="knob">Glow / Bloom <input id="visglow" type="range" min="0" max="127" value="83"><span id="visglown">83</span></label>
+    <label class="knob">Speed <input id="visspeed" type="range" min="20" max="200" value="100"><span id="visspeedn">100</span></label>
+    <label class="knob">Orbit 3D <input id="visorbitspd" type="range" min="0" max="127" value="48"><span id="visorbitspdn">48</span></label>
+    <button id="vissym" class="chip" type="button">Symetria</button>
+    <button id="visflash" class="chip on" type="button">Beat Flash</button>
+    <button id="visorbit" class="chip on" type="button">3D Camera Orbit</button>
+    <button id="vislock" class="chip" type="button">Lock Visual</button>
+    <button id="visrand" class="chip" type="button">🎲 Random Visual</button>
+    <div class="palrow" id="palettes"></div>
+  </div>
+  <div class="rowx">
+    <label>Zmiana vis co <input id="visevery" type="number" min="1" max="32" value="1"> taktów</label>
+  </div>
+</section>
+
+<section class="card">
+  <h2>🚀 Kosmos Magic Scenes <small>jeden klik: rodzina wizuala + paleta + preset Kosmos/Launch + FX. Dźwięki i obraz proceduralne, nie materiały SpaceX</small></h2>
+  <div id="scenes" class="scenes"></div>
+  <div class="rowx knobs">
+    <label class="knob">Pitch Kosmos <input id="kospitch" type="range" min="50" max="200" value="100"><span id="kospitchn">100%</span></label>
+    <label class="knob">Filtr Kosmos <input id="kosfilt" type="range" min="0" max="127" value="100"><span id="kosfiltn">100</span></label>
+  </div>
+</section>
+
+<section class="card">
+  <h2>🐲 7 agentów <small>silnik regułowy z własnym gustem i kolorem — to nie jest model AI. AUTO: zmiana co N taktów + mutacja wzoru + tint hologramu</small></h2>
+  <div id="agents" class="agents"></div>
+  <div class="rowx">
+    <label>Ewoluuj co <input id="every" type="number" min="1" max="32" value="8"> taktów</label>
+    <label class="chip"><input type="checkbox" id="follow" checked> Agenci zmieniają styl</label>
+    <button id="evolve" type="button">🧬 Mutuj teraz</button>
+  </div>
+</section>
+
+<section class="card">
+  <h2>🎼 77 stylów pętli <small>11 gatunków × 7 wariantów — szablony wzorów, nie sample</small></h2>
+  <div class="genrebar" id="genrebar"></div>
+  <div id="styles77" class="styles"></div>
+</section>
+
+<section class="card">
+  <h2>🔁 20 pętli · mikser 20 suwaków · crossfader <small>Pad = włącz/wyłącz pętlę. Suwak = poziom. A = pętle 1–10, B = 11–20. Crossfader miesza grupy (equal-power)</small></h2>
+  <div id="loops" class="loops"></div>
+  <div class="xfade">
+    <b>A 1–10</b>
+    <input id="xfade" type="range" min="0" max="127" value="64" title="Crossfader A/B">
+    <b>B 11–20</b>
+    <span class="chip" id="xfv">64</span>
+  </div>
+  <div id="loopfaders" class="mixer"></div>
+</section>
+
+<section class="card">
+  <h2>🎛 Color FX + Beat FX <small>własna implementacja, nazwy ogólne, podziały zsynchronizowane z BPM. Filtr + rezonans zawsze pod ręką</small></h2>
+  <div class="pioneer">
+    <div>
+      <h3 style="margin:0 0 6px;font-size:13px">Color FX</h3>
+      <div class="fxrow" id="colorfx"></div>
+      <label class="knob">Ilość Color <input id="coloramt" type="range" min="0" max="127" value="0"><span id="coloramtn">0</span></label>
+    </div>
+    <div>
+      <h3 style="margin:0 0 6px;font-size:13px">Beat FX</h3>
+      <div class="fxrow" id="beatfx"></div>
+      <label class="knob">Ilość Beat <input id="beatamt" type="range" min="0" max="127" value="0"><span id="beatamtn">0</span></label>
+      <div class="rowx divs">Podział
+        <span id="beatdivs"></span>
+      </div>
+    </div>
+  </div>
+  <div class="knobs">
+    <label class="knob">Filtr <input id="knobcut" type="range" min="0" max="127" value="100"><span id="knobcutn">100</span></label>
+    <label class="knob">Rezonans <input id="knobres" type="range" min="0" max="127" value="30"><span id="knobresn">30</span></label>
+  </div>
+</section>
+
+<section class="card clubcard" id="clubcard">
+  <h2>🪩 Real DJ Club Set · Special Magic <small>pełny evolving set klubowy — silnik regułowy, nie model AI. Fazy: Warm-Up → Groove → Tension/Build → Main Drop → Peak → Breakdown → Mega Drop 2 → Outro</small></h2>
+  <div class="rowx clubbtns">
+    <button id="clubgo" class="masterpiece" type="button">🪩 Odpal Club Set</button>
+    <button id="clubnext" type="button">⏭ NEXT PHASE</button>
+    <button id="clubdrop" class="dropnow" type="button">💥 DROP NOW!</button>
+    <button id="clubstop" type="button">■ Stop set</button>
+    <span class="chip" id="clubst">CLUB SET off</span>
+    <span class="chip" id="clubbars">takt – / –</span>
+  </div>
+  <div id="clubphases" class="clubphases"></div>
+</section>
+
+<section class="card">
+  <h2>🐲 DragonMoon Minimal Set <small>automatyczna 7-częściowa aranżacja (intro → build → drop → break → peak → breakdown → outro), po 8 taktów</small></h2>
+  <div class="rowx">
+    <button id="setgo" class="masterpiece" type="button">🚀 Masterpiece · odpal set</button>
+    <button id="setstop" type="button">■ Stop set</button>
+    <span class="chip" id="setst">SET off</span>
+  </div>
+  <div id="setparts" class="setparts"></div>
+</section>
+
+<section class="card">
+  <h2>🎚 20 torów · 16 kroków <small>klik w krok: off → on → accent. M = mute, S = solo. Nazwa toru = podgląd dźwięku</small></h2>
+  <div id="tracks" class="tracks"></div>
+</section>
+
+<details class="card">
+  <summary>🎛 29 suwaków studyjnych <small>20 poziomów + master + 8 FX łańcucha (filtr, rezonans, delay, reverb, disto, bitcrush, flanger, pump)</small></summary>
+  <div id="faders" class="mixer" style="margin-top:10px"></div>
+</details>
+
+<section class="card">
+  <h2>★ Częstotliwości gwiazd</h2>
+  <p id="formtitle" class="note"></p>
+  <pre id="formula"></pre>
+  <label>Aktywna gwiazda (albo cykl w krokach, jeśli zostawisz jedną — gra jej ton)
+    <select id="starsel"></select>
+  </label>
+  <table class="stars">
+    <thead><tr><th>Gwiazda</th><th>Teff (K)</th><th>V</th><th>f (Hz)</th><th>harm</th></tr></thead>
+    <tbody id="starrows"></tbody>
+  </table>
+  <p id="moonf" class="note"></p>
+</section>
+
+<section class="card">
+  <h2>🎹 MIDI <small>opcjonalnie — zegar OUT i nuty, bez błędu gdy brak urządzenia</small></h2>
+  <p id="midist" class="note">Sprawdzam WebMIDI…</p>
+  <div class="rowx">
+    <label>Zegar MIDI OUT → <select id="clkout"><option value="">Wył.</option></select></label>
+    <label class="chip"><input type="checkbox" id="notesout"> Nuty OUT (tor → kanał, do MC-707)</label>
+  </div>
+</section>
+
+<aside id="multitool" class="multitool" hidden>
+  <header class="mthead"><h2>🧰 Pro Multitool D</h2><button id="mtclose" type="button" aria-label="Zamknij">✕</button></header>
+  <div class="mtgrid">
+    <section>
+      <h3>Tap Tempo</h3>
+      <button id="tapbpm" class="masterpiece" type="button">TAP</button>
+      <span class="chip" id="tapst">dotknij 4×</span>
+    </section>
+    <section>
+      <h3>BPM → ms (delay / reverb)</h3>
+      <table class="times" id="bpmms">
+        <thead><tr><th>Podział</th><th>prosty</th><th>dotted</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+    <section>
+      <h3>Tonacja / skala + akord</h3>
+      <div class="rowx">
+        <label>Tonica <select id="keyroot"></select></label>
+        <label>Skala <select id="keyscale"></select></label>
+      </div>
+      <div class="rowx" id="chords"></div>
+      <p class="note" id="keynotes"></p>
+    </section>
+    <section>
+      <h3>Preset studia</h3>
+      <div class="rowx">
+        <select id="slot"></select>
+        <button id="slotsave" type="button">Zapisz slot</button>
+        <button id="slotload" type="button">Wczytaj</button>
+        <button id="slotexport" type="button">Export JSON</button>
+        <label class="chip">Import <input id="slotimport" type="file" accept="application/json,.json"></label>
+      </div>
+    </section>
+    <section>
+      <h3>Szybkie linki</h3>
+      <div class="rowx">
+        <a class="chip" href="/studio7/">Studio 7</a>
+        <a class="chip" href="/remixlive.html">Remixlive</a>
+        <a class="chip" href="/mk3.html">MK3</a>
+      </div>
+    </section>
+  </div>
+</aside>
+
+<section class="card" id="repairpanel">
+  <h2>🛠 Naprawy <small>auto-test AudioContext, WebGL i analysera — wznawia / odtwarza, gdy coś padnie</small></h2>
+  <div class="rowx">
+    <span class="chip" id="repairst">…</span>
+    <button id="repairnow" type="button">Sprawdź teraz</button>
+  </div>
+  <ul id="repairlog"></ul>
+</section>
+
+<section class="card note">
+  <h2>ℹ Uczciwie</h2>
+  <p>Cosmos Bandit D7 Studio DJ. Wszystkie dźwięki są syntezowane w przeglądarce (Web Audio). Brak sampli z YouTube, SpaceX, NASA, Rolanda, Pioneera czy filmu. „E.T. call home” to oryginalny 5-tonowy motyw z portamento (nie cytat z ścieżki filmowej). Częstotliwości gwiazd i Moon/DragonMoon to jawne mapowanie liczb katalogowych / długości miesiąca na zakres słyszalny — nie nagrania z kosmosu. 77 generatorów wizualnych to 11 rodzin shaderów WebGL × 7 wariantów parametrów, rysowane na żywo (nie filmy startów). Color FX i Beat FX to własna implementacja o ogólnych nazwach, nie kopia oprogramowania Pioneera. 7 agentów = reguły (styl, gęstość, ulubione tory, kolor) + mutacja wzoru co N taktów — to nie jest model AI. REC zapisuje płótno + audio do WebM (canvas.captureStream) oraz osobny WAV z tapu PCM (za limiterem). Pokrętło MAGIC steruje filtrem, wysyłką FX, reverbem, intensywnością wizuali i energią agentów. FULL MAGIC = AUTO + VIS AUTO + set DragonMoon + automatyka FX. Master ma kompresor, miękkie obcinanie i limiter (ochrona przed 0 dBFS). PWA: można zainstalować, service worker w zakresie /holo7/ (tryb offline sieciowy-najpierw). Paczka Kosmos/Launch (w tym Raptor, telemetria, reentry, lander, pulsar chord) pochodzi z <code>js/kosmos-sounds.js</code> — synteza, nie nagrania SpaceX. Wizualizacje v2.2: raymarch 3D (orbital deck, pierścienie, plume, warp), crossfade między generatorami, palety, Glow/Orbit/Symetria. Sceny Kosmos Magic łączą obraz, paletę, preset dźwięku i FX. Pro Multitool D: tap tempo, kalkulator ms, skale/akordy, snapshoty presetów. v2.3: Real DJ Club Set Special Magic (8 faz, NEXT PHASE, DROP NOW!), groove z akcentami prędkości, ghost snare, rolling bass w tonacji, fill co 4/8 taktów i riser przed dropem, ciaśniejszy kick/bas i sidechain, poprawiony layout mobile (etykieta sceny w ramce wizuala, bez nachodzenia na kafelki).</p>
+  <p><a href="/">← D7 DJ</a> · <a href="/studio7/">Studio 7</a> · <a href="/remixlive.html">Remixlive X</a> · <a href="/dunit/">D Unit hub</a> · <a href="/superapp.html">Super App</a></p>
+</section>
+</main>
+<div id="toast" class="toast"></div>
+<script src="js/kosmos-sounds.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

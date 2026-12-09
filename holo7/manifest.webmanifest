@@ -1,0 +1,16 @@
+{
+  "name": "Cosmos Bandit D7 Studio DJ",
+  "short_name": "Cosmos Bandit",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#050010",
+  "theme_color": "#050010",
+  "lang": "pl",
+  "description": "Cosmos Bandit D7 Studio DJ v2.3 — 77 wizuali 3D, 77 stylów, Sceny Kosmos Magic, Pro Multitool D, REC, MAGIC. Synteza WebAudio, bez cudzych sampli.",
+  "icons": [
+    {"src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}

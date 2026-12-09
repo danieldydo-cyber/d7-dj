@@ -1,0 +1,72 @@
+<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Super Studio AI SI DJ 7 · Super G Magic Sound Engine</title>
+<meta name="description" content="Super Studio 7 — przeglądarkowe studio minimal techno: WebMIDI z auto-mapą Novation Circuit Rhythm, 32 decki pętli, syntezator Jupiter x7 (inspirowany), 7 generatorów, 7 trybów GFX. D7 DJ · DJ DaX.">
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0a0010"><link rel="icon" href="/icons/icon-192.png"><link rel="apple-touch-icon" href="/icons/icon-180.png">
+<link rel="stylesheet" href="studio7.css"></head><body>
+<header class="top">
+  <div class="brand"><b>SUPER STUDIO 7</b><small>AI SI DJ 7 · Super G Magic Sound Engine · v1.0</small></div>
+  <button id="play" class="play">▶ GRAJ</button>
+  <label class="bpm">BPM <input id="bpm" type="range" min="79" max="140" value="124"><input id="bpmn" type="number" min="79" max="140" value="124"></label>
+  <span class="chip" id="preset">HMTechni Minimal</span><span class="chip" id="pos">takt – · krok –</span>
+  <label class="chip"><input type="checkbox" id="genall" checked> GEN</label>
+  <button id="magicall">✨ Magia ×7</button>
+  <button id="koson" class="chip" title="Kosmos + Hybrid Magic">🪐 Kosmos</button>
+  <a href="/holo7/" class="chip" id="hololink" title="Cosmos Bandit D7 Studio DJ">🐲 Cosmos Bandit</a>
+  <span class="chip" id="midichip">🎹 MIDI…</span>
+  <div class="io"><button id="exp">⬇ Eksport JSON</button><button id="impb">⬆ Import</button><input id="imp" type="file" accept=".json,application/json" hidden><button id="reset" title="Czysty preset">↺</button><small id="saved"></small></div>
+</header>
+<section class="gfxw"><canvas id="gfx"></canvas><div class="gfxm" id="gfxm"></div>
+</section>
+<main>
+<section class="card"><h2>🎚 8 torów · Circuit Rhythm map <small>kanał MIDI 1-8 = tor 1-8 · CC21-32 · klawisze 1-8 = pady</small></h2>
+  <div class="rowx"><span>Master</span><input type="range" min="0" max="127" data-key="master"> <span>Dub delay feedback</span><input type="range" min="0" max="127" data-key="fx.fb"> <span>Swing</span><input type="range" min="0" max="127" data-key="swing"> <small id="audiost">audio: start po kliknięciu GRAJ / pada</small></div>
+  <div id="tracks" class="tracks"></div></section>
+<section class="card"><h2>🔁 32 Deck Loop Magic <small>4 banki × 8 · start/stop kwantyzowany do taktu · nagrywanie z padów/syntezatora/MIDI</small></h2>
+  <div id="banks" class="banks"></div><div id="deckgrid" class="deckgrid"></div><div id="deckinfo" class="deckinfo"></div></section>
+<section class="card"><h2>🪐 Jupiter x7 <small>polisynteza WebAudio inspirowana Jupiterem — to nie jest emulacja Rolanda · tor 8 · MIDI ch8-16 · klawiatura Z-M</small></h2>
+  <div class="rowx"><select id="jupp"></select> Oktawa <button id="octd">−</button><b id="octv">0</b><button id="octu">+</button></div>
+  <div id="keys" class="keys"></div><div id="jupk" class="knobs wide"></div></section>
+
+<section class="card kosmos-card" id="kosmos">
+  <h2>🪐 Kosmos · Grok Engine <small>oryginalne dźwięki przestrzeni (WebAudio) — nie z YouTube</small></h2>
+  <div class="kos-hero">
+    <button id="kosrun" class="kos-cta">🪐 Włącz Kosmos</button>
+    <label>Paczka <select id="kospack"><option value="kosmos">Kosmos</option><option value="launch">Launch</option></select></label>
+    <label>Preset <select id="kospreset"></select></label>
+    <label class="sl kos-sl"><span>Poziom</span><input id="koslvl" type="range" min="0" max="100" value="50"><b id="koslvlv">50</b></label>
+    <span class="chip" id="kosst">wyłączony</span>
+  </div>
+  <div id="koslayers" class="kos-layers"></div>
+  <p class="note">Warstwy Kosmos: drone, pulsar, wiatr gwiazd, sygnał, sweep, czarna dziura. Paczka Launch (proceduralna, inspirowana startem): countdown, zapłon, ryk silnika, separacja, huk, wiatr marsjański, radio — to nie są nagrania SpaceX (ich media nie są domeną publiczną) ani pliki z YouTube. Tryb rytmiczny idzie z BPM studia (1/4, 1/8, 1/16 albo raz na takt). Kliknij warstwę, żeby ją odpalić ręcznie.</p>
+
+  <div class="hybrid">
+    <h2>🧠 Grok Engine · Hybrid Magic <small>silnik regułowy — to nie jest model AI</small></h2>
+    <div class="hyb-row">
+      <button id="hybauto" class="kos-cta hyb">AUTO</button>
+      <label>Styl <select id="hybstyle">
+        <option value="techno">techno</option>
+        <option value="minimal">minimal</option>
+        <option value="trance">trance</option>
+        <option value="hip-hop">hip-hop</option>
+      </select></label>
+      <label class="sl kos-sl"><span>Energia</span><input id="hybenergy" type="range" min="0" max="127" value="64"><b id="hybenergyv">64</b></label>
+      <label>Ewoluuj co <input id="hybevery" type="number" min="1" max="32" value="8"> taktów</label>
+      <label class="chip"><input type="checkbox" id="hybsync" checked> BPM stylu</label>
+      <button id="hybevolve" class="mini">🧬 Ewoluuj teraz</button>
+    </div>
+    <p class="note" id="hybst">wyłączony · AUTO układa bębny/bas + warstwy Kosmos według stylu i energii, potem mutuje wzory co N taktów (zsynchronizowane z zegarem studia).</p>
+    <p class="hyb-line" id="hybline"></p>
+  </div>
+</section>
+<section class="card"><h2>🎛 MIDI · Novation Circuit Rhythm <small>WebMIDI: Chrome/Edge (PC/Mac/Android)</small></h2>
+  <p id="midist" class="midist">Sprawdzam WebMIDI…</p>
+  <div class="rowx">Wejścia: <span id="midiins">—</span></div>
+  <div class="rowx"><label><input type="checkbox" id="clkin" checked> Zegar MIDI IN (Start/Stop + BPM z urządzenia)</label> <label>Zegar MIDI OUT → <select id="clkout"><option value="">Wył.</option></select></label></div>
+  <div class="rowx"><button id="learn">🎯 MIDI Learn</button> <span id="learnst"></span></div><div id="learned"></div>
+  <table id="ccmap" class="ccmap"></table>
+  <p class="note">Kanały 1-8: nuty grają tory 1-8 (tory 4-6 i 8 są melodyczne — wysokość nuty zmienia ton). Kanały 9-16 grają Jupiter x7. CC29-32 to mikser <b>per tor</b> (poziom, pan, reverb, delay), zgodnie z konfiguracją SuperStudio_DJ7_config.json z Dysku. Inne CC: MIDI Learn.</p>
+  <pre id="midilog" class="log"></pre></section>
+<section class="card note"><h2>ℹ Uczciwie</h2><p>Wszystkie dźwięki są syntezowane w przeglądarce (Web Audio) — brak sampli z TikToka/YouTube/Roland/Novation. Kosmos to oryginalny generator przestrzeni, nie nagrania z internetu. Paczka Launch jest syntezowana (inspiracja startem rakiety) — bez plików SpaceX i bez audio NASA w tej wersji. Hybrid Magic to zestaw reguł (gęstość, wariacja, seed), nie model AI. „7 core” = 7 trybów/generatorów, nie rdzenie procesora. „AI SI” = generatywne wzory z ziarnem losowym (seed), nie model AI. Stan zapisuje się lokalnie (localStorage) — eksportuj JSON, żeby przenieść.</p>
+<p><a href="/">← D7 DJ</a> · <a href="/dunit/">D Unit hub</a> · <a href="/mk3.html">MK3 Pads</a> · <a href="/remixlive.html">Remixlive X</a> · <a href="/holo7/">Cosmos Bandit D7 Studio DJ</a></p></section>
+</main><div id="toast" class="toast"></div>
+<script src="/js/kosmos-sounds.js"></script><script type="module" src="js/app.js"></script></body></html>

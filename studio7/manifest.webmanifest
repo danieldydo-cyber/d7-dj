@@ -1,0 +1,3 @@
+{"name":"Super Studio AI SI DJ 7 · Super G Magic Sound Engine","short_name":"Studio 7","start_url":"./","scope":"./","display":"standalone","orientation":"any","background_color":"#07000d","theme_color":"#0a0010","lang":"pl",
+"description":"Minimal techno studio w przeglądarce: WebMIDI Circuit Rhythm, 32 decki, Jupiter x7, 7 generatorów, 7 GFX.",
+"icons":[{"src":"/icons/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"/icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
