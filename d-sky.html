@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>D SKY · główny program</title>
+<style>
+  :root{color-scheme:dark}
+  body{margin:0;background:#03040c;color:#e8ecff;font:15px/1.45 system-ui,sans-serif}
+  #stars{position:fixed;inset:0;z-index:-1}
+  header{padding:16px;border-bottom:1px solid #5b6cff;background:linear-gradient(90deg,#0a0f3a,#1a0640)}
+  h1{margin:0;font-size:24px;letter-spacing:1px}
+  main{max-width:1040px;margin:auto;padding:14px}
+  .row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+  button,a.btn{background:#0e1230;color:#e8ecff;border:1px solid #5b6cff;border-radius:8px;padding:8px 12px;cursor:pointer;font-weight:700;text-decoration:none}
+  button.on{border-color:#39ff88;color:#39ff88}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+  .card{display:block;border:1px solid #2a3270;border-radius:12px;padding:12px;background:#0a0d24cc;color:#e8ecff;text-decoration:none}
+  .card b{display:block;font-size:16px;margin-bottom:4px}
+  .card small{color:#9aa3d8}
+  .st{float:right;font-weight:700}
+  .ok{color:#39ff88}.bad{color:#ff6b6b}.wait{color:#ffd166}
+  #log{background:#07091a;border:1px solid #2a3270;border-radius:10px;padding:10px;min-height:120px;white-space:pre-wrap;font-size:13px}
+  .agents{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}
+  .agents div{border:1px solid #2a3270;border-radius:8px;padding:8px;background:#07091a}
+  #chat{display:flex;flex-direction:column;gap:6px;margin:10px 0}
+  .me{align-self:flex-end;background:#1c1a4a;padding:6px 10px;border-radius:10px;max-width:85%}
+  .bot{align-self:flex-start;background:#0f2a24;padding:6px 10px;border-radius:10px;max-width:85%}
+  form{display:flex;gap:8px}
+  input{flex:1;background:#07091a;color:#e8ecff;border:1px solid #5b6cff;border-radius:8px;padding:8px}
+  .sup{border:1px solid #ff4d00;border-radius:12px;padding:12px;background:#1a0a08cc;margin-top:14px}
+</style>
+</head>
+<body>
+<canvas id="stars"></canvas>
+<header>
+  <h1>🌌 D SKY · główny program</h1>
+  <div>Centrum wszystkich botów i aplikacji D7. Status modułów, 7 agentów, czat z mózgiem AI. Nic nie publikuje na zewnątrz.</div>
+</header>
+<main>
+  <div class="row">
+    <button id="scan" type="button">Sprawdź moduły</button>
+    <button id="auto" type="button">AUTO: wył.</button>
+    <a class="btn" href="./">← pierwsza strona</a>
+    <a class="btn" href="dbot-x.html">🐲 D Bot X</a>
+    <a class="btn" href="https://danieldydo-cyber.github.io/super-g-dragonmoon/go.html">Stały link go.html</a>
+  </div>
+  <h2>Moduły <span id="sum" class="wait"></span></h2>
+  <div class="grid" id="mods"></div>
+  <h2>7 agentów D SKY</h2>
+  <div class="agents" id="agents"></div>
+  <h2>Dziennik</h2>
+  <div id="log"></div>
+  <h2>Czat z mózgiem D SKY</h2>
+  <div id="chat"></div>
+  <form id="f"><input id="q" autocomplete="off" placeholder="Napisz do D SKY…"><button>Wyślij</button></form>
+  <div class="sup">
+    <b>🎁 PREZENT 200 PLN · Wsparcie D7 DJ</b><br>
+    BLIK 730 377 357 · Daniel Dydo<br>
+    Nest Bank PL45 1870 1045 2083 1058 7576 0001<br>
+    Kod D7-ZWW3 · „Niech bas zawsze trzyma rytm!” · DJ DaX · D7 DJ Kraków
+  </div>
+</main>
+<script>
+const P='https://danieldydo-cyber.github.io/';
+const MODS=[
+ ['D7 DJ · SuperApp',P+'d7-dj/superapp.html'],
+ ['DD DJ 3.0.2',P+'d7-dj/dd-dj/'],
+ ['Holo7 · Cosmos Bandit',P+'d7-dj/holo7/'],
+ ['Studio 7 · Circuit Rhythm',P+'d7-dj/studio7/'],
+ ['D Bot X',P+'d7-dj/dbot-x.html'],
+ ['Bot D czat',P+'d7-dj/d.html'],
+ ['Boty D7',P+'d7-dj/bots.html'],
+ ['Auto-Fix',P+'d7-dj/autofix.html'],
+ ['G-GHOST',P+'d7-dj/g-ghost/'],
+ ['Music Gen',P+'d7-dj/music-gen.html'],
+ ['D7 Music AI PRO',P+'d7-music-ai-pro/'],
+ ['DragonMoon · Super G',P+'super-g-dragonmoon/'],
+ ['Sklep D7',P+'d7-dj/shop.html'],
+ ['APK D7 All Bots','https://github.com/danieldydo-cyber/super-g-dragonmoon/releases/latest/download/D7-All-Bots.apk']
+];
+const AGENTS=['Sky Core','Orbit D','Nova Link','Cosmos Beat','Star Sync','Nebula Fix','Galaxy Chat'];
+const mods=document.getElementById('mods');
+MODS.forEach(([n,u],i)=>{const a=document.createElement('a');a.className='card';a.href=u;a.target='_blank';a.rel='noopener';
+ a.innerHTML='<span class="st wait" id="s'+i+'">…</span><b>'+n+'</b><small>'+u.replace('https://','')+'</small>';mods.appendChild(a)});
+AGENTS.forEach((n,i)=>{const d=document.createElement('div');d.textContent=(i+1)+' · '+n;document.getElementById('agents').appendChild(d)});
+const logEl=document.getElementById('log');
+function log(l){logEl.textContent=new Date().toLocaleTimeString('pl-PL')+'  '+l+'\n'+logEl.textContent.slice(0,3000)}
+async function check(u){
+ try{const r=await fetch(u,{method:'GET',cache:'no-store'});return r.status}catch(e){
+  try{await fetch(u,{mode:'no-cors',cache:'no-store'});return -1}catch(_){return 0}}
+}
+let busy=false;
+async function scan(){
+ if(busy)return;busy=true;let ok=0;
+ await Promise.all(MODS.map(async([n,u],i)=>{
+  const s=await check(u);const el=document.getElementById('s'+i);
+  if(s===200||s===-1){ok++;el.textContent=s===200?'● 200':'● ok';el.className='st ok'}
+  else{el.textContent='● '+(s||'brak');el.className='st bad';log(n+' nie odpowiada ('+(s||'brak')+')')}
+ }));
+ const sum=document.getElementById('sum');sum.textContent=ok+'/'+MODS.length+' działa';sum.className=ok===MODS.length?'ok':'wait';
+ log('Skan: '+ok+'/'+MODS.length+' modułów działa');busy=false;
+}
+document.getElementById('scan').onclick=scan;
+let timer=null;const autoBtn=document.getElementById('auto');
+autoBtn.onclick=()=>{if(timer){clearInterval(timer);timer=null;autoBtn.textContent='AUTO: wył.';autoBtn.classList.remove('on');log('AUTO wyłączone')}
+ else{timer=setInterval(scan,30000);autoBtn.textContent='AUTO: wł.';autoBtn.classList.add('on');log('AUTO włączone, skan co 30 s');scan()}};
+scan();
+// stars
+const c=document.getElementById('stars'),x=c.getContext('2d');let S=[];
+function rs(){c.width=innerWidth;c.height=innerHeight;S=Array.from({length:180},()=>[Math.random()*c.width,Math.random()*c.height,Math.random()*1.6+.3,Math.random()])}
+addEventListener('resize',rs);rs();
+(function draw(t){x.fillStyle='#03040c';x.fillRect(0,0,c.width,c.height);for(const s of S){x.globalAlpha=.4+.6*Math.abs(Math.sin(t/900+s[3]*6));x.fillStyle='#cfd6ff';x.beginPath();x.arc(s[0],s[1],s[2],0,7);x.fill()}x.globalAlpha=1;requestAnimationFrame(draw)})(0);
+// chat
+const hist=[];const chat=document.getElementById('chat');
+function bubble(cls,t){const d=document.createElement('div');d.className=cls;d.textContent=t;chat.appendChild(d);d.scrollIntoView({block:'nearest'})}
+const SYS='Jesteś D SKY, główny program botów Daniela Dydo / DJ DaX z Krakowa. Odpowiadasz krótko, po polsku, w stylu techno.';
+async function ask(text){
+ const body={text,system:SYS,history:hist.slice(-8)};
+ try{const r=await fetch('/api/brain',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+  if(r.ok){const j=await r.json();if(j.reply)return j.reply}}catch(e){}
+ const r=await fetch('https://text.pollinations.ai/openai',{method:'POST',headers:{'Content-Type':'application/json'},
+  body:JSON.stringify({model:'openai',messages:[{role:'system',content:SYS},...hist.slice(-8),{role:'user',content:text}]})});
+ const j=await r.json();return j.choices?.[0]?.message?.content||'Brak odpowiedzi mózgu.'}
+document.getElementById('f').onsubmit=async e=>{e.preventDefault();const q=document.getElementById('q');const t=q.value.trim();if(!t)return;q.value='';
+ bubble('me',t);hist.push({role:'user',content:t});
+ try{const a=await ask(t);bubble('bot',a);hist.push({role:'assistant',content:a})}catch(err){bubble('bot','Mózg teraz nie odpowiada.')}};
+</script>
+</body>
+</html>
