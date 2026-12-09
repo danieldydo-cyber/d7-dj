@@ -1,39 +1,12 @@
 {
- "generated": "2026-12-09 01:00 CET",
- "bots": {
-  "count": 22,
-  "online": [
-   "supergrok",
-   "d",
-   "superbotd",
-   "autofix",
-   "dragon",
-   "77",
-   "dargonmoon",
-   "supercharger",
-   "superd",
-   "megabot",
-   "superg",
-   "mrdfluid",
-   "botpamiec",
-   "botd",
-   "supergrok-web",
-   "djmix",
-   "radiokali",
-   "visualizer",
-   "builderweb",
-   "builderapk",
-   "builderpromo",
-   "paysupport"
-  ]
- },
+ "generated": "2026-12-09 01:24 CET",
+ "bots": null,
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://does-felt-ceremony-adam.trycloudflare.com",
+ "liveUrl": null,
  "liveCandidates": [
-  "https://411559eea30f3b.app.lhr.life",
-  "https://does-felt-ceremony-adam.trycloudflare.com"
+  "https://cape-glance-procedures-type.trycloudflare.com"
  ],
- "liveSource": "sync-manifest",
+ "liveSource": "offline",
  "pagesOk": 62,
  "pagesTotal": 62,
  "broken": []
