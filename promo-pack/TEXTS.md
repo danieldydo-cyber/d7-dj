@@ -182,3 +182,15 @@ Krótki post: „D7 DJ by DJ DaX — techno ~120 BPM w przeglądarce + hub botó
 ```
 👻 PRO MAX G-GHOST SYNTH v3 – free browser synth: Ghost Lead, acid Bass Pulse, pads, arpeggiator, Jungle/Dub beat, Cosmos drone and dub delay. A D7 DJ app by DJ DaX. 👉 https://danieldydo-cyber.github.io/d7-dj/g-ghost/ #D7DJ #DJDaX #synth #techno
 ```
+
+
+## D BOT & G BOT 1.0.1 2026-12-09
+- D BOT (czat AI) + G BOT (builder aplikacji/botów DJ), Android APK + web: https://danieldydo-cyber.github.io/super-x-g/dbot.html
+
+```
+🤖🐉 D BOT & G BOT 1.0.1 – darmowy czat AI (PL/EN/RU, wyszukiwanie ze źródłami, obrazy, pamięć) + Genius G builder: opisz aplikację lub bota DJ i dostajesz gotową apkę. Android APK + wersja web. Aplikacje D7 DJ od DJ DaX. 👉 https://danieldydo-cyber.github.io/super-x-g/dbot.html #D7DJ #DJDaX #AI #bot #aplikacjaDJ
+```
+
+```
+🤖🐉 D BOT & G BOT 1.0.1 – free AI chat (PL/EN/RU, web search with sources, images, memory) + Genius G builder: describe a DJ app or bot and get a working app. Android APK + web version. D7 DJ apps by DJ DaX. 👉 https://danieldydo-cyber.github.io/super-x-g/dbot.html #D7DJ #DJDaX #AI #bot
+```

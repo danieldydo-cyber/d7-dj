@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 10:21 CET",
+ "generated": "2026-12-09 10:24 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -237,7 +237,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/pro-dj.html",
    "title": "PRO DJ · D7 DJ · PRO8 Fluid",
    "cat": "Aplikacje DJ",
-   "http": 503
+   "http": 200
   },
   {
    "file": "pro8-tile.html",
@@ -433,6 +433,13 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/g-ghost/",
    "title": "PRO MAX G-GHOST SYNTH v3 // DJ DaX D7 AUDIO ENGINE",
    "cat": "Studio i generatory",
+   "http": 200
+  },
+  {
+   "file": "dbot.html",
+   "url": "https://danieldydo-cyber.github.io/super-x-g/dbot.html",
+   "title": "D BOT & G BOT 1.0.1 · Daniel's AI + DJ Builder · DJ DaX",
+   "cat": "Boty i SI",
    "http": 200
   }
  ],

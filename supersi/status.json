@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 10:21 CET",
+ "generated": "2026-12-09 10:24 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -34,9 +34,7 @@
   "https://director-proceedings-demographic-lowest.trycloudflare.com"
  ],
  "liveSource": "sync-manifest",
- "pagesOk": 61,
- "pagesTotal": 62,
- "broken": [
-  "https://danieldydo-cyber.github.io/d7-dj/pro-dj.html"
- ]
+ "pagesOk": 63,
+ "pagesTotal": 63,
+ "broken": []
 }
