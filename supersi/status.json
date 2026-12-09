@@ -1,12 +1,38 @@
 {
- "generated": "2026-12-09 18:18 CET",
- "bots": null,
+ "generated": "2026-12-09 18:33 CET",
+ "bots": {
+  "count": 22,
+  "online": [
+   "supergrok",
+   "d",
+   "superbotd",
+   "autofix",
+   "dragon",
+   "77",
+   "dargonmoon",
+   "supercharger",
+   "superd",
+   "megabot",
+   "superg",
+   "mrdfluid",
+   "botpamiec",
+   "botd",
+   "supergrok-web",
+   "djmix",
+   "radiokali",
+   "visualizer",
+   "builderweb",
+   "builderapk",
+   "builderpromo",
+   "paysupport"
+  ]
+ },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": null,
+ "liveUrl": "https://attended-florist-defines-public.trycloudflare.com",
  "liveCandidates": [
-  "https://semiconductor-dependent-resulted-retained.trycloudflare.com"
+  "https://attended-florist-defines-public.trycloudflare.com"
  ],
- "liveSource": "none",
+ "liveSource": "sync-manifest",
  "pagesOk": 63,
  "pagesTotal": 63,
  "broken": []
