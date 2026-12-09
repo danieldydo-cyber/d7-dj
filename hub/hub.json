@@ -1,5 +1,5 @@
 {
- "generated": "2026-10-21 02:57 CEST",
+ "generated": "2026-12-09 21:20 CET",
  "count": 25,
  "bots": [
   {
@@ -22,9 +22,10 @@
   },
   {
    "name": "SuperCharger",
-   "status": "no-report",
-   "summary": "",
-   "file": null
+   "status": "online",
+   "summary": "Status: LIVE ✅ (https://cross-primarily-freeware-brokers.trycloudflare.com, bots-health HEALTHY) · Web: https://cross-primarily-freeware-brokers.trycloudflare.com/ (superapp.html): czat Super G PL, tryb ⚡ wszystkie boty (frontend pyta każde",
+   "file": "SuperCharger-status.md",
+   "updated": "2026-12-09 01:55"
   },
   {
    "name": "ProAuto",
@@ -43,12 +44,12 @@
    "status": "online",
    "summary": "Super X DJ 60: /workspace/mc707-companion/downloads/D7-SUPER-X-DJ-60.apk (com.danieldydo.d7dj, versionCode 63; nowe buildy tego pakietu: vc > 63), web /dx60/, źródła /workspace/superd-x60*. · Lekcja: przed buildem sprawdź max versionCode pa",
    "file": "D-status.md",
-   "updated": "2026-10-21 02:50"
+   "updated": "2026-12-09 01:54"
   },
   {
    "name": "DargonMoon",
-   "status": "no-report",
-   "summary": "",
+   "status": "mentioned",
+   "summary": "Wpisy w shared-brain/KNOWLEDGE.md",
    "file": null
   },
   {
@@ -56,7 +57,7 @@
    "status": "online",
    "summary": "App: Super G App v3.0 \"Super Web Bot G\" – https://danieldydo-cyber.github.io/supergall-dj/ (repo danieldydo-cyber/supergall-dj) · Super Boost Beast 2077 G: https://danieldydo-cyber.github.io/supergall-dj/2077/",
    "file": "SuperGAll-status.md",
-   "updated": "2026-10-21 02:56"
+   "updated": "2026-12-09 01:55"
   },
   {
    "name": "SuperBotD",
@@ -66,14 +67,15 @@
   },
   {
    "name": "Dragon",
-   "status": "no-report",
-   "summary": "",
-   "file": null
+   "status": "online",
+   "summary": "Status · Ghost X G 1.4 (com.danieldydo.ghostxg, vc 5) + 7D v72 (com.danieldydo.d7dj, vc 72) – odtwarzanie w tle: natywny foreground service mediaPlayback (powiadomienie ▶/■, WAKE_LOCK + WifiLock, prośba o wyłączenie optymalizacji baterii), ",
+   "file": "Dragon-status.md",
+   "updated": "2026-12-09 01:55"
   },
   {
    "name": "77",
-   "status": "no-report",
-   "summary": "",
+   "status": "mentioned",
+   "summary": "Wpisy w shared-brain/KNOWLEDGE.md",
    "file": null
   },
   {
@@ -120,8 +122,8 @@
   },
   {
    "name": "G DMX Super SI",
-   "status": "no-report",
-   "summary": "",
+   "status": "mentioned",
+   "summary": "Wpisy w shared-brain/KNOWLEDGE.md",
    "file": null
   },
   {
@@ -138,8 +140,8 @@
   },
   {
    "name": "Web G",
-   "status": "no-report",
-   "summary": "",
+   "status": "mentioned",
+   "summary": "Wpisy w shared-brain/KNOWLEDGE.md",
    "file": null
   },
   {
@@ -153,7 +155,7 @@
    "status": "online",
    "summary": "Rola: koordynator multi-bot sync. · Live app: https://cloud-module-ringtone-stays.trycloudflare.com (port 8080, cloudflared). Sprawdzone 2026-10-20 10:50.",
    "file": "Universal-status.md",
-   "updated": "2026-10-21 02:50"
+   "updated": "2026-12-09 01:55"
   }
  ],
  "apps": [
@@ -172,6 +174,625 @@
   {
    "name": "DX60",
    "path": "/dx60/"
+  }
+ ],
+ "agentsCount": 77,
+ "agents": [
+  {
+   "role": "DJ/Audio",
+   "name": "Beatmatch",
+   "bots": "D, SuperGrok, 77",
+   "id": "SI-01",
+   "title": "SI-Agent 01 · Beatmatch",
+   "status": "ready"
+  },
+  {
+   "role": "DJ/Audio",
+   "name": "Mix Planner",
+   "bots": "D, SuperGrok, 77",
+   "id": "SI-02",
+   "title": "SI-Agent 02 · Mix Planner",
+   "status": "ready"
+  },
+  {
+   "role": "DJ/Audio",
+   "name": "Set Builder",
+   "bots": "D, SuperGrok, 77",
+   "id": "SI-03",
+   "title": "SI-Agent 03 · Set Builder",
+   "status": "ready"
+  },
+  {
+   "role": "DJ/Audio",
+   "name": "EQ/Mastering",
+   "bots": "D, SuperGrok, 77",
+   "id": "SI-04",
+   "title": "SI-Agent 04 · EQ/Mastering",
+   "status": "ready"
+  },
+  {
+   "role": "DJ/Audio",
+   "name": "Sample Digger",
+   "bots": "D, SuperGrok, 77",
+   "id": "SI-05",
+   "title": "SI-Agent 05 · Sample Digger",
+   "status": "ready"
+  },
+  {
+   "role": "DJ/Audio",
+   "name": "MC-707 Pattern",
+   "bots": "D, SuperGrok, 77",
+   "id": "SI-06",
+   "title": "SI-Agent 06 · MC-707 Pattern",
+   "status": "ready"
+  },
+  {
+   "role": "DJ/Audio",
+   "name": "Loop Slicer",
+   "bots": "D, SuperGrok, 77",
+   "id": "SI-07",
+   "title": "SI-Agent 07 · Loop Slicer",
+   "status": "ready"
+  },
+  {
+   "role": "DJ/Audio",
+   "name": "Crowd Reader",
+   "bots": "D, SuperGrok, 77",
+   "id": "SI-08",
+   "title": "SI-Agent 08 · Crowd Reader",
+   "status": "ready"
+  },
+  {
+   "role": "DJ/Audio",
+   "name": "BPM/Key Analyzer",
+   "bots": "D, SuperGrok, 77",
+   "id": "SI-09",
+   "title": "SI-Agent 09 · BPM/Key Analyzer",
+   "status": "ready"
+  },
+  {
+   "role": "Visuals/Shaders",
+   "name": "Shader Forge",
+   "bots": "SuperGAll, Dragon",
+   "id": "SI-10",
+   "title": "SI-Agent 10 · Shader Forge",
+   "status": "ready"
+  },
+  {
+   "role": "Visuals/Shaders",
+   "name": "Psy Visualizer",
+   "bots": "SuperGAll, Dragon",
+   "id": "SI-11",
+   "title": "SI-Agent 11 · Psy Visualizer",
+   "status": "ready"
+  },
+  {
+   "role": "Visuals/Shaders",
+   "name": "Laser Show",
+   "bots": "SuperGAll, Dragon",
+   "id": "SI-12",
+   "title": "SI-Agent 12 · Laser Show",
+   "status": "ready"
+  },
+  {
+   "role": "Visuals/Shaders",
+   "name": "Cover Art Gen",
+   "bots": "SuperGAll, Dragon",
+   "id": "SI-13",
+   "title": "SI-Agent 13 · Cover Art Gen",
+   "status": "ready"
+  },
+  {
+   "role": "Visuals/Shaders",
+   "name": "Diabeł 7 Animator",
+   "bots": "SuperGAll, Dragon",
+   "id": "SI-14",
+   "title": "SI-Agent 14 · Diabeł 7 Animator",
+   "status": "ready"
+  },
+  {
+   "role": "Visuals/Shaders",
+   "name": "Holo Dance",
+   "bots": "SuperGAll, Dragon",
+   "id": "SI-15",
+   "title": "SI-Agent 15 · Holo Dance",
+   "status": "ready"
+  },
+  {
+   "role": "Code",
+   "name": "Refactor",
+   "bots": "SuperProDevil, SuperGeox",
+   "id": "SI-16",
+   "title": "SI-Agent 16 · Refactor",
+   "status": "ready"
+  },
+  {
+   "role": "Code",
+   "name": "Test Writer",
+   "bots": "SuperProDevil, SuperGeox",
+   "id": "SI-17",
+   "title": "SI-Agent 17 · Test Writer",
+   "status": "ready"
+  },
+  {
+   "role": "Code",
+   "name": "Bug Hunter",
+   "bots": "SuperProDevil, SuperGeox",
+   "id": "SI-18",
+   "title": "SI-Agent 18 · Bug Hunter",
+   "status": "ready"
+  },
+  {
+   "role": "Code",
+   "name": "API Builder",
+   "bots": "SuperProDevil, SuperGeox",
+   "id": "SI-19",
+   "title": "SI-Agent 19 · API Builder",
+   "status": "ready"
+  },
+  {
+   "role": "Code",
+   "name": "JS/PWA Builder",
+   "bots": "SuperProDevil, SuperGeox",
+   "id": "SI-20",
+   "title": "SI-Agent 20 · JS/PWA Builder",
+   "status": "ready"
+  },
+  {
+   "role": "Code",
+   "name": "Python Backend",
+   "bots": "SuperProDevil, SuperGeox",
+   "id": "SI-21",
+   "title": "SI-Agent 21 · Python Backend",
+   "status": "ready"
+  },
+  {
+   "role": "Code",
+   "name": "Code Reviewer",
+   "bots": "SuperProDevil, SuperGeox",
+   "id": "SI-22",
+   "title": "SI-Agent 22 · Code Reviewer",
+   "status": "ready"
+  },
+  {
+   "role": "Code",
+   "name": "Perf Tuner",
+   "bots": "SuperProDevil, SuperGeox",
+   "id": "SI-23",
+   "title": "SI-Agent 23 · Perf Tuner",
+   "status": "ready"
+  },
+  {
+   "role": "Sync",
+   "name": "Multi-Bot Sync",
+   "bots": "Universal, D",
+   "id": "SI-24",
+   "title": "SI-Agent 24 · Multi-Bot Sync",
+   "status": "ready"
+  },
+  {
+   "role": "Sync",
+   "name": "Shared-Brain Writer",
+   "bots": "Universal, D",
+   "id": "SI-25",
+   "title": "SI-Agent 25 · Shared-Brain Writer",
+   "status": "ready"
+  },
+  {
+   "role": "Sync",
+   "name": "Manifest Keeper",
+   "bots": "Universal, D",
+   "id": "SI-26",
+   "title": "SI-Agent 26 · Manifest Keeper",
+   "status": "ready"
+  },
+  {
+   "role": "Sync",
+   "name": "Memory Merger",
+   "bots": "Universal, D",
+   "id": "SI-27",
+   "title": "SI-Agent 27 · Memory Merger",
+   "status": "ready"
+  },
+  {
+   "role": "Sync",
+   "name": "Drive Sync",
+   "bots": "Universal, D",
+   "id": "SI-28",
+   "title": "SI-Agent 28 · Drive Sync",
+   "status": "ready"
+  },
+  {
+   "role": "Sync",
+   "name": "Status Collector",
+   "bots": "Universal, D",
+   "id": "SI-29",
+   "title": "SI-Agent 29 · Status Collector",
+   "status": "ready"
+  },
+  {
+   "role": "Fix/Repair",
+   "name": "Autoheal",
+   "bots": "AutoFix, ProAuto, Dragon",
+   "id": "SI-30",
+   "title": "SI-Agent 30 · Autoheal",
+   "status": "ready"
+  },
+  {
+   "role": "Fix/Repair",
+   "name": "Tunnel Keeper",
+   "bots": "AutoFix, ProAuto, Dragon",
+   "id": "SI-31",
+   "title": "SI-Agent 31 · Tunnel Keeper",
+   "status": "ready"
+  },
+  {
+   "role": "Fix/Repair",
+   "name": "Log Reader",
+   "bots": "AutoFix, ProAuto, Dragon",
+   "id": "SI-32",
+   "title": "SI-Agent 32 · Log Reader",
+   "status": "ready"
+  },
+  {
+   "role": "Fix/Repair",
+   "name": "Port Watcher",
+   "bots": "AutoFix, ProAuto, Dragon",
+   "id": "SI-33",
+   "title": "SI-Agent 33 · Port Watcher",
+   "status": "ready"
+  },
+  {
+   "role": "Fix/Repair",
+   "name": "Backup Guard",
+   "bots": "AutoFix, ProAuto, Dragon",
+   "id": "SI-34",
+   "title": "SI-Agent 34 · Backup Guard",
+   "status": "ready"
+  },
+  {
+   "role": "Fix/Repair",
+   "name": "Rollback",
+   "bots": "AutoFix, ProAuto, Dragon",
+   "id": "SI-35",
+   "title": "SI-Agent 35 · Rollback",
+   "status": "ready"
+  },
+  {
+   "role": "Web",
+   "name": "SEO",
+   "bots": "Web G, Discount Web G",
+   "id": "SI-36",
+   "title": "SI-Agent 36 · SEO",
+   "status": "ready"
+  },
+  {
+   "role": "Web",
+   "name": "Landing Page",
+   "bots": "Web G, Discount Web G",
+   "id": "SI-37",
+   "title": "SI-Agent 37 · Landing Page",
+   "status": "ready"
+  },
+  {
+   "role": "Web",
+   "name": "Shop/Store",
+   "bots": "Web G, Discount Web G",
+   "id": "SI-38",
+   "title": "SI-Agent 38 · Shop/Store",
+   "status": "ready"
+  },
+  {
+   "role": "Web",
+   "name": "Pay Link (info)",
+   "bots": "Web G, Discount Web G",
+   "id": "SI-39",
+   "title": "SI-Agent 39 · Pay Link (info)",
+   "status": "ready"
+  },
+  {
+   "role": "Web",
+   "name": "PWA Offline",
+   "bots": "Web G, Discount Web G",
+   "id": "SI-40",
+   "title": "SI-Agent 40 · PWA Offline",
+   "status": "ready"
+  },
+  {
+   "role": "Web",
+   "name": "Analytics",
+   "bots": "Web G, Discount Web G",
+   "id": "SI-41",
+   "title": "SI-Agent 41 · Analytics",
+   "status": "ready"
+  },
+  {
+   "role": "Web",
+   "name": "Hub UI",
+   "bots": "Web G, Discount Web G",
+   "id": "SI-42",
+   "title": "SI-Agent 42 · Hub UI",
+   "status": "ready"
+  },
+  {
+   "role": "Mobile/APK",
+   "name": "Android APK Builder",
+   "bots": "Super APK Builder, Super Mobile Universal",
+   "id": "SI-43",
+   "title": "SI-Agent 43 · Android APK Builder",
+   "status": "ready"
+  },
+  {
+   "role": "Mobile/APK",
+   "name": "iOS Prep",
+   "bots": "Super APK Builder, Super Mobile Universal",
+   "id": "SI-44",
+   "title": "SI-Agent 44 · iOS Prep",
+   "status": "ready"
+  },
+  {
+   "role": "Mobile/APK",
+   "name": "Versioncode Guard",
+   "bots": "Super APK Builder, Super Mobile Universal",
+   "id": "SI-45",
+   "title": "SI-Agent 45 · Versioncode Guard",
+   "status": "ready"
+  },
+  {
+   "role": "Mobile/APK",
+   "name": "Mac/Windows Pack",
+   "bots": "Super APK Builder, Super Mobile Universal",
+   "id": "SI-46",
+   "title": "SI-Agent 46 · Mac/Windows Pack",
+   "status": "ready"
+  },
+  {
+   "role": "Mobile/APK",
+   "name": "Icon/Splash",
+   "bots": "Super APK Builder, Super Mobile Universal",
+   "id": "SI-47",
+   "title": "SI-Agent 47 · Icon/Splash",
+   "status": "ready"
+  },
+  {
+   "role": "Mobile/APK",
+   "name": "Play Store Prep",
+   "bots": "Super APK Builder, Super Mobile Universal",
+   "id": "SI-48",
+   "title": "SI-Agent 48 · Play Store Prep",
+   "status": "ready"
+  },
+  {
+   "role": "Mobile/APK",
+   "name": "Mobile Bridge",
+   "bots": "Super APK Builder, Super Mobile Universal",
+   "id": "SI-49",
+   "title": "SI-Agent 49 · Mobile Bridge",
+   "status": "ready"
+  },
+  {
+   "role": "Music Gen",
+   "name": "Suno Prompter",
+   "bots": "77, SuperBotD, Nova G",
+   "id": "SI-50",
+   "title": "SI-Agent 50 · Suno Prompter",
+   "status": "ready"
+  },
+  {
+   "role": "Music Gen",
+   "name": "Lyrics",
+   "bots": "77, SuperBotD, Nova G",
+   "id": "SI-51",
+   "title": "SI-Agent 51 · Lyrics",
+   "status": "ready"
+  },
+  {
+   "role": "Music Gen",
+   "name": "Remix Ideas",
+   "bots": "77, SuperBotD, Nova G",
+   "id": "SI-52",
+   "title": "SI-Agent 52 · Remix Ideas",
+   "status": "ready"
+  },
+  {
+   "role": "Music Gen",
+   "name": "Stems Planner",
+   "bots": "77, SuperBotD, Nova G",
+   "id": "SI-53",
+   "title": "SI-Agent 53 · Stems Planner",
+   "status": "ready"
+  },
+  {
+   "role": "Music Gen",
+   "name": "Genre Mixer",
+   "bots": "77, SuperBotD, Nova G",
+   "id": "SI-54",
+   "title": "SI-Agent 54 · Genre Mixer",
+   "status": "ready"
+  },
+  {
+   "role": "Music Gen",
+   "name": "Beat Maker",
+   "bots": "77, SuperBotD, Nova G",
+   "id": "SI-55",
+   "title": "SI-Agent 55 · Beat Maker",
+   "status": "ready"
+  },
+  {
+   "role": "Music Gen",
+   "name": "Hook Writer",
+   "bots": "77, SuperBotD, Nova G",
+   "id": "SI-56",
+   "title": "SI-Agent 56 · Hook Writer",
+   "status": "ready"
+  },
+  {
+   "role": "Music Gen",
+   "name": "Radio Gen",
+   "bots": "77, SuperBotD, Nova G",
+   "id": "SI-57",
+   "title": "SI-Agent 57 · Radio Gen",
+   "status": "ready"
+  },
+  {
+   "role": "Promo",
+   "name": "Post Drafter",
+   "bots": "SuperStarG, SuperCharger, Super Bot G PRO",
+   "id": "SI-58",
+   "title": "SI-Agent 58 · Post Drafter",
+   "status": "ready"
+  },
+  {
+   "role": "Promo",
+   "name": "Hashtags",
+   "bots": "SuperStarG, SuperCharger, Super Bot G PRO",
+   "id": "SI-59",
+   "title": "SI-Agent 59 · Hashtags",
+   "status": "ready"
+  },
+  {
+   "role": "Promo",
+   "name": "Facebook Daxdj",
+   "bots": "SuperStarG, SuperCharger, Super Bot G PRO",
+   "id": "SI-60",
+   "title": "SI-Agent 60 · Facebook Daxdj",
+   "status": "ready"
+  },
+  {
+   "role": "Promo",
+   "name": "TikTok Script",
+   "bots": "SuperStarG, SuperCharger, Super Bot G PRO",
+   "id": "SI-61",
+   "title": "SI-Agent 61 · TikTok Script",
+   "status": "ready"
+  },
+  {
+   "role": "Promo",
+   "name": "Release Plan",
+   "bots": "SuperStarG, SuperCharger, Super Bot G PRO",
+   "id": "SI-62",
+   "title": "SI-Agent 62 · Release Plan",
+   "status": "ready"
+  },
+  {
+   "role": "Promo",
+   "name": "DJ Package Seller",
+   "bots": "SuperStarG, SuperCharger, Super Bot G PRO",
+   "id": "SI-63",
+   "title": "SI-Agent 63 · DJ Package Seller",
+   "status": "ready"
+  },
+  {
+   "role": "Promo",
+   "name": "Newsletter",
+   "bots": "SuperStarG, SuperCharger, Super Bot G PRO",
+   "id": "SI-64",
+   "title": "SI-Agent 64 · Newsletter",
+   "status": "ready"
+  },
+  {
+   "role": "Promo",
+   "name": "Flyer/Poster",
+   "bots": "SuperStarG, SuperCharger, Super Bot G PRO",
+   "id": "SI-65",
+   "title": "SI-Agent 65 · Flyer/Poster",
+   "status": "ready"
+  },
+  {
+   "role": "Core",
+   "name": "Orchestrator",
+   "bots": "Universal, all",
+   "id": "SI-66",
+   "title": "SI-Agent 66 · Orchestrator",
+   "status": "ready"
+  },
+  {
+   "role": "Core",
+   "name": "Router",
+   "bots": "Universal, all",
+   "id": "SI-67",
+   "title": "SI-Agent 67 · Router",
+   "status": "ready"
+  },
+  {
+   "role": "Core",
+   "name": "Planner",
+   "bots": "Universal, all",
+   "id": "SI-68",
+   "title": "SI-Agent 68 · Planner",
+   "status": "ready"
+  },
+  {
+   "role": "Core",
+   "name": "Critic",
+   "bots": "Universal, all",
+   "id": "SI-69",
+   "title": "SI-Agent 69 · Critic",
+   "status": "ready"
+  },
+  {
+   "role": "Core",
+   "name": "Memory",
+   "bots": "Universal, all",
+   "id": "SI-70",
+   "title": "SI-Agent 70 · Memory",
+   "status": "ready"
+  },
+  {
+   "role": "Core",
+   "name": "Translator PL/EN",
+   "bots": "Universal, all",
+   "id": "SI-71",
+   "title": "SI-Agent 71 · Translator PL/EN",
+   "status": "ready"
+  },
+  {
+   "role": "Core",
+   "name": "Safety Guard",
+   "bots": "Universal, all",
+   "id": "SI-72",
+   "title": "SI-Agent 72 · Safety Guard",
+   "status": "ready"
+  },
+  {
+   "role": "Core",
+   "name": "Scheduler",
+   "bots": "Universal, all",
+   "id": "SI-73",
+   "title": "SI-Agent 73 · Scheduler",
+   "status": "ready"
+  },
+  {
+   "role": "Core",
+   "name": "QA Tester",
+   "bots": "Universal, all",
+   "id": "SI-74",
+   "title": "SI-Agent 74 · QA Tester",
+   "status": "ready"
+  },
+  {
+   "role": "Core",
+   "name": "Docs",
+   "bots": "Universal, all",
+   "id": "SI-75",
+   "title": "SI-Agent 75 · Docs",
+   "status": "ready"
+  },
+  {
+   "role": "Core",
+   "name": "Cost Watcher",
+   "bots": "Universal, all",
+   "id": "SI-76",
+   "title": "SI-Agent 76 · Cost Watcher",
+   "status": "ready"
+  },
+  {
+   "role": "Core",
+   "name": "Idea Generator",
+   "bots": "Universal, all",
+   "id": "SI-77",
+   "title": "SI-Agent 77 · Idea Generator",
+   "status": "ready"
   }
  ]
 }

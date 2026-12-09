@@ -15,11 +15,13 @@ button{background:var(--m);color:#000;border:0;padding:8px 18px;font-weight:bold
 </style></head><body><header><h1>D7 HUB // BOTS × BRAINS</h1><small><a href="/">← main app</a> · <span id="gen"></span></small></header><main>
 <section><h2>⚡ BRAINS</h2><div id="brains">…</div></section>
 <section><h2>🧠 MULTI-BRAIN CHAT</h2><textarea id="q" rows="3" placeholder="Zapytaj wszystkie mózgi naraz…"></textarea><button id="go">SEND ▶</button><div class="ans" id="ans"></div></section>
-<section><h2>🤖 BOTS <span id="cnt"></span></h2><div class="grid" id="bots"></div></section></main>
+<section><h2>🤖 BOTS <span id="cnt"></span></h2><div class="grid" id="bots"></div></section><section><h2>🧬 SI AGENTS <span id="acnt"></span></h2><div id="agroups"></div></section></main>
 <script>
 const $=s=>document.querySelector(s),esc=t=>String(t).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 fetch('hub.json?'+Date.now()).then(r=>r.json()).then(h=>{$('#gen').textContent='hub.json '+h.generated;$('#cnt').textContent='('+h.count+')';
 $('#bots').innerHTML=h.bots.map(b=>`<div class="bot"><b>${esc(b.name)}</b><div class="st ${b.status}">● ${b.status}${b.updated?' · '+b.updated:''}</div><div class="sum">${esc(b.summary)}</div></div>`).join('')});
+fetch('hub.json?a'+Date.now()).then(r=>r.json()).then(h=>{const A=h.agents||[];$('#acnt').textContent='('+A.length+')';const g={};A.forEach(a=>(g[a.role]=g[a.role]||[]).push(a));
+$('#agroups').innerHTML=Object.keys(g).map(r=>`<div style="margin-bottom:10px"><b style="color:var(--c)">${esc(r)} (${g[r].length})</b><div class="grid">${g[r].map(a=>`<div class="bot"><b>${esc(a.title)}</b><div class="st online">● ${esc(a.status)}</div><div class="sum">${esc(a.bots)}</div></div>`).join('')}</div></div>`).join('')});
 fetch('/api/brains').then(r=>{if(!r.ok)throw 0;return r.json()}).then(s=>{$('#brains').innerHTML='<div>Connected:</div>'+s.connected.map(n=>`<span class="tag on">✔ ${esc(n)}</span>`).join('')+'<div style="margin-top:6px">Missing (no server-side key):</div>'+s.missing.map(n=>`<span class="tag off">✖ ${esc(n)}</span>`).join('')}).catch(()=>{$('#brains').innerHTML='<div>Brains API działa na żywym serwerze D7 (tunel). Tu: statyczny snapshot hub.json. <a href="../download.html">Pobierz D7 DJ ONE</a> · <a href="../dunit/">D Unit</a> · <a href="../index.html">D7 DJ</a></div>'});
 $('#go').onclick=async()=>{const q=$('#q').value.trim();if(!q)return;$('#ans').innerHTML='<div>⏳ querying brains…</div>';
 try{const r=await(await fetch('/api/brains',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({q})})).json();
