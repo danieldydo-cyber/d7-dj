@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 14:32 CET",
+ "generated": "2026-12-09 14:51 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,14 +28,12 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://divx-specialty-hit-comp.trycloudflare.com",
+ "liveUrl": "https://814906e8e63031.app.lhr.life",
  "liveCandidates": [
-  "https://divx-specialty-hit-comp.trycloudflare.com"
+  "https://814906e8e63031.app.lhr.life"
  ],
  "liveSource": "sync-manifest",
- "pagesOk": 62,
+ "pagesOk": 63,
  "pagesTotal": 63,
- "broken": [
-  "https://danieldydo-cyber.github.io/d7-dj/dragon71b.html"
- ]
+ "broken": []
 }
