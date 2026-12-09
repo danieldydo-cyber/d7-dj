@@ -1,12 +1,38 @@
 {
- "generated": "2026-12-09 20:35 CET",
- "bots": null,
+ "generated": "2026-12-09 20:51 CET",
+ "bots": {
+  "count": 22,
+  "online": [
+   "supergrok",
+   "d",
+   "superbotd",
+   "autofix",
+   "dragon",
+   "77",
+   "dargonmoon",
+   "supercharger",
+   "superd",
+   "megabot",
+   "superg",
+   "mrdfluid",
+   "botpamiec",
+   "botd",
+   "supergrok-web",
+   "djmix",
+   "radiokali",
+   "visualizer",
+   "builderweb",
+   "builderapk",
+   "builderpromo",
+   "paysupport"
+  ]
+ },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": null,
+ "liveUrl": "https://mens-improve-nylon-documentary.trycloudflare.com",
  "liveCandidates": [
-  "https://name-host-meyer-went.trycloudflare.com"
+  "https://mens-improve-nylon-documentary.trycloudflare.com"
  ],
- "liveSource": "none",
+ "liveSource": "sync-manifest",
  "pagesOk": 63,
  "pagesTotal": 63,
  "broken": []
