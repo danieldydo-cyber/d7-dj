@@ -194,3 +194,13 @@ Krótki post: „D7 DJ by DJ DaX — techno ~120 BPM w przeglądarce + hub botó
 ```
 🤖🐉 D BOT & G BOT 1.0.1 – free AI chat (PL/EN/RU, web search with sources, images, memory) + Genius G builder: describe a DJ app or bot and get a working app. Android APK + web version. D7 DJ apps by DJ DaX. 👉 https://danieldydo-cyber.github.io/super-x-g/dbot.html #D7DJ #DJDaX #AI #bot
 ```
+
+## Nowość 2026-12-10: D Bot Super Magic · G PRO (tylko aplikacja)
+
+```
+🐉🎛️ D Bot Super Magic · G PRO – jeden plik HTML: decki Pioneer z BPM SYNC i automix, MilkDrop, radio RMF/MAXX/357, 7×7, SuperBrain 1-7. Otwórz w przeglądarce, bez instalacji. Aplikacje D7 DJ od DJ DaX. 👉 https://drive.google.com/file/d/13uuYqDctBOi8gPwg6tONhMi4D3DCna14/view #D7DJ #DJDaX #aplikacjaDJ #MilkDrop #techno
+```
+
+```
+🐉🎛️ D Bot Super Magic · G PRO – a single HTML file: Pioneer-style decks with BPM sync and automix, MilkDrop, radio, 7×7 and SuperBrain 1-7. Opens in the browser, no install. D7 DJ apps by DJ DaX. 👉 https://drive.google.com/file/d/13uuYqDctBOi8gPwg6tONhMi4D3DCna14/view #D7DJ #DJDaX #DJapp #MilkDrop #techno
+```
