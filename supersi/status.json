@@ -1,39 +1,15 @@
 {
- "generated": "2026-12-11 18:02 CET",
- "bots": {
-  "count": 22,
-  "online": [
-   "supergrok",
-   "d",
-   "superbotd",
-   "autofix",
-   "dragon",
-   "77",
-   "dargonmoon",
-   "supercharger",
-   "superd",
-   "megabot",
-   "superg",
-   "mrdfluid",
-   "botpamiec",
-   "botd",
-   "supergrok-web",
-   "djmix",
-   "radiokali",
-   "visualizer",
-   "builderweb",
-   "builderapk",
-   "builderpromo",
-   "paysupport"
-  ]
- },
+ "generated": "2026-12-11 18:21 CET",
+ "bots": null,
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://leeds-apparently-relocation-subscription.trycloudflare.com",
+ "liveUrl": null,
  "liveCandidates": [
-  "https://leeds-apparently-relocation-subscription.trycloudflare.com"
+  "https://marsh-ian-destination-banner.trycloudflare.com"
  ],
- "liveSource": "sync-manifest",
- "pagesOk": 65,
+ "liveSource": "none",
+ "pagesOk": 64,
  "pagesTotal": 65,
- "broken": []
+ "broken": [
+  "https://danieldydo-cyber.github.io/d7-dj/pro-dj-classic.html"
+ ]
 }
