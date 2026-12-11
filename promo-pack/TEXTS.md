@@ -204,3 +204,25 @@ Krótki post: „D7 DJ by DJ DaX — techno ~120 BPM w przeglądarce + hub botó
 ```
 🐉🎛️ D Bot Super Magic · G PRO – a single HTML file: Pioneer-style decks with BPM sync and automix, MilkDrop, radio, 7×7 and SuperBrain 1-7. Opens in the browser, no install. D7 DJ apps by DJ DaX. 👉 https://drive.google.com/file/d/13uuYqDctBOi8gPwg6tONhMi4D3DCna14/view #D7DJ #DJDaX #DJapp #MilkDrop #techno
 ```
+
+## DLoop X D DJ + Super DJ Loops 2026-12-11
+- DLoop X: https://danieldydo-cyber.github.io/d7-dj/dloop.html
+- Super DJ Loops: https://danieldydo-cyber.github.io/d7-dj/superdj.html
+- Tylko aplikacje, bez ofert DJ / eventów.
+
+```
+DLoop X D DJ – darmowe studio loopów D7 DJ Studio: paczki loopów, Generator Set DJ, Loop FX i wizualizacje w przeglądarce, bez instalacji. Aplikacja D7 DJ od DJ DaX. https://danieldydo-cyber.github.io/d7-dj/dloop.html #D7DJ #DJDaX #aplikacjaDJ #loops #techno
+```
+
+```
+DLoop X D DJ – free D7 DJ Studio loop app: loop packs, DJ set generator, Loop FX and visuals in the browser, no install. A D7 DJ app by DJ DaX. https://danieldydo-cyber.github.io/d7-dj/dloop.html #D7DJ #DJDaX #DJapp #loops #techno
+```
+
+```
+Super DJ Loops – darmowa aplikacja w przeglądarce: 7 proceduralnych generatorów pętli, mikser, MilkDrop i MIDI. Aplikacje D7 DJ od DJ DaX. https://danieldydo-cyber.github.io/d7-dj/superdj.html #D7DJ #DJDaX #aplikacjaDJ #loops #MilkDrop
+```
+
+```
+Super DJ Loops – free browser app: 7 procedural loop generators, mixer, MilkDrop and MIDI. D7 DJ apps by DJ DaX. https://danieldydo-cyber.github.io/d7-dj/superdj.html #D7DJ #DJDaX #DJapp #loops #MilkDrop
+```
+
