@@ -1,12 +1,38 @@
 {
- "generated": "2026-12-11 01:24 CET",
- "bots": null,
+ "generated": "2026-12-11 01:43 CET",
+ "bots": {
+  "count": 22,
+  "online": [
+   "supergrok",
+   "d",
+   "superbotd",
+   "autofix",
+   "dragon",
+   "77",
+   "dargonmoon",
+   "supercharger",
+   "superd",
+   "megabot",
+   "superg",
+   "mrdfluid",
+   "botpamiec",
+   "botd",
+   "supergrok-web",
+   "djmix",
+   "radiokali",
+   "visualizer",
+   "builderweb",
+   "builderapk",
+   "builderpromo",
+   "paysupport"
+  ]
+ },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": null,
+ "liveUrl": "https://9afb7b979c5a5c.app.lhr.life",
  "liveCandidates": [
-  "https://nec-basketball-gloves-earliest.trycloudflare.com"
+  "https://9afb7b979c5a5c.app.lhr.life"
  ],
- "liveSource": "none",
+ "liveSource": "sync-manifest",
  "pagesOk": 65,
  "pagesTotal": 65,
  "broken": []
