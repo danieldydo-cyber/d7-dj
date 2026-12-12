@@ -1,12 +1,38 @@
 {
- "generated": "2026-12-13 00:05 CET",
- "bots": null,
+ "generated": "2026-12-13 00:22 CET",
+ "bots": {
+  "count": 22,
+  "online": [
+   "supergrok",
+   "d",
+   "superbotd",
+   "autofix",
+   "dragon",
+   "77",
+   "dargonmoon",
+   "supercharger",
+   "superd",
+   "megabot",
+   "superg",
+   "mrdfluid",
+   "botpamiec",
+   "botd",
+   "supergrok-web",
+   "djmix",
+   "radiokali",
+   "visualizer",
+   "builderweb",
+   "builderapk",
+   "builderpromo",
+   "paysupport"
+  ]
+ },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": null,
+ "liveUrl": "https://roots-ranking-urls-drives.trycloudflare.com",
  "liveCandidates": [
-  "https://hardwood-wings-put-campaign.trycloudflare.com"
+  "https://roots-ranking-urls-drives.trycloudflare.com"
  ],
- "liveSource": "none",
+ "liveSource": "sync-manifest",
  "pagesOk": 65,
  "pagesTotal": 65,
  "broken": []
