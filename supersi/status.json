@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 07:28 CET",
+ "generated": "2026-12-12 07:46 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,12 +28,14 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://locale-plugin-creative-qualifying.trycloudflare.com",
+ "liveUrl": "https://hanging-relief-employer-fits.trycloudflare.com",
  "liveCandidates": [
-  "https://locale-plugin-creative-qualifying.trycloudflare.com"
+  "https://hanging-relief-employer-fits.trycloudflare.com"
  ],
  "liveSource": "sync-manifest",
- "pagesOk": 65,
+ "pagesOk": 64,
  "pagesTotal": 65,
- "broken": []
+ "broken": [
+  "https://danieldydo-cyber.github.io/d7-dj/superdj.html"
+ ]
 }

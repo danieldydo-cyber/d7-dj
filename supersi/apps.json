@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 18:43 CET",
+ "generated": "2026-12-12 07:46 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -328,7 +328,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/superdj.html",
    "title": "Super DJ Loops · DJ DaX",
    "cat": "Aplikacje DJ",
-   "http": 200
+   "http": 503
   },
   {
    "file": "suto.html",
