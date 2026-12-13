@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 08:08 CET",
+ "generated": "2026-12-13 22:46 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -433,7 +433,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/d7s/",
    "title": "D7S v2 · G Studio Cosmos · D DJ Professional · DJ, Nova, Cosmos, 40 padów, Mega Show · DJ DaX",
    "cat": "Studio i generatory",
-   "http": 200
+   "http": 503
   },
   {
    "file": "dd-dj/",
