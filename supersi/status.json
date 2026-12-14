@@ -1,12 +1,38 @@
 {
- "generated": "2026-12-14 02:54 CET",
- "bots": null,
+ "generated": "2026-12-14 03:09 CET",
+ "bots": {
+  "count": 22,
+  "online": [
+   "supergrok",
+   "d",
+   "superbotd",
+   "autofix",
+   "dragon",
+   "77",
+   "dargonmoon",
+   "supercharger",
+   "superd",
+   "megabot",
+   "superg",
+   "mrdfluid",
+   "botpamiec",
+   "botd",
+   "supergrok-web",
+   "djmix",
+   "radiokali",
+   "visualizer",
+   "builderweb",
+   "builderapk",
+   "builderpromo",
+   "paysupport"
+  ]
+ },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": null,
+ "liveUrl": "https://consequences-paxil-cdna-locally.trycloudflare.com",
  "liveCandidates": [
-  "https://acquired-techrepublic-blacks-lovely.trycloudflare.com"
+  "https://consequences-paxil-cdna-locally.trycloudflare.com"
  ],
- "liveSource": "none",
+ "liveSource": "sync-manifest",
  "pagesOk": 65,
  "pagesTotal": 65,
  "broken": []
