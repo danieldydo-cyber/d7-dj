@@ -1,38 +1,12 @@
 {
- "generated": "2026-12-14 20:27 CET",
- "bots": {
-  "count": 22,
-  "online": [
-   "supergrok",
-   "d",
-   "superbotd",
-   "autofix",
-   "dragon",
-   "77",
-   "dargonmoon",
-   "supercharger",
-   "superd",
-   "megabot",
-   "superg",
-   "mrdfluid",
-   "botpamiec",
-   "botd",
-   "supergrok-web",
-   "djmix",
-   "radiokali",
-   "visualizer",
-   "builderweb",
-   "builderapk",
-   "builderpromo",
-   "paysupport"
-  ]
- },
+ "generated": "2026-12-14 20:44 CET",
+ "bots": null,
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://beauty-motivated-concerning-focuses.trycloudflare.com",
+ "liveUrl": null,
  "liveCandidates": [
-  "https://beauty-motivated-concerning-focuses.trycloudflare.com"
+  "https://8f7e2b3b9c847a.app.lhr.life"
  ],
- "liveSource": "sync-manifest",
+ "liveSource": "none",
  "pagesOk": 65,
  "pagesTotal": 65,
  "broken": []
