@@ -226,3 +226,15 @@ Super DJ Loops – darmowa aplikacja w przeglądarce: 7 proceduralnych generator
 Super DJ Loops – free browser app: 7 procedural loop generators, mixer, MilkDrop and MIDI. D7 DJ apps by DJ DaX. https://danieldydo-cyber.github.io/d7-dj/superdj.html #D7DJ #DJDaX #DJapp #loops #MilkDrop
 ```
 
+
+## KALI LIVE PRO8 Fluid 2026-12-15
+- https://danieldydo-cyber.github.io/d7-dj/kali-live.html
+- Tylko aplikacje, bez ofert DJ / eventów.
+
+```
+KALI LIVE · PRO8 Fluid – deki w stylu Pioneer (hot cue, loopy, SYNC, BEAT FX), radio Kali, wizualizacje MilkDrop i bot Daniel (czat + głos) w przeglądarce. Aplikacje D7 DJ od DJ DaX. https://danieldydo-cyber.github.io/d7-dj/kali-live.html #D7DJ #DJDaX #aplikacjaDJ #MilkDrop #techno
+```
+
+```
+KALI LIVE · PRO8 Fluid – Pioneer-style decks (hot cues, loops, SYNC, BEAT FX), Kali radio, MilkDrop visuals and the Daniel bot (chat + voice) in your browser. D7 DJ apps by DJ DaX. https://danieldydo-cyber.github.io/d7-dj/kali-live.html #D7DJ #DJDaX #DJapp #MilkDrop #techno
+```
