@@ -1,6 +1,6 @@
 # D7 DJ · promo-pack (tylko aplikacje)
 
-Odświeżone 2026-12-08. Oferta: wyłącznie aplikacje D7 DJ (Android APK, Desktop Mac/Windows/Linux, PWA, Universal Bots, D7 Visions, voucher PRO). Sklep: https://danieldydo-cyber.github.io/d7-dj/sklep.html · Pobierz: https://danieldydo-cyber.github.io/d7-dj/download.html · Wizje: https://danieldydo-cyber.github.io/d7-dj/visions.html · Wizje GL (WebGL): https://danieldydo-cyber.github.io/d7-dj/visions-gl.html · iPhone: https://danieldydo-cyber.github.io/d7-dj/ios.html · Radio + generator techno: https://danieldydo-cyber.github.io/d7-dj/radio-gen.html · Super DJ Bot: https://danieldydo-cyber.github.io/d7-dj/dj.html · Generator muzyki: https://danieldydo-cyber.github.io/d7-dj/music-gen.html · Remixlive: https://danieldydo-cyber.github.io/d7-dj/remixlive.html · WeDJ PRO (2 decki online): https://danieldydo-cyber.github.io/d7-dj/wedj.html · PRO DJ Classic + MilkDrop: https://danieldydo-cyber.github.io/d7-dj/pro-dj-classic.html · Hub botów AI: https://danieldydo-cyber.github.io/d7-dj/agents.html · Mega Show 777 (wizualizacje + nagrywanie): https://danieldydo-cyber.github.io/d7-dj/mega-show.html · KALI RADIO (MilkDrop): https://danieldydo-cyber.github.io/d7-dj/kali.html · DJ 777 SI: https://danieldydo-cyber.github.io/d7-dj/dj777si.html · G DJ Super Pro (neonowa konsola): https://danieldydo-cyber.github.io/d7-dj/g-dj-super-pro.html · MK3 Pads (16 padów online, Web MIDI MC-707): https://danieldydo-cyber.github.io/d7-dj/mk3.html
+Odświeżone 2026-12-16. Oferta: wyłącznie aplikacje D7 DJ (Android APK, Desktop Mac/Windows/Linux, PWA, Universal Bots, D7 Visions, voucher PRO). Sklep: https://danieldydo-cyber.github.io/d7-dj/sklep.html · Pobierz: https://danieldydo-cyber.github.io/d7-dj/download.html · Wizje: https://danieldydo-cyber.github.io/d7-dj/visions.html · Wizje GL (WebGL): https://danieldydo-cyber.github.io/d7-dj/visions-gl.html · iPhone: https://danieldydo-cyber.github.io/d7-dj/ios.html · Radio + generator techno: https://danieldydo-cyber.github.io/d7-dj/radio-gen.html · Super DJ Bot: https://danieldydo-cyber.github.io/d7-dj/dj.html · Generator muzyki: https://danieldydo-cyber.github.io/d7-dj/music-gen.html · Remixlive: https://danieldydo-cyber.github.io/d7-dj/remixlive.html · WeDJ PRO (2 decki online): https://danieldydo-cyber.github.io/d7-dj/wedj.html · PRO DJ Classic + MilkDrop: https://danieldydo-cyber.github.io/d7-dj/pro-dj-classic.html · Hub botów AI: https://danieldydo-cyber.github.io/d7-dj/agents.html · Mega Show 777 (wizualizacje + nagrywanie): https://danieldydo-cyber.github.io/d7-dj/mega-show.html · KALI RADIO (MilkDrop): https://danieldydo-cyber.github.io/d7-dj/kali.html · DJ 777 SI: https://danieldydo-cyber.github.io/d7-dj/dj777si.html · G DJ Super Pro (neonowa konsola): https://danieldydo-cyber.github.io/d7-dj/g-dj-super-pro.html · MK3 Pads (16 padów online, Web MIDI MC-707): https://danieldydo-cyber.github.io/d7-dj/mk3.html
 
 ## Facebook (PL)
 
@@ -237,4 +237,26 @@ KALI LIVE · PRO8 Fluid – deki w stylu Pioneer (hot cue, loopy, SYNC, BEAT FX)
 
 ```
 KALI LIVE · PRO8 Fluid – Pioneer-style decks (hot cues, loops, SYNC, BEAT FX), Kali radio, MilkDrop visuals and the Daniel bot (chat + voice) in your browser. D7 DJ apps by DJ DaX. https://danieldydo-cyber.github.io/d7-dj/kali-live.html #D7DJ #DJDaX #DJapp #MilkDrop #techno
+```
+
+
+## Cosmos Bandit D7 Studio DJ v2.3 + Super Studio 7 2026-12-16
+- https://danieldydo-cyber.github.io/d7-dj/holo7/
+- https://danieldydo-cyber.github.io/d7-dj/studio7/
+- Tylko aplikacje, bez ofert DJ / eventów.
+
+```
+🪐 Cosmos Bandit D7 Studio DJ v2.3 – studio DJ w przeglądarce: wizualizacje Pro 3D, klubowe groove'y, 77 generatorów, 77 stylów i nagrywanie REC. Synteza WebAudio, bez cudzych sampli. Aplikacja D7 DJ od DJ DaX. https://danieldydo-cyber.github.io/d7-dj/holo7/ #D7DJ #DJDaX #aplikacjaDJ #wizualizacje #techno
+```
+
+```
+🪐 Cosmos Bandit D7 Studio DJ v2.3 – browser DJ studio: Pro 3D visuals, club grooves, 77 generators, 77 styles and REC recording. WebAudio synthesis, no third-party samples. A D7 DJ app by DJ DaX. https://danieldydo-cyber.github.io/d7-dj/holo7/ #D7DJ #DJDaX #DJapp #visuals #techno
+```
+
+```
+🎛 Super Studio AI SI DJ 7 – przeglądarkowe studio minimal techno: WebMIDI z auto-mapą Novation Circuit Rhythm, 32 decki pętli, 7 generatorów i 7 trybów GFX. Aplikacja D7 DJ od DJ DaX. https://danieldydo-cyber.github.io/d7-dj/studio7/ #D7DJ #DJDaX #aplikacjaDJ #WebMIDI #minimaltechno
+```
+
+```
+🎛 Super Studio AI SI DJ 7 – browser minimal techno studio: WebMIDI with Novation Circuit Rhythm auto-mapping, 32 loop decks, 7 generators and 7 GFX modes. A D7 DJ app by DJ DaX. https://danieldydo-cyber.github.io/d7-dj/studio7/ #D7DJ #DJDaX #DJapp #WebMIDI #minimaltechno
 ```
