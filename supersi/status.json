@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 18:13 CET",
+ "generated": "2026-12-16 18:30 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,14 +28,12 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://d1ccb2caefe7b4.app.lhr.life",
+ "liveUrl": "https://e993e081a07e94.app.lhr.life",
  "liveCandidates": [
-  "https://d1ccb2caefe7b4.app.lhr.life"
+  "https://e993e081a07e94.app.lhr.life"
  ],
  "liveSource": "sync-manifest",
- "pagesOk": 64,
+ "pagesOk": 65,
  "pagesTotal": 65,
- "broken": [
-  "https://danieldydo-cyber.github.io/d7-dj/ghostxg.html"
- ]
+ "broken": []
 }
