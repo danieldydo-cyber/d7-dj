@@ -1,15 +1,39 @@
 {
- "generated": "2026-12-16 19:45 CET",
- "bots": null,
+ "generated": "2026-12-16 20:00 CET",
+ "bots": {
+  "count": 22,
+  "online": [
+   "supergrok",
+   "d",
+   "superbotd",
+   "autofix",
+   "dragon",
+   "77",
+   "dargonmoon",
+   "supercharger",
+   "superd",
+   "megabot",
+   "superg",
+   "mrdfluid",
+   "botpamiec",
+   "botd",
+   "supergrok-web",
+   "djmix",
+   "radiokali",
+   "visualizer",
+   "builderweb",
+   "builderapk",
+   "builderpromo",
+   "paysupport"
+  ]
+ },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": null,
+ "liveUrl": "https://84162f8467e129.app.lhr.life",
  "liveCandidates": [
-  "https://daf76830e3cb42.app.lhr.life"
+  "https://84162f8467e129.app.lhr.life"
  ],
- "liveSource": "none",
- "pagesOk": 64,
+ "liveSource": "sync-manifest",
+ "pagesOk": 65,
  "pagesTotal": 65,
- "broken": [
-  "https://danieldydo-cyber.github.io/d7-dj/classic.html"
- ]
+ "broken": []
 }
