@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 18:30 CET",
+ "generated": "2026-12-16 19:45 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -48,7 +48,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/classic.html",
    "title": "7D · D7 DJ · Classic · Daniel Dydo · Kraków",
    "cat": "Aplikacje DJ",
-   "http": 200
+   "http": 503
   },
   {
    "file": "d.html",
