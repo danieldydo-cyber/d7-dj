@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 04:41 CET",
+ "generated": "2026-12-17 04:56 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -33,9 +33,7 @@
   "https://mere-centres-nissan-progressive.trycloudflare.com"
  ],
  "liveSource": "sync-manifest",
- "pagesOk": 64,
+ "pagesOk": 65,
  "pagesTotal": 65,
- "broken": [
-  "https://danieldydo-cyber.github.io/d7-dj/botfactory.html"
- ]
+ "broken": []
 }
