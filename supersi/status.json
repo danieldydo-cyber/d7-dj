@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 04:20 CET",
+ "generated": "2026-12-17 04:41 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,12 +28,14 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://faced-warnings-bookmarks-walks.trycloudflare.com",
+ "liveUrl": "https://mere-centres-nissan-progressive.trycloudflare.com",
  "liveCandidates": [
-  "https://faced-warnings-bookmarks-walks.trycloudflare.com"
+  "https://mere-centres-nissan-progressive.trycloudflare.com"
  ],
  "liveSource": "sync-manifest",
- "pagesOk": 65,
+ "pagesOk": 64,
  "pagesTotal": 65,
- "broken": []
+ "broken": [
+  "https://danieldydo-cyber.github.io/d7-dj/botfactory.html"
+ ]
 }
