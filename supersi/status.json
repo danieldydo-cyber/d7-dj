@@ -1,12 +1,38 @@
 {
- "generated": "2026-12-17 13:46 CET",
- "bots": null,
+ "generated": "2026-12-17 14:02 CET",
+ "bots": {
+  "count": 22,
+  "online": [
+   "supergrok",
+   "d",
+   "superbotd",
+   "autofix",
+   "dragon",
+   "77",
+   "dargonmoon",
+   "supercharger",
+   "superd",
+   "megabot",
+   "superg",
+   "mrdfluid",
+   "botpamiec",
+   "botd",
+   "supergrok-web",
+   "djmix",
+   "radiokali",
+   "visualizer",
+   "builderweb",
+   "builderapk",
+   "builderpromo",
+   "paysupport"
+  ]
+ },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": null,
+ "liveUrl": "https://domain-dedicated-hydrocodone-towers.trycloudflare.com",
  "liveCandidates": [
-  "https://aa3b2cb7542a93.app.lhr.life"
+  "https://domain-dedicated-hydrocodone-towers.trycloudflare.com"
  ],
- "liveSource": "none",
+ "liveSource": "sync-manifest",
  "pagesOk": 65,
  "pagesTotal": 65,
  "broken": []
