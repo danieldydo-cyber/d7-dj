@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 23:47 CET",
+ "generated": "2026-12-18 00:04 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -258,7 +258,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/promo.html",
    "title": "DJ DaX · D7 DJ — techno z Krakowa | aplikacje DJ",
    "cat": "Sklep i wsparcie",
-   "http": 503
+   "http": 200
   },
   {
    "file": "public-chat.html",
