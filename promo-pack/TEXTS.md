@@ -260,3 +260,34 @@ KALI LIVE · PRO8 Fluid – Pioneer-style decks (hot cues, loops, SYNC, BEAT FX)
 ```
 🎛 Super Studio AI SI DJ 7 – browser minimal techno studio: WebMIDI with Novation Circuit Rhythm auto-mapping, 32 loop decks, 7 generators and 7 GFX modes. A D7 DJ app by DJ DaX. https://danieldydo-cyber.github.io/d7-dj/studio7/ #D7DJ #DJDaX #DJapp #WebMIDI #minimaltechno
 ```
+
+
+## D SKY + D Bot X + Ghost X G 2026-12-17
+- https://danieldydo-cyber.github.io/d7-dj/dsky/
+- https://danieldydo-cyber.github.io/d7-dj/dbot-x.html
+- https://danieldydo-cyber.github.io/d7-dj/gx/
+- Tylko aplikacje, bez ofert DJ / eventów.
+
+```
+🌌 D SKY – główny program D7 DJ: jedno miejsce na studio Cosmos Bandit D7, Studio 7, Remixlive, MK3 i aplikacje botów. Aplikacja D7 DJ od DJ DaX. https://danieldydo-cyber.github.io/d7-dj/dsky/ #D7DJ #DJDaX #aplikacjaDJ #DSKY
+```
+
+```
+🌌 D SKY – D7 DJ main program: one hub for Cosmos Bandit D7, Studio 7, Remixlive, MK3 and bot apps. A D7 DJ app by DJ DaX. https://danieldydo-cyber.github.io/d7-dj/dsky/ #D7DJ #DJDaX #DJapp #DSKY
+```
+
+```
+🐲 D Bot X – agent autonomiczny D7 DJ: czat z mózgiem AI, 7 agentów i status wewnątrz aplikacji. Nic nie publikuje na zewnątrz. Aplikacja D7 DJ od DJ DaX. https://danieldydo-cyber.github.io/d7-dj/dbot-x.html #D7DJ #DJDaX #aplikacjaDJ #botAI
+```
+
+```
+🐲 D Bot X – D7 DJ autonomous agent: AI brain chat, 7 agents and an in-app status loop. It posts nothing outside. A D7 DJ app by DJ DaX. https://danieldydo-cyber.github.io/d7-dj/dbot-x.html #D7DJ #DJDaX #DJapp #AIbot
+```
+
+```
+🐲 Ghost X G v77 · C Mass G Unit – aplikacja DJ: decki, radio, MilkDrop 3D, czat i mózg AI offline. Działa bez internetu. Aplikacja D7 DJ od DJ DaX. https://danieldydo-cyber.github.io/d7-dj/gx/ #D7DJ #DJDaX #aplikacjaDJ #MilkDrop
+```
+
+```
+🐲 Ghost X G v77 · C Mass G Unit – DJ app: decks, radio, MilkDrop 3D, chat and an offline AI brain. Works without internet. A D7 DJ app by DJ DaX. https://danieldydo-cyber.github.io/d7-dj/gx/ #D7DJ #DJDaX #DJapp #MilkDrop
+```
