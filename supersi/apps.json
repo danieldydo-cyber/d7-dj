@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 04:56 CET",
+ "generated": "2026-12-17 08:15 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -447,7 +447,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/g-ghost/",
    "title": "PRO MAX G-GHOST SYNTH v3 // DJ DaX D7 AUDIO ENGINE",
    "cat": "Studio i generatory",
-   "http": 200
+   "http": 0
   },
   {
    "file": "dbot.html",
