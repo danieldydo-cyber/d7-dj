@@ -22,7 +22,7 @@
   }
   // ---------------- shared public knowledge (live server) + optional brains (Ollama / OpenRouter free / custom)
   var KB = null, hist = ls('hist') || [];
-  fetch('/d-knowledge.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (j) { KB = j; }).catch(function () {});
+  fetch('d-knowledge.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (j) { KB = j; }).catch(function () {});
   function ls(k, v) { try { if (v === undefined) return JSON.parse(localStorage.getItem('d.web.' + k) || 'null'); localStorage.setItem('d.web.' + k, JSON.stringify(v)); } catch (_) { return null; } }
   /* v1021: default brain = Pollinations.ai (free, keyless). 'off' only if user picks offline. */
   var POL = { kind: 'pollinations', label: 'Pollinations.ai (darmowe)', base: 'https://text.pollinations.ai/openai', model: 'openai' };
