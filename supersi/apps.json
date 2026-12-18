@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 15:47 CET",
+ "generated": "2026-12-18 16:03 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -146,7 +146,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/",
    "title": "D7 DJ · DJ DaX Kraków — aplikacja DJ, techno & trance, MilkDrop",
    "cat": "Aplikacje DJ",
-   "http": 503
+   "http": 200
   },
   {
    "file": "ios.html",

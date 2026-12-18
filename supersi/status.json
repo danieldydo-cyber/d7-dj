@@ -1,15 +1,39 @@
 {
- "generated": "2026-12-18 15:47 CET",
- "bots": null,
+ "generated": "2026-12-18 16:03 CET",
+ "bots": {
+  "count": 22,
+  "online": [
+   "supergrok",
+   "d",
+   "superbotd",
+   "autofix",
+   "dragon",
+   "77",
+   "dargonmoon",
+   "supercharger",
+   "superd",
+   "megabot",
+   "superg",
+   "mrdfluid",
+   "botpamiec",
+   "botd",
+   "supergrok-web",
+   "djmix",
+   "radiokali",
+   "visualizer",
+   "builderweb",
+   "builderapk",
+   "builderpromo",
+   "paysupport"
+  ]
+ },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": null,
+ "liveUrl": "https://majority-leave-marathon-joshua.trycloudflare.com",
  "liveCandidates": [
-  "https://overseas-products-surge-recommends.trycloudflare.com"
+  "https://majority-leave-marathon-joshua.trycloudflare.com"
  ],
- "liveSource": "none",
- "pagesOk": 64,
+ "liveSource": "sync-manifest",
+ "pagesOk": 65,
  "pagesTotal": 65,
- "broken": [
-  "https://danieldydo-cyber.github.io/d7-dj/"
- ]
+ "broken": []
 }
