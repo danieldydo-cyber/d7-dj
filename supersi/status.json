@@ -1,12 +1,38 @@
 {
- "generated": "2026-12-18 05:54 CET",
- "bots": null,
+ "generated": "2026-12-18 06:12 CET",
+ "bots": {
+  "count": 22,
+  "online": [
+   "supergrok",
+   "d",
+   "superbotd",
+   "autofix",
+   "dragon",
+   "77",
+   "dargonmoon",
+   "supercharger",
+   "superd",
+   "megabot",
+   "superg",
+   "mrdfluid",
+   "botpamiec",
+   "botd",
+   "supergrok-web",
+   "djmix",
+   "radiokali",
+   "visualizer",
+   "builderweb",
+   "builderapk",
+   "builderpromo",
+   "paysupport"
+  ]
+ },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": null,
+ "liveUrl": "https://inquiry-evaluation-idea-mapping.trycloudflare.com",
  "liveCandidates": [
-  "https://lighting-church-surgical-premiere.trycloudflare.com"
+  "https://inquiry-evaluation-idea-mapping.trycloudflare.com"
  ],
- "liveSource": "none",
+ "liveSource": "sync-manifest",
  "pagesOk": 65,
  "pagesTotal": 65,
  "broken": []
