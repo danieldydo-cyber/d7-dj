@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 08:24 CET",
+ "generated": "2026-12-18 08:41 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,9 +28,9 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://cf13939ba3ba1e.app.lhr.life",
+ "liveUrl": "https://arrives-recordings-created-regulated.trycloudflare.com",
  "liveCandidates": [
-  "https://cf13939ba3ba1e.app.lhr.life"
+  "https://arrives-recordings-created-regulated.trycloudflare.com"
  ],
  "liveSource": "sync-manifest",
  "pagesOk": 65,
