@@ -291,3 +291,34 @@ KALI LIVE · PRO8 Fluid – Pioneer-style decks (hot cues, loops, SYNC, BEAT FX)
 ```
 🐲 Ghost X G v77 · C Mass G Unit – DJ app: decks, radio, MilkDrop 3D, chat and an offline AI brain. Works without internet. A D7 DJ app by DJ DaX. https://danieldydo-cyber.github.io/d7-dj/gx/ #D7DJ #DJDaX #DJapp #MilkDrop
 ```
+
+
+## D · Super D Bot + D7 DJ Classic + DD DJ 7777777 2026-12-18
+- https://danieldydo-cyber.github.io/d7-dj/d/ (nowa na Pages: strona bota D, wcześniej 404)
+- https://danieldydo-cyber.github.io/d7-dj/classic.html
+- https://danieldydo-cyber.github.io/d7-dj/dd-dj-7777777.html
+- Tylko aplikacje, bez ofert DJ / eventów.
+
+```
+👽 D — Super D Bot · 7 DJ – strona bota D: jeden czat z D i 8 botów (budowniczowie aplikacji Android, iOS, Mac, Web, D Song, DJ/Mix, D Loop MPC, D Video), radio i wizualizacje. Aplikacja D7 DJ od DJ DaX. https://danieldydo-cyber.github.io/d7-dj/d/ #D7DJ #DJDaX #aplikacjaDJ #botAI
+```
+
+```
+👽 D — Super D Bot · 7 DJ – bot D site: one chat with D and 8 bots (Android, iOS, Mac and Web app builders, D Song, DJ/Mix, D Loop MPC, D Video), radio and visualizations. A D7 DJ app by DJ DaX. https://danieldydo-cyber.github.io/d7-dj/d/ #D7DJ #DJDaX #DJapp #AIbot
+```
+
+```
+🎛 D7 DJ Classic – MilkDrop, Mr D Fluid i trance/techno w przeglądarce. Klasyczna wersja aplikacji D7 DJ od DJ DaX z Krakowa. https://danieldydo-cyber.github.io/d7-dj/classic.html #D7DJ #DJDaX #aplikacjaDJ #MilkDrop
+```
+
+```
+🎛 D7 DJ Classic – MilkDrop, Mr D Fluid and trance/techno in your browser. The classic version of the D7 DJ app by DJ DaX from Kraków. https://danieldydo-cyber.github.io/d7-dj/classic.html #D7DJ #DJDaX #DJapp #MilkDrop
+```
+
+```
+🌀 DD DJ 7777777 · PSY PRO FINAL – trance radio ~120 BPM i psychodeliczne visuale w przeglądarce. Aplikacja D7 DJ od DJ DaX. https://danieldydo-cyber.github.io/d7-dj/dd-dj-7777777.html #D7DJ #DJDaX #aplikacjaDJ #trance #psytrance
+```
+
+```
+🌀 DD DJ 7777777 · PSY PRO FINAL – trance radio ~120 BPM and psychedelic visuals in your browser. A D7 DJ app by DJ DaX. https://danieldydo-cyber.github.io/d7-dj/dd-dj-7777777.html #D7DJ #DJDaX #DJapp #trance #psytrance
+```
