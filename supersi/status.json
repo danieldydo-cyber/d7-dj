@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 11:03 CET",
+ "generated": "2026-12-19 11:19 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,12 +28,16 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://sells-patio-universal-closely.trycloudflare.com",
+ "liveUrl": "https://pencil-commented-analytical-replacement.trycloudflare.com",
  "liveCandidates": [
-  "https://sells-patio-universal-closely.trycloudflare.com"
+  "https://pencil-commented-analytical-replacement.trycloudflare.com"
  ],
  "liveSource": "sync-manifest",
- "pagesOk": 65,
+ "pagesOk": 62,
  "pagesTotal": 65,
- "broken": []
+ "broken": [
+  "https://danieldydo-cyber.github.io/d7-dj/g-pro.html",
+  "https://danieldydo-cyber.github.io/d7-dj/pro-dj-tile.html",
+  "https://danieldydo-cyber.github.io/d7-dj/pay/"
+ ]
 }

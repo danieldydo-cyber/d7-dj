@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 05:46 CET",
+ "generated": "2026-12-19 11:19 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -111,7 +111,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/g-pro.html",
    "title": "7D · Super Bot G Pro · DJ · Daniel Dydo · Kraków",
    "cat": "Boty i SI",
-   "http": 200
+   "http": 503
   },
   {
    "file": "g.html",
@@ -237,7 +237,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/pro-dj-tile.html",
    "title": "7D · PRO DJ · PRO8 Fluid",
    "cat": "Aplikacje DJ",
-   "http": 200
+   "http": 503
   },
   {
    "file": "pro-dj.html",
@@ -405,7 +405,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/pay/",
    "title": "Wesprzyj / Płatności · D7 DJ",
    "cat": "Sklep i wsparcie",
-   "http": 200
+   "http": 503
   },
   {
    "file": "promo-pack/",
