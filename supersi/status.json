@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 15:35 CET",
+ "generated": "2026-12-19 15:51 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -33,9 +33,7 @@
   "https://happiness-agrees-utc-absence.trycloudflare.com"
  ],
  "liveSource": "sync-manifest",
- "pagesOk": 64,
+ "pagesOk": 65,
  "pagesTotal": 65,
- "broken": [
-  "https://danieldydo-cyber.github.io/d7-dj/sklep.html"
- ]
+ "broken": []
 }
