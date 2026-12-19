@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 11:19 CET",
+ "generated": "2026-12-19 11:34 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -33,11 +33,7 @@
   "https://pencil-commented-analytical-replacement.trycloudflare.com"
  ],
  "liveSource": "sync-manifest",
- "pagesOk": 62,
+ "pagesOk": 65,
  "pagesTotal": 65,
- "broken": [
-  "https://danieldydo-cyber.github.io/d7-dj/g-pro.html",
-  "https://danieldydo-cyber.github.io/d7-dj/pro-dj-tile.html",
-  "https://danieldydo-cyber.github.io/d7-dj/pay/"
- ]
+ "broken": []
 }
