@@ -1,13 +1,41 @@
 {
- "generated": "2026-12-19 15:17 CET",
- "bots": null,
+ "generated": "2026-12-19 15:35 CET",
+ "bots": {
+  "count": 22,
+  "online": [
+   "supergrok",
+   "d",
+   "superbotd",
+   "autofix",
+   "dragon",
+   "77",
+   "dargonmoon",
+   "supercharger",
+   "superd",
+   "megabot",
+   "superg",
+   "mrdfluid",
+   "botpamiec",
+   "botd",
+   "supergrok-web",
+   "djmix",
+   "radiokali",
+   "visualizer",
+   "builderweb",
+   "builderapk",
+   "builderpromo",
+   "paysupport"
+  ]
+ },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": null,
+ "liveUrl": "https://happiness-agrees-utc-absence.trycloudflare.com",
  "liveCandidates": [
-  "https://rehab-pair-tattoo-how.trycloudflare.com"
+  "https://happiness-agrees-utc-absence.trycloudflare.com"
  ],
- "liveSource": "none",
- "pagesOk": 65,
+ "liveSource": "sync-manifest",
+ "pagesOk": 64,
  "pagesTotal": 65,
- "broken": []
+ "broken": [
+  "https://danieldydo-cyber.github.io/d7-dj/sklep.html"
+ ]
 }
