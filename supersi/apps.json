@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 05:29 CET",
+ "generated": "2026-12-19 05:46 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -251,7 +251,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/pro8-tile.html",
    "title": "7D · D7 DJ · PRO8 Fluid · Daniel Dydo · Kraków",
    "cat": "Aplikacje DJ",
-   "http": 503
+   "http": 200
   },
   {
    "file": "promo.html",

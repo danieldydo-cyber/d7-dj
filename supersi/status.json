@@ -1,41 +1,13 @@
 {
- "generated": "2026-12-19 05:29 CET",
- "bots": {
-  "count": 22,
-  "online": [
-   "supergrok",
-   "d",
-   "superbotd",
-   "autofix",
-   "dragon",
-   "77",
-   "dargonmoon",
-   "supercharger",
-   "superd",
-   "megabot",
-   "superg",
-   "mrdfluid",
-   "botpamiec",
-   "botd",
-   "supergrok-web",
-   "djmix",
-   "radiokali",
-   "visualizer",
-   "builderweb",
-   "builderapk",
-   "builderpromo",
-   "paysupport"
-  ]
- },
+ "generated": "2026-12-19 05:46 CET",
+ "bots": null,
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://hottest-sustainability-paper-subscribers.trycloudflare.com",
+ "liveUrl": null,
  "liveCandidates": [
   "https://hottest-sustainability-paper-subscribers.trycloudflare.com"
  ],
- "liveSource": "sync-manifest",
- "pagesOk": 64,
+ "liveSource": "none",
+ "pagesOk": 65,
  "pagesTotal": 65,
- "broken": [
-  "https://danieldydo-cyber.github.io/d7-dj/pro8-tile.html"
- ]
+ "broken": []
 }
