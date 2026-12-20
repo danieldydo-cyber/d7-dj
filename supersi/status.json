@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 06:17 CET",
+ "generated": "2026-12-20 06:39 CET",
  "bots": {
   "count": 22,
   "online": [
@@ -28,12 +28,14 @@
   ]
  },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://gui-differential-emotional-resumes.trycloudflare.com",
+ "liveUrl": "https://contract-mustang-waves-calibration.trycloudflare.com",
  "liveCandidates": [
-  "https://gui-differential-emotional-resumes.trycloudflare.com"
+  "https://contract-mustang-waves-calibration.trycloudflare.com"
  ],
  "liveSource": "sync-manifest",
- "pagesOk": 65,
+ "pagesOk": 64,
  "pagesTotal": 65,
- "broken": []
+ "broken": [
+  "https://danieldydo-cyber.github.io/d7-dj/dloop.html"
+ ]
 }
