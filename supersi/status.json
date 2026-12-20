@@ -1,38 +1,12 @@
 {
- "generated": "2026-12-20 17:27 CET",
- "bots": {
-  "count": 22,
-  "online": [
-   "supergrok",
-   "d",
-   "superbotd",
-   "autofix",
-   "dragon",
-   "77",
-   "dargonmoon",
-   "supercharger",
-   "superd",
-   "megabot",
-   "superg",
-   "mrdfluid",
-   "botpamiec",
-   "botd",
-   "supergrok-web",
-   "djmix",
-   "radiokali",
-   "visualizer",
-   "builderweb",
-   "builderapk",
-   "builderpromo",
-   "paysupport"
-  ]
- },
+ "generated": "2026-12-20 17:43 CET",
+ "bots": null,
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://51ae81562f7cb0.app.lhr.life",
+ "liveUrl": null,
  "liveCandidates": [
-  "https://51ae81562f7cb0.app.lhr.life"
+  "https://birds-drinking-nail-encouraged.trycloudflare.com"
  ],
- "liveSource": "sync-manifest",
+ "liveSource": "none",
  "pagesOk": 65,
  "pagesTotal": 65,
  "broken": []
