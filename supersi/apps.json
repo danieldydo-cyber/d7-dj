@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 19:54 CET",
+ "generated": "2026-12-20 20:12 CET",
  "apps": [
   {
    "file": "agents.html",
@@ -265,7 +265,7 @@
    "url": "https://danieldydo-cyber.github.io/d7-dj/public-chat.html",
    "title": "D7 DJ · Bot D – czat publiczny",
    "cat": "Boty i SI",
-   "http": 503
+   "http": 200
   },
   {
    "file": "radio-gen.html",
