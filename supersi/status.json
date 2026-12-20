@@ -1,10 +1,36 @@
 {
- "generated": "2026-12-20 14:43 CET",
- "bots": null,
+ "generated": "2026-12-20 15:04 CET",
+ "bots": {
+  "count": 22,
+  "online": [
+   "supergrok",
+   "d",
+   "superbotd",
+   "autofix",
+   "dragon",
+   "77",
+   "dargonmoon",
+   "supercharger",
+   "superd",
+   "megabot",
+   "superg",
+   "mrdfluid",
+   "botpamiec",
+   "botd",
+   "supergrok-web",
+   "djmix",
+   "radiokali",
+   "visualizer",
+   "builderweb",
+   "builderapk",
+   "builderpromo",
+   "paysupport"
+  ]
+ },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://framework-dip-involves-psp.trycloudflare.com",
+ "liveUrl": "https://integrating-border-penalty-located.trycloudflare.com",
  "liveCandidates": [
-  "https://framework-dip-involves-psp.trycloudflare.com"
+  "https://integrating-border-penalty-located.trycloudflare.com"
  ],
  "liveSource": "sync-manifest",
  "pagesOk": 65,
