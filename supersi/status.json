@@ -1,12 +1,38 @@
 {
- "generated": "2026-12-21 17:26 CET",
- "bots": null,
+ "generated": "2026-12-21 17:41 CET",
+ "bots": {
+  "count": 22,
+  "online": [
+   "supergrok",
+   "d",
+   "superbotd",
+   "autofix",
+   "dragon",
+   "77",
+   "dargonmoon",
+   "supercharger",
+   "superd",
+   "megabot",
+   "superg",
+   "mrdfluid",
+   "botpamiec",
+   "botd",
+   "supergrok-web",
+   "djmix",
+   "radiokali",
+   "visualizer",
+   "builderweb",
+   "builderapk",
+   "builderpromo",
+   "paysupport"
+  ]
+ },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": null,
+ "liveUrl": "https://eminem-committees-sofa-princeton.trycloudflare.com",
  "liveCandidates": [
-  "https://d656f4cb887b03.app.lhr.life"
+  "https://eminem-committees-sofa-princeton.trycloudflare.com"
  ],
- "liveSource": "none",
+ "liveSource": "sync-manifest",
  "pagesOk": 65,
  "pagesTotal": 65,
  "broken": []
