@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-21 20:12 CET",
+ "generated": "2026-12-21 20:31 CET",
  "bots": null,
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": null,
+ "liveUrl": "https://quebec-analysis-hampshire-loaded.z1.trycloudflare.com",
  "liveCandidates": [
-  "https://furthermore-piano-curriculum-drawn.trycloudflare.com"
+  "https://quebec-analysis-hampshire-loaded.z1.trycloudflare.com"
  ],
- "liveSource": "none",
+ "liveSource": "sync-manifest",
  "pagesOk": 65,
  "pagesTotal": 65,
  "broken": []
