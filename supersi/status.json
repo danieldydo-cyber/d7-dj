@@ -1,10 +1,36 @@
 {
- "generated": "2026-12-21 20:31 CET",
- "bots": null,
+ "generated": "2026-12-21 20:52 CET",
+ "bots": {
+  "count": 22,
+  "online": [
+   "supergrok",
+   "d",
+   "superbotd",
+   "autofix",
+   "dragon",
+   "77",
+   "dargonmoon",
+   "supercharger",
+   "superd",
+   "megabot",
+   "superg",
+   "mrdfluid",
+   "botpamiec",
+   "botd",
+   "supergrok-web",
+   "djmix",
+   "radiokali",
+   "visualizer",
+   "builderweb",
+   "builderapk",
+   "builderpromo",
+   "paysupport"
+  ]
+ },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": "https://quebec-analysis-hampshire-loaded.z1.trycloudflare.com",
+ "liveUrl": "https://scroll-compression-terrace-excuse.trycloudflare.com",
  "liveCandidates": [
-  "https://quebec-analysis-hampshire-loaded.z1.trycloudflare.com"
+  "https://scroll-compression-terrace-excuse.trycloudflare.com"
  ],
  "liveSource": "sync-manifest",
  "pagesOk": 65,
