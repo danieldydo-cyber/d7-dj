@@ -322,3 +322,43 @@ KALI LIVE · PRO8 Fluid – Pioneer-style decks (hot cues, loops, SYNC, BEAT FX)
 ```
 🌀 DD DJ 7777777 · PSY PRO FINAL – trance radio ~120 BPM and psychedelic visuals in your browser. A D7 DJ app by DJ DaX. https://danieldydo-cyber.github.io/d7-dj/dd-dj-7777777.html #D7DJ #DJDaX #DJapp #trance #psytrance
 ```
+
+
+```
+🎆 D7 Mega Show 777 – Nova technology: wizualizacje muzyki w przeglądarce, do odpalenia na dużym ekranie. Aplikacja D7 DJ od DJ DaX. https://danieldydo-cyber.github.io/d7-dj/mega-show.html #D7DJ #DJDaX #aplikacjaDJ #wizualizacje
+```
+
+
+```
+🎆 D7 Mega Show 777 – Nova technology music visualizations in your browser, ready for the big screen. A D7 DJ app by DJ DaX. https://danieldydo-cyber.github.io/d7-dj/mega-show.html #D7DJ #DJDaX #DJapp #visualizer
+```
+
+
+```
+🔮 D7 Visions GL – 77 generatorów wizji (WebGL) + MilkDrop w przeglądarce. Aplikacja D7 DJ od DJ DaX. https://danieldydo-cyber.github.io/d7-dj/visions-gl.html #D7DJ #DJDaX #WebGL #MilkDrop
+```
+
+
+```
+🔮 D7 Visions GL – 77 WebGL vision generators + MilkDrop in your browser. A D7 DJ app by DJ DaX. https://danieldydo-cyber.github.io/d7-dj/visions-gl.html #D7DJ #DJDaX #WebGL #MilkDrop
+```
+
+
+```
+📻 KALI RADIO – radio z wizualizacją Butterchurn (MilkDrop) prosto w przeglądarce. Aplikacja D7 DJ od DJ DaX. https://danieldydo-cyber.github.io/d7-dj/kali.html #D7DJ #DJDaX #radio #MilkDrop
+```
+
+
+```
+📻 KALI RADIO – radio with Butterchurn (MilkDrop) visuals right in your browser. A D7 DJ app by DJ DaX. https://danieldydo-cyber.github.io/d7-dj/kali.html #D7DJ #DJDaX #radio #MilkDrop
+```
+
+
+```
+🎚 D7 Radio + Techno Generator – radio i generator techno ~120 BPM w przeglądarce. Aplikacja D7 DJ od DJ DaX. https://danieldydo-cyber.github.io/d7-dj/radio-gen.html #D7DJ #DJDaX #techno #aplikacjaDJ
+```
+
+
+```
+🎚 D7 Radio + Techno Generator – radio and a techno generator at ~120 BPM in your browser. A D7 DJ app by DJ DaX. https://danieldydo-cyber.github.io/d7-dj/radio-gen.html #D7DJ #DJDaX #techno #DJapp
+```
