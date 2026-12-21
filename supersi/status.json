@@ -1,12 +1,38 @@
 {
- "generated": "2026-12-21 10:40 CET",
- "bots": null,
+ "generated": "2026-12-21 10:56 CET",
+ "bots": {
+  "count": 22,
+  "online": [
+   "supergrok",
+   "d",
+   "superbotd",
+   "autofix",
+   "dragon",
+   "77",
+   "dargonmoon",
+   "supercharger",
+   "superd",
+   "megabot",
+   "superg",
+   "mrdfluid",
+   "botpamiec",
+   "botd",
+   "supergrok-web",
+   "djmix",
+   "radiokali",
+   "visualizer",
+   "builderweb",
+   "builderapk",
+   "builderpromo",
+   "paysupport"
+  ]
+ },
  "pagesBase": "https://danieldydo-cyber.github.io/d7-dj/",
- "liveUrl": null,
+ "liveUrl": "https://447fe56aea3ba9.app.lhr.life",
  "liveCandidates": [
-  "https://congressional-inherited-cardiff-summaries.trycloudflare.com"
+  "https://447fe56aea3ba9.app.lhr.life"
  ],
- "liveSource": "none",
+ "liveSource": "sync-manifest",
  "pagesOk": 65,
  "pagesTotal": 65,
  "broken": []
